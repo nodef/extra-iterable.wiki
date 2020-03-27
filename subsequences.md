@@ -1,18 +1,18 @@
 Lists all possible subsequences.
 
 ```javascript
-array.subsequences(x);
-// x: an array
+iterable.subsequences(x);
+// x: an iterable
 // --> ...subsequences
 ```
 
 ```javascript
-const array = require('extra-array');
+const iterable = require('extra-iterable');
 
-[...array.subsequences([1, 2])];
+[...iterable.subsequences([1, 2])];
 // [ [], [ 1 ], [ 2 ], [ 1, 2 ] ]
 
-[...array.subsequences([1, 2, 3])];
+[...iterable.subsequences([1, 2, 3])];
 // [
 //   [],       [ 1 ],
 //   [ 2 ],    [ 1, 2 ],

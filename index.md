@@ -2,29 +2,29 @@ Gets zero-based index.
 > Similar: [index], [indexRange], [length].
 
 ```javascript
-array.index(x, i);
-// x: an array
+iterable.index(x, i);
+// x: an iterable
 // i: index (-ve: from right)
 ```
 
 ```javascript
-const array = require('extra-array');
+const iterable = require('extra-iterable');
 
 var x = [2, 4, 6, 8];
-array.index(x, 1);
+iterable.index(x, 1);
 // 1
 
-array.index(x, -1);
+iterable.index(x, -1);
 // 3
 
-array.index(x, -10);
+iterable.index(x, -10);
 // 0
 ```
 
 ### references
 
-- [Array.prototype.slice(): MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/slice)
+- [iterable.prototype.slice(): MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/iterable/slice)
 
-[index]: https://github.com/nodef/extra-array/wiki/index
-[indexRange]: https://github.com/nodef/extra-array/wiki/indexRange
-[length]: https://github.com/nodef/extra-array/wiki/length
+[index]: https://github.com/nodef/extra-iterable/wiki/index
+[indexRange]: https://github.com/nodef/extra-iterable/wiki/indexRange
+[length]: https://github.com/nodef/extra-iterable/wiki/length

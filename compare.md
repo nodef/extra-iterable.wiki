@@ -1,27 +1,27 @@
-Compares two arrays.
+Compares two iterables.
 
 ```javascript
-array.compare(x, y, [fn]);
-// x:  an array
-// y:  another array
+iterable.compare(x, y, [fn]);
+// x:  an iterable
+// y:  another iterable
 // fn: compare function (a, b)
 // --> x<y: -1, x=y: 0, x>y: 1
 ```
 
 ```javascript
-const array = require('extra-array');
+const iterable = require('extra-iterable');
 
 var x = [1, 2];
-array.compare(x, [1, 2, 3]);
+iterable.compare(x, [1, 2, 3]);
 // -1
 
-array.compare(x, [1, 2]);
+iterable.compare(x, [1, 2]);
 // 0
 
-array.compare(x, [1, -2]);
+iterable.compare(x, [1, -2]);
 // 1
 
-array.compare(x, [1, -2], (a, b) => Math.abs(a) - Math.abs(b));
+iterable.compare(x, [1, -2], (a, b) => Math.abs(a) - Math.abs(b));
 // 0
 ```
 

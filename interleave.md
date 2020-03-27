@@ -1,28 +1,28 @@
-Places values of an array between another.
+Places values of an iterable between another.
 
 ```javascript
-array.interleave(x, y, [m], [n]);
-// x: an array
-// y: another array
+iterable.interleave(x, y, [m], [n]);
+// x: an iterable
+// y: another iterable
 // m: number of values from x (1)
 // n: number of values from y (1)
 ```
 
 ```javascript
-const array = require('extra-array');
+const iterable = require('extra-iterable');
 
 var x = [1, 2, 3, 4];
 var y = [10, 20, 30];
-array.interleave(x, [10]);
+iterable.interleave(x, [10]);
 // [1, 10, 2, 10, 3, 10, 4]
 
-array.interleave(x, y);
+iterable.interleave(x, y);
 // [1, 10, 2, 20, 3, 30, 4]
 
-array.interleave(x, y, 2);
+iterable.interleave(x, y, 2);
 // [1, 2, 10, 3, 4]
 
-array.interleave(x, y, 1, 2);
+iterable.interleave(x, y, 1, 2);
 // [1, 10, 20, 2, 30, 10, 3, 20, 30, 4]
 ```
 

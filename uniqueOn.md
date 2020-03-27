@@ -2,22 +2,22 @@ Removes duplicate elements.
 > Alternatives: [compare], [map].
 
 ```javascript
-array.uniqueOn(x, [fn], [ths]);
-// x:   an array
+iterable.uniqueOn(x, [fn], [ths]);
+// x:   an iterable
 // fn:  map function (v, i, x)
 // ths: this argument
 // --> unique values
 ```
 
 ```javascript
-const array = require('extra-array');
+const iterable = require('extra-iterable');
 
 var x = [1, 2, 3, 4, 2, 3];
-array.uniqueOn(x);
+iterable.uniqueOn(x);
 // [1, 2, 3, 4]
 
 var x = [1, 2, 3, 4, -2, -3];
-array.uniqueOn(x, v => Math.abs(v));
+iterable.uniqueOn(x, v => Math.abs(v));
 // [1, 2, 3, 4]
 ```
 
@@ -28,5 +28,5 @@ array.uniqueOn(x, v => Math.abs(v));
 - [List-Extra.unique(): elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#unique)
 - [List-Extra.uniqueBy(): elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#uniqueBy)
 
-[compare]: https://github.com/nodef/extra-array/wiki/unique
-[map]: https://github.com/nodef/extra-array/wiki/uniqueOn
+[compare]: https://github.com/nodef/extra-iterable/wiki/unique
+[map]: https://github.com/nodef/extra-iterable/wiki/uniqueOn

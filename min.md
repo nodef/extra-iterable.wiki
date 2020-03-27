@@ -2,19 +2,19 @@ Finds smallest value.
 > Alternatives: [compare], [map].
 
 ```javascript
-array.min(x, [fn]);
-// x:  an array
+iterable.min(x, [fn]);
+// x:  an iterable
 // fn: compare function (a, b)
 ```
 
 ```javascript
-const array = require('extra-array');
+const iterable = require('extra-iterable');
 
 var x = [1, 2, -3, -4];
-array.min(x);
+iterable.min(x);
 // -4
 
-array.min(x, (a, b) => Math.abs(a) - Math.abs(b));
+iterable.min(x, (a, b) => Math.abs(a) - Math.abs(b));
 // 1
 ```
 
@@ -22,5 +22,5 @@ array.min(x, (a, b) => Math.abs(a) - Math.abs(b));
 
 - [Math.min(): MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/min)
 
-[compare]: https://github.com/nodef/extra-array/wiki/min
-[map]: https://github.com/nodef/extra-array/wiki/minOn
+[compare]: https://github.com/nodef/extra-iterable/wiki/min
+[map]: https://github.com/nodef/extra-iterable/wiki/minOn

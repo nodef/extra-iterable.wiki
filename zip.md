@@ -29,5 +29,5 @@ var z = [0, 0, 0].values();
 - [Data.List.zipWith(): Haskell](http://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:zipWith)
 - [_.zipWith: lodash](https://lodash.com/docs/4.17.15#zipWith)
 - [zip: Python](https://www.programiz.com/python-programming/methods/built-in/zip)
-- [zip: Ruby](https://apidock.com/ruby/Array/zip)
+- [zip: Ruby](https://apidock.com/ruby/iterable/zip)
 - [List-Extra.zip(): elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#zip)

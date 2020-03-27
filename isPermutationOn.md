@@ -1,9 +1,9 @@
-Checks if array has a permutation.
+Checks if iterable has a permutation.
 > Alternatives: [compare], [map].
 
 ```javascript
-array.isPermutationOn(x, y, [fn], [ths]);
-// x:   an array
+iterable.isPermutationOn(x, y, [fn], [ths]);
+// x:   an iterable
 // y:   permutation?
 // fn:  map function (v, i, x)
 // ths: this argument
@@ -11,16 +11,16 @@ array.isPermutationOn(x, y, [fn], [ths]);
 ```
 
 ```javascript
-const array = require('extra-array');
+const iterable = require('extra-iterable');
 
 var x = [1, 2, 3, 4];
-array.isPermutationOn(x, [4, 3, 2, 1]);
+iterable.isPermutationOn(x, [4, 3, 2, 1]);
 // true
 
-array.isPermutationOn(x, [3, -1, -2, 4]);
+iterable.isPermutationOn(x, [3, -1, -2, 4]);
 // false
 
-array.isPermutationOn(x, [3, -1, -2, 4], v => Math.abs(v));
+iterable.isPermutationOn(x, [3, -1, -2, 4], v => Math.abs(v));
 // true
 ```
 
@@ -29,5 +29,5 @@ array.isPermutationOn(x, [3, -1, -2, 4], v => Math.abs(v));
 - [Data.List.permutations(): Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:permutations)
 - [List-Extra.isPermutationOf(): elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#isPermutationOf)
 
-[compare]: https://github.com/nodef/extra-array/wiki/isPermutation
-[map]: https://github.com/nodef/extra-array/wiki/isPermutationOn
+[compare]: https://github.com/nodef/extra-iterable/wiki/isPermutation
+[map]: https://github.com/nodef/extra-iterable/wiki/isPermutationOn

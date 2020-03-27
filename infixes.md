@@ -1,18 +1,18 @@
 Lists all possible infixes.
 
 ```javascript
-array.infixes(x);
-// x: an array
+iterable.infixes(x);
+// x: an iterable
 // --> ...infixes
 ```
 
 ```javascript
-const array = require('extra-array');
+const iterable = require('extra-iterable');
 
-[...array.infixes([1, 2])];
+[...iterable.infixes([1, 2])];
 // [ [], [ 1 ], [ 1, 2 ], [ 2 ] ]
 
-[...array.infixes([1, 2, 3])];
+[...iterable.infixes([1, 2, 3])];
 // [ [], [ 1 ], [ 1, 2 ], [ 1, 2, 3 ], [ 2 ], [ 2, 3 ], [ 3 ] ]
 ```
 

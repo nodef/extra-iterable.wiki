@@ -1,26 +1,26 @@
-Flattens nested array to given depth.
+Flattens nested iterable to given depth.
 
 ```javascript
-array.flat(x, [dep]);
-// x:   a nested array
+iterable.flat(x, [dep]);
+// x:   a nested iterable
 // dep: maximum depth (-1)
 ```
 
 ```javascript
-const array = require('extra-array');
+const iterable = require('extra-iterable');
 
 var x = [[1, 2], [3, [4, [5]]]];
-array.flat(x);
+iterable.flat(x);
 // [1, 2, 3, 4, 5]
 
-array.flat(x, 1);
+iterable.flat(x, 1);
 // [1, 2, 3, [4, [5]]]
 
-array.flat(x, 2);
+iterable.flat(x, 2);
 // [1, 2, 3, 4, [5]]
 ```
 
 ### references
 
-- [Array.prototype.flat(): MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/flat)
+- [iterable.prototype.flat(): MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/iterable/flat)
 - [_.flatten(): lodash](https://lodash.com/docs/#flatten)

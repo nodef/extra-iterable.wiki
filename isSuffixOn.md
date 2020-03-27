@@ -1,9 +1,9 @@
-Checks if array ends with a suffix.
+Checks if iterable ends with a suffix.
 > Alternatives: [compare], [map].
 
 ```javascript
-array.isSuffixOn(x, y, [fn], [ths]);
-// x:   an array
+iterable.isSuffixOn(x, y, [fn], [ths]);
+// x:   an iterable
 // y:   suffix?
 // fn:  map function (v, i, x)
 // ths: this argument
@@ -11,16 +11,16 @@ array.isSuffixOn(x, y, [fn], [ths]);
 ```
 
 ```javascript
-const array = require('extra-array');
+const iterable = require('extra-iterable');
 
 var x = [1, 2, 3, 4];
-array.isSuffixOn(x, [3, 4]);
+iterable.isSuffixOn(x, [3, 4]);
 // true
 
-array.isSuffixOn(x, [-3, -4]);
+iterable.isSuffixOn(x, [-3, -4]);
 // false
 
-array.isSuffixOn(x, [-3, -4], v => Math.abs(v));
+iterable.isSuffixOn(x, [-3, -4], v => Math.abs(v));
 // true
 ```
 
@@ -31,5 +31,5 @@ array.isSuffixOn(x, [-3, -4], v => Math.abs(v));
 - [ends-with: @jonschlinkert](https://www.npmjs.com/package/ends-with)
 - [List-Extra.isSuffixOf(): elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#isSuffixOf)
 
-[compare]: https://github.com/nodef/extra-array/wiki/isSuffix
-[map]: https://github.com/nodef/extra-array/wiki/isSuffixOn
+[compare]: https://github.com/nodef/extra-iterable/wiki/isSuffix
+[map]: https://github.com/nodef/extra-iterable/wiki/isSuffixOn

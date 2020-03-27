@@ -1,22 +1,22 @@
-Breaks array considering test as separator.
+Breaks iterable considering test as separator.
 
 ```javascript
-array.split(x, fn, [ths]);
-// x:   an array
+iterable.split(x, fn, [ths]);
+// x:   an iterable
 // fn:  test function (v, i, x)
 // ths: this argument
 // --> [...pieces]
 ```
 
 ```javascript
-const array = require('extra-array');
+const iterable = require('extra-iterable');
 
 var x = [1, 2, 4, 5, 7, 8, 9];
-array.split(x, v => v % 2===0);
+iterable.split(x, v => v % 2===0);
   // [[1], [5, 7], [9]]
 
 var x = [2, 4, 5, 6, 8];
-array.split(x, v => v % 2===0);
+iterable.split(x, v => v % 2===0);
 // [[5]]
 ```
 

@@ -1,22 +1,22 @@
-Gives values that cycle through an array.
+Gives values that cycle through an iterable.
 
 ```javascript
-array.cycle(x, n);
-// x: an array
+iterable.cycle(x, n);
+// x: an iterable
 // n: number of values
 ```
 
 ```javascript
-const array = require('extra-array');
+const iterable = require('extra-iterable');
 
 var x = [1, 2, 3];
-array.cycle(x, 2);
+iterable.cycle(x, 2);
 // [1, 2]
 
-array.cycle(x, 4);
+iterable.cycle(x, 4);
 // [1, 2, 3, 1]
 
-array.cycle(x, 6);
+iterable.cycle(x, 6);
 // [1, 2, 3, 1, 2, 3]
 ```
 

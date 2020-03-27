@@ -1,9 +1,9 @@
-Checks if array contains an infix.
+Checks if iterable contains an infix.
 > Alternatives: [compare], [map].
 
 ```javascript
-array.isInfixOn(x, y, [fn], [ths]);
-// x:   an array
+iterable.isInfixOn(x, y, [fn], [ths]);
+// x:   an iterable
 // y:   infix?
 // fn:  map function (v, i, x)
 // ths: this argument
@@ -11,16 +11,16 @@ array.isInfixOn(x, y, [fn], [ths]);
 ```
 
 ```javascript
-const array = require('extra-array');
+const iterable = require('extra-iterable');
 
 var x = [1, 2, 3, 4];
-array.isInfixOn(x, [2, 3]);
+iterable.isInfixOn(x, [2, 3]);
 // true
 
-array.isInfixOn(x, [-2, -3]);
+iterable.isInfixOn(x, [-2, -3]);
 // false
 
-array.isInfixOn(x, [-2, -3], v => Math.abs(v));
+iterable.isInfixOn(x, [-2, -3], v => Math.abs(v));
 // true
 ```
 
@@ -29,5 +29,5 @@ array.isInfixOn(x, [-2, -3], v => Math.abs(v));
 - [Data.List.isInfixOf(): Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:isInfixOf)
 - [List-Extra.isInfixOf(): elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#isInfixOf)
 
-[compare]: https://github.com/nodef/extra-array/wiki/isInfix
-[map]: https://github.com/nodef/extra-array/wiki/isInfixOn
+[compare]: https://github.com/nodef/extra-iterable/wiki/isInfix
+[map]: https://github.com/nodef/extra-iterable/wiki/isInfixOn

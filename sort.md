@@ -2,36 +2,36 @@ Arranges values in an order.
 > Alternatives: [compare], [compare-update], [map], [map-update].
 
 ```javascript
-array.sort(x, [fn]);
-// x:  an array
+iterable.sort(x, [fn]);
+// x:  an iterable
 // fn: compare function (a, b)
 ```
 
 ```javascript
-const array = require('extra-array');
+const iterable = require('extra-iterable');
 
 var x = [-2, -3, 1, 4];
-array.sort(x);
+iterable.sort(x);
 // [ -3, -2, 1, 4 ]
 
-array.sort(x, (a, b) => Math.abs(a) - Math.abs(b));
+iterable.sort(x, (a, b) => Math.abs(a) - Math.abs(b));
 // [ 1, -2, -3, 4 ]
 
 var x = ['D', 'B', 'a', 'c'];
-array.sort(x);
+iterable.sort(x);
 // [ 'B', 'D', 'a', 'c' ]
 
-array.sort(x, (a, b) => a.toLowerCase().localeCompare(b.toLowerCase()));
+iterable.sort(x, (a, b) => a.toLowerCase().localeCompare(b.toLowerCase()));
 // [ 'a', 'B', 'c', 'D' ]
 ```
 
 ### references
 
-- [Array.prototype.sort(): MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/sort)
+- [iterable.prototype.sort(): MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/iterable/sort)
 - [Data.Sort.sortBy(): Haskell](https://hackage.haskell.org/package/sort-1.0.0.0/docs/Data-Sort.html#v:sortBy)
-- [immutable-array-prototype: @azu](https://github.com/azu/immutable-array-prototype)
+- [immutable-iterable-prototype: @azu](https://github.com/azu/immutable-iterable-prototype)
 
-[compare]: https://github.com/nodef/extra-array/wiki/sort
-[compare-update]: https://github.com/nodef/extra-array/wiki/sort$
-[map]: https://github.com/nodef/extra-array/wiki/sortOn
-[map-update]: https://github.com/nodef/extra-array/wiki/sortOn$
+[compare]: https://github.com/nodef/extra-iterable/wiki/sort
+[compare-update]: https://github.com/nodef/extra-iterable/wiki/sort$
+[map]: https://github.com/nodef/extra-iterable/wiki/sortOn
+[map-update]: https://github.com/nodef/extra-iterable/wiki/sortOn$

@@ -1,18 +1,18 @@
 Lists all possible prefixes.
 
 ```javascript
-array.prefixes(x);
-// x: an array
+iterable.prefixes(x);
+// x: an iterable
 // --> ...prefixes
 ```
 
 ```javascript
-const array = require('extra-array');
+const iterable = require('extra-iterable');
 
-[...array.prefixes([1, 2])];
+[...iterable.prefixes([1, 2])];
 // [ [], [ 1 ], [ 1, 2 ] ]
 
-[...array.prefixes([1, 2, 3])];
+[...iterable.prefixes([1, 2, 3])];
 // [ [], [ 1 ], [ 1, 2 ], [ 1, 2, 3 ] ]
 ```
 

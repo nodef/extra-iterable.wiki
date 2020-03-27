@@ -2,17 +2,17 @@ Gets values except first.
 > Similar: [head], [tail], [init], [last].
 
 ```javascript
-array.tail(x);
-// x: an array
+iterable.tail(x);
+// x: an iterable
 ```
 
 ```javascript
-const array = require('extra-array');
+const iterable = require('extra-iterable');
 
-array.tail([1, 2, 3]);
+[...iterable.tail([1, 2, 3])];
 // [2, 3]
 
-array.tail([1]);
+[...iterable.tail([1])];
 // []
 ```
 
@@ -20,7 +20,7 @@ array.tail([1]);
 
 - [Data.List.tail(): Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:tail)
 
-[head]: https://github.com/nodef/extra-array/wiki/head
-[tail]: https://github.com/nodef/extra-array/wiki/tail
-[init]: https://github.com/nodef/extra-array/wiki/init
-[last]: https://github.com/nodef/extra-array/wiki/last
+[head]: https://github.com/nodef/extra-iterable/wiki/head
+[tail]: https://github.com/nodef/extra-iterable/wiki/tail
+[init]: https://github.com/nodef/extra-iterable/wiki/init
+[last]: https://github.com/nodef/extra-iterable/wiki/last

@@ -1,22 +1,22 @@
 Picks an arbitrary prefix.
 
 ```javascript
-array.prefix(x, [n], [r]);
-// x: an array
+iterable.prefix(x, [n], [r]);
+// x: an iterable
 // n: number of values (-1 => any)
 // r: random seed 0->1
 ```
 
 ```javascript
-const array = require('extra-array');
+const iterable = require('extra-iterable');
 
 var x = [1, 2, 3];
-array.prefix(x);
+iterable.prefix(x);
 // [1, 2]
 
-array.prefix(x, 1);
+iterable.prefix(x, 1);
 // [1]
 
-array.prefix(x, -1, 0.5);
+iterable.prefix(x, -1, 0.5);
 // [1, 2]
 ```

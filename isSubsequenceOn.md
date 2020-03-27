@@ -1,9 +1,9 @@
-Checks if array has a subsequence.
+Checks if iterable has a subsequence.
 > Alternatives: [compare], [map].
 
 ```javascript
-array.isSubsequenceOn(x, y, [fn], [ths]);
-// x:   an array
+iterable.isSubsequenceOn(x, y, [fn], [ths]);
+// x:   an iterable
 // y:   subsequence?
 // fn:  map function (v, i, x)
 // ths: this argument
@@ -11,16 +11,16 @@ array.isSubsequenceOn(x, y, [fn], [ths]);
 ```
 
 ```javascript
-const array = require('extra-array');
+const iterable = require('extra-iterable');
 
 var x = [1, 2, 3, 4];
-array.isSubsequenceOn(x, [2, 4]);
+iterable.isSubsequenceOn(x, [2, 4]);
 // true
 
-array.isSubsequenceOn(x, [-2, -4]);
+iterable.isSubsequenceOn(x, [-2, -4]);
 // false
 
-array.isSubsequenceOn(x, [-2, -4], v => Math.abs(v));
+iterable.isSubsequenceOn(x, [-2, -4], v => Math.abs(v));
 // true
 ```
 
@@ -29,5 +29,5 @@ array.isSubsequenceOn(x, [-2, -4], v => Math.abs(v));
 - [Data.List.isSubsequenceOf(): Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:isSubsequenceOf)
 - [List-Extra.isSubsequenceOf(): elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#isSubsequenceOf)
 
-[compare]: https://github.com/nodef/extra-array/wiki/isSubsequence
-[map]: https://github.com/nodef/extra-array/wiki/isSubsequenceOn
+[compare]: https://github.com/nodef/extra-iterable/wiki/isSubsequence
+[map]: https://github.com/nodef/extra-iterable/wiki/isSubsequenceOn

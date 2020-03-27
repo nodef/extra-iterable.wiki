@@ -2,25 +2,25 @@ Counts values which satisfy a test.
 > Alternatives: [one], [all].
 
 ```javascript
-array.count(x, v, [fn]);
-// x:   an array
+iterable.count(x, v, [fn]);
+// x:   an iterable
 // fn:  test function (v, i, x)
 // ths: this argument
 ```
 
 ```javascript
-const array = require('extra-array');
+const iterable = require('extra-iterable');
 
 var x = [1, 1, 2, 2, 4];
-array.count(x, v => v % 2 === 0);
+iterable.count(x, v => v % 2 === 0);
 // 3
 ```
 
 ### references
 
-- [count-array-values: @zeke](https://www.npmjs.com/package/count-array-values)
+- [count-iterable-values: @zeke](https://www.npmjs.com/package/count-iterable-values)
 - [_.countBy(): lodash](https://lodash.com/docs/4.17.15#countBy)
 - [List-Extra.count(): elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#count)
 
-[one]: https://github.com/nodef/extra-array/wiki/count
-[all]: https://github.com/nodef/extra-array/wiki/countOn
+[one]: https://github.com/nodef/extra-iterable/wiki/count
+[all]: https://github.com/nodef/extra-iterable/wiki/countOn

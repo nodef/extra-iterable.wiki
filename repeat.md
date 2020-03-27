@@ -1,19 +1,19 @@
-Repeats an array given times.
+Repeats an iterable given times.
 
 ```javascript
-array.repeat(x, n)
-// x: an array
+iterable.repeat(x, n)
+// x: an iterable
 // n: times
 ```
 
 ```javascript
-const array = require('extra-array');
+const iterable = require('extra-iterable');
 
 var x = [1, 2];
-array.repeat(x, 2);
+iterable.repeat(x, 2);
 // [1, 2, 1, 2]
 
-array.repeat(x, 3);
+iterable.repeat(x, 3);
 // [1, 2, 1, 2, 1, 2]
 ```
 

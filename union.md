@@ -1,22 +1,22 @@
-Gives values present in any array.
+Gives values present in any iterable.
 > Alternatives: [compare], [compare-update], [map], [map-update].
 
 ```javascript
-array.union(x, y, [fn]);
-// x:  an array
-// y:  another array
+iterable.union(x, y, [fn]);
+// x:  an iterable
+// y:  another iterable
 // fn: compare function (a, b)
 ```
 
 ```javascript
-const array = require('extra-array');
+const iterable = require('extra-iterable');
 
 var x = [1, 2, 3, 4];
-array.union(x, [2, 3, 5]);
+iterable.union(x, [2, 3, 5]);
 // [1, 2, 3, 4, 5]
 
 var x = [1, 2, 3, 4];
-array.union(x, [-2, -3, -5], (a, b) => Math.abs(a) - Math.abs(b));
+iterable.union(x, [-2, -3, -5], (a, b) => Math.abs(a) - Math.abs(b));
 // [1, 2, 3, 4, -5]
 ```
 
@@ -26,7 +26,7 @@ array.union(x, [-2, -3, -5], (a, b) => Math.abs(a) - Math.abs(b));
 - [Data.Set.union(): Haskell](http://hackage.haskell.org/package/containers-0.6.2.1/docs/Data-Set.html#v:union)
 - [Set.union(): Python](https://www.programiz.com/python-programming/methods/set/union)
 
-[compare]: https://github.com/nodef/extra-array/wiki/union
-[compare-update]: https://github.com/nodef/extra-array/wiki/union$
-[map]: https://github.com/nodef/extra-array/wiki/unionOn
-[map-update]: https://github.com/nodef/extra-array/wiki/unionOn$
+[compare]: https://github.com/nodef/extra-iterable/wiki/union
+[compare-update]: https://github.com/nodef/extra-iterable/wiki/union$
+[map]: https://github.com/nodef/extra-iterable/wiki/unionOn
+[map-update]: https://github.com/nodef/extra-iterable/wiki/unionOn$

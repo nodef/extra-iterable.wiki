@@ -2,20 +2,20 @@ Finds largest value.
 > Alternatives: [compare], [map].
 
 ```javascript
-array.maxOn(x, [fn], [ths]);
-// x:   an array
+iterable.maxOn(x, [fn], [ths]);
+// x:   an iterable
 // fn:  map function (v, i, x)
 // ths: this argument
 ```
 
 ```javascript
-const array = require('extra-array');
+const iterable = require('extra-iterable');
 
 var x = [1, 2, -3, -4];
-array.maxOn(x);
+iterable.maxOn(x);
 // 2
 
-array.maxOn(x, v => Math.abs(v));
+iterable.maxOn(x, v => Math.abs(v));
 // -4
 ```
 
@@ -23,5 +23,5 @@ array.maxOn(x, v => Math.abs(v));
 
 - [Math.max(): MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/max)
 
-[compare]: https://github.com/nodef/extra-array/wiki/max
-[map]: https://github.com/nodef/extra-array/wiki/maxOn
+[compare]: https://github.com/nodef/extra-iterable/wiki/max
+[map]: https://github.com/nodef/extra-iterable/wiki/maxOn

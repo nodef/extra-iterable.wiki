@@ -2,19 +2,19 @@ Keeps similar values together and in order.
 > Alternatives: [compare], [map].
 
 ```javascript
-array.group(x, [fn]);
-// x:  an array
+iterable.group(x, [fn]);
+// x:  an iterable
 // fn: compare function (a, b)
 ```
 
 ```javascript
-const array = require('extra-array');
+const iterable = require('extra-iterable');
 
 var x = [1, 2, 2, -2, -2, 4];
-array.group(x);
+iterable.group(x);
 // [[1], [2, 2], [-2, -2], [4]]
 
-array.group(x, (a, b) => Math.abs(a) - Math.abs(b));
+iterable.group(x, (a, b) => Math.abs(a) - Math.abs(b));
 // [[1], [2, 2, -2, -2], [4]]
 ```
 
@@ -24,5 +24,5 @@ array.group(x, (a, b) => Math.abs(a) - Math.abs(b));
 - [List-Extra.group(): elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#group)
 - [List-Extra.groupWhile(): elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#groupWhile)
 
-[compare]: https://github.com/nodef/extra-array/wiki/group
-[map]: https://github.com/nodef/extra-array/wiki/groupOn
+[compare]: https://github.com/nodef/extra-iterable/wiki/group
+[map]: https://github.com/nodef/extra-iterable/wiki/groupOn

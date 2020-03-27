@@ -1,21 +1,21 @@
-Breaks array after given indices.
+Breaks iterable after given indices.
 > Alternatives: [left], [right].
 
 ```javascript
-array.cutRight(x, is);
-// x:  an array
+iterable.cutRight(x, is);
+// x:  an iterable
 // is: split indices (sorted)
 // --> [...pieces]
 ```
 
 ```javascript
-const array = require('extra-array');
+const iterable = require('extra-iterable');
 
 var x = [1, 2, 3, 4, 5];
-array.cutRight(x, [1, 3]);
+iterable.cutRight(x, [1, 3]);
 // [[1, 2], [3, 4], [5]]
 
-array.cutRight(x, [0, 4]);
+iterable.cutRight(x, [0, 4]);
 // [[1], [2, 3, 4, 5], []]
 ```
 
@@ -29,5 +29,5 @@ array.cutRight(x, [0, 4]);
 - [Data.List.span(): Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:span)
 - [Data.List.break(): Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:break)
 
-[left]: https://github.com/nodef/extra-array/wiki/cut
-[right]: https://github.com/nodef/extra-array/wiki/cutRight
+[left]: https://github.com/nodef/extra-iterable/wiki/cut
+[right]: https://github.com/nodef/extra-iterable/wiki/cutRight

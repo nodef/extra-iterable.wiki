@@ -1,18 +1,18 @@
 Lists all possible suffixes.
 
 ```javascript
-array.suffixes(x);
-// x: an array
+iterable.suffixes(x);
+// x: an iterable
 // --> ...suffixes
 ```
 
 ```javascript
-const array = require('extra-array');
+const iterable = require('extra-iterable');
 
-[...array.suffixes([1, 2])];
+[...iterable.suffixes([1, 2])];
 // [ [ 1, 2 ], [ 2 ], [] ]
 
-[...array.suffixes([1, 2, 3])];
+[...iterable.suffixes([1, 2, 3])];
 // [ [ 1, 2, 3 ], [ 2, 3 ], [ 3 ], [] ]
 ```
 

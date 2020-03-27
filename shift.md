@@ -3,31 +3,31 @@ Removes first value.
 > Similar: [push], [pop], [shift], [unshift].
 
 ```javascript
-array.shift(x);
-// x: an array
-// --> [value, array]
+iterable.shift(x);
+// x: an iterable
+// --> [value, iterable]
 ```
 
 ```javascript
-const array = require('extra-array');
+const iterable = require('extra-iterable');
 
 var x = [1, 2, 3];
-array.shift(x);
+iterable.shift(x);
 // [1, [2, 3]]
 
 var x = [1, 2, 3, 4];
-array.shift(x);
+iterable.shift(x);
 // [1, [2, 3, 4]]
 ```
 
 ### references
 
-- [Array.prototype.shift(): MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/shift)
-- [immutable-array-prototype: @azu](https://github.com/azu/immutable-array-prototype)
+- [iterable.prototype.shift(): MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/iterable/shift)
+- [immutable-iterable-prototype: @azu](https://github.com/azu/immutable-iterable-prototype)
 
-[default]: https://github.com/nodef/extra-array/wiki/shift
-[update]: https://github.com/nodef/extra-array/wiki/shift$
-[push]: https://github.com/nodef/extra-array/wiki/push
-[pop]: https://github.com/nodef/extra-array/wiki/pop
-[shift]: https://github.com/nodef/extra-array/wiki/shift
-[unshift]: https://github.com/nodef/extra-array/wiki/unshift
+[default]: https://github.com/nodef/extra-iterable/wiki/shift
+[update]: https://github.com/nodef/extra-iterable/wiki/shift$
+[push]: https://github.com/nodef/extra-iterable/wiki/push
+[pop]: https://github.com/nodef/extra-iterable/wiki/pop
+[shift]: https://github.com/nodef/extra-iterable/wiki/shift
+[unshift]: https://github.com/nodef/extra-iterable/wiki/unshift
