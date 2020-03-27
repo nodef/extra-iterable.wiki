@@ -11,11 +11,11 @@ iterable.unshift(x, ...vs);
 ```javascript
 const iterable = require('extra-iterable');
 
-var x = [3, 4].values();
-[...iterable.unshift(x, 2)];
+var x = [3, 4];
+[...iterable.unshift(x.values(), 2)];
 // [ 2, 3, 4 ]
 
-[...iterable.unshift(x, 1, 2)];
+[...iterable.unshift(x.values(), 1, 2)];
 // [ 1, 2, 3, 4 ]
 ```
 
