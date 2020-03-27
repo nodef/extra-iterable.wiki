@@ -6,18 +6,17 @@ iterable.uniqueOn(x, [fn], [ths]);
 // x:   an iterable
 // fn:  map function (v, i, x)
 // ths: this argument
-// --> unique values
 ```
 
 ```javascript
 const iterable = require('extra-iterable');
 
-var x = [1, 2, 3, 4, 2, 3];
-iterable.uniqueOn(x);
+var x = [1, 2, 3, 4, 2, 3].values();
+[...iterable.uniqueOn(x)];
 // [1, 2, 3, 4]
 
-var x = [1, 2, 3, 4, -2, -3];
-iterable.uniqueOn(x, v => Math.abs(v));
+var x = [1, 2, 3, 4, -2, -3].values();
+[...iterable.uniqueOn(x, v => Math.abs(v))];
 // [1, 2, 3, 4]
 ```
 

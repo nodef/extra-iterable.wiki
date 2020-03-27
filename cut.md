@@ -5,17 +5,17 @@ Breaks iterable at given indices.
 iterable.cut(x, is);
 // x:  an iterable
 // is: split indices (sorted)
-// --> [...pieces]
+// --> ...pieces
 ```
 
 ```javascript
 const iterable = require('extra-iterable');
 
 var x = [1, 2, 3, 4, 5];
-iterable.cut(x, [1, 3]);
+[...iterable.cut(x, [1, 3])];
 // [[1], [2, 3], [4, 5]]
 
-iterable.cut(x, [0, 4]);
+[...iterable.cut(x, [0, 4])];
 // [[], [1, 2, 3, 4], [5]]
 ```
 

@@ -4,7 +4,6 @@ Checks if value is a list (not string).
 ```javascript
 iterable.isList(v);
 // v: value
-// --> true if list
 ```
 
 ```javascript

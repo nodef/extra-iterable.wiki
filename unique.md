@@ -5,18 +5,17 @@ Removes duplicate elements.
 iterable.unique(x, [fn]);
 // x:  an iterable
 // fn: compare function (a, b)
-// --> unique values
 ```
 
 ```javascript
 const iterable = require('extra-iterable');
 
-var x = [1, 2, 3, 4, 2, 3];
-iterable.unique(x);
+var x = [1, 2, 3, 4, 2, 3].values();
+[...iterable.unique(x)];
 // [1, 2, 3, 4]
 
-var x = [1, 2, 3, 4, -2, -3];
-iterable.unique(x, (a, b) => Math.abs(a) - Math.abs(b));
+var x = [1, 2, 3, 4, -2, -3].values();
+[...iterable.unique(x, (a, b) => Math.abs(a) - Math.abs(b))];
 // [1, 2, 3, 4]
 ```
 

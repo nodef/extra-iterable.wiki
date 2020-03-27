@@ -12,10 +12,10 @@ iterable.groupOn(x, [fn], [ths]);
 const iterable = require('extra-iterable');
 
 var x = [1, 2, 2, -2, -2, 4];
-iterable.groupOn(x);
+[...iterable.groupOn(x)];
 // [[1], [2, 2], [-2, -2], [4]]
 
-iterable.groupOn(x, v => Math.abs(v));
+[...iterable.groupOn(x, v => Math.abs(v))];
 // [[1], [2, 2, -2, -2], [4]]
 ```
 

@@ -4,7 +4,6 @@ Checks if value is iterable.
 ```javascript
 iterable.is(v);
 // v: value
-// --> true if iterable
 ```
 
 ```javascript

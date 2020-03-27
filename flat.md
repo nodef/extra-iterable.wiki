@@ -10,17 +10,17 @@ iterable.flat(x, [dep]);
 const iterable = require('extra-iterable');
 
 var x = [[1, 2], [3, [4, [5]]]];
-iterable.flat(x);
+[...iterable.flat(x)];
 // [1, 2, 3, 4, 5]
 
-iterable.flat(x, 1);
+[...iterable.flat(x, 1)];
 // [1, 2, 3, [4, [5]]]
 
-iterable.flat(x, 2);
+[...iterable.flat(x, 2)];
 // [1, 2, 3, 4, [5]]
 ```
 
 ### references
 
-- [iterable.prototype.flat(): MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/iterable/flat)
+- [Array.prototype.flat(): MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/flat)
 - [_.flatten(): lodash](https://lodash.com/docs/#flatten)

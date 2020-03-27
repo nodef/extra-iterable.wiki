@@ -12,13 +12,13 @@ iterable.difference(x, y, [fn]);
 const iterable = require('extra-iterable');
 
 var x = [1, 2, 3, 4, 5];
-iterable.difference(x, [2, 4]);
+[...iterable.difference(x, [2, 4])];
 // [1, 3, 5]
 
-iterable.difference(x, [-2, -4]);
+[...iterable.difference(x, [-2, -4])];
 // [1, 2, 3, 4, 5]
 
-iterable.difference(x, [-2, -4], (a, b) => Math.abs(a) - Math.abs(b));
+[...iterable.difference(x, [-2, -4], (a, b) => Math.abs(a) - Math.abs(b))];
 // [1, 3, 5]
 ```
 

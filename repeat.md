@@ -10,10 +10,10 @@ iterable.repeat(x, n)
 const iterable = require('extra-iterable');
 
 var x = [1, 2];
-iterable.repeat(x, 2);
+[...iterable.repeat(x, 2)];
 // [1, 2, 1, 2]
 
-iterable.repeat(x, 3);
+[...iterable.repeat(x, 3)];
 // [1, 2, 1, 2, 1, 2]
 ```
 

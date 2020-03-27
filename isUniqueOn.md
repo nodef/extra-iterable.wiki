@@ -6,7 +6,6 @@ iterable.isUniqueOn(x, [fn], [ths]);
 // x:   an iterable
 // fn:  map function (v, i, x)
 // ths: this argument
-// --> true if no duplicates
 ```
 
 ```javascript

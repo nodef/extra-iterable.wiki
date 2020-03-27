@@ -12,10 +12,10 @@ iterable.intersection(x, y, [fn]);
 const iterable = require('extra-iterable');
 
 var x = [1, 2, 3, 4];
-iterable.intersection(x, [2, 3, 5]);
+[...iterable.intersection(x, [2, 3, 5])];
 // [2, 3]
 
-iterable.intersection(x, [-2, -3, -5], (a, b) => Math.abs(a) - Math.abs(b));
+[...iterable.intersection(x, [-2, -3, -5], (a, b) => Math.abs(a) - Math.abs(b))];
 // [2, 3]
 ```
 

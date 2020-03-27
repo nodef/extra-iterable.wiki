@@ -1,5 +1,5 @@
 Gives values present in any iterable.
-> Alternatives: [compare], [compare-update], [map], [map-update].
+> Alternatives: [compare], [map].
 
 ```javascript
 iterable.union(x, y, [fn]);
@@ -12,11 +12,11 @@ iterable.union(x, y, [fn]);
 const iterable = require('extra-iterable');
 
 var x = [1, 2, 3, 4];
-iterable.union(x, [2, 3, 5]);
+[...iterable.union(x, [2, 3, 5])];
 // [1, 2, 3, 4, 5]
 
 var x = [1, 2, 3, 4];
-iterable.union(x, [-2, -3, -5], (a, b) => Math.abs(a) - Math.abs(b));
+[...iterable.union(x, [-2, -3, -5], (a, b) => Math.abs(a) - Math.abs(b))];
 // [1, 2, 3, 4, -5]
 ```
 
@@ -27,6 +27,4 @@ iterable.union(x, [-2, -3, -5], (a, b) => Math.abs(a) - Math.abs(b));
 - [Set.union(): Python](https://www.programiz.com/python-programming/methods/set/union)
 
 [compare]: https://github.com/nodef/extra-iterable/wiki/union
-[compare-update]: https://github.com/nodef/extra-iterable/wiki/union$
 [map]: https://github.com/nodef/extra-iterable/wiki/unionOn
-[map-update]: https://github.com/nodef/extra-iterable/wiki/unionOn$

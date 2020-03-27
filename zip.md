@@ -11,8 +11,8 @@ iterable.zip(x, [fn], [ths]);
 ```javascript
 const iterable = require('extra-iterable');
 
-var x = [1, 2, 3];
-var y = new Set([4, 5, 6]);
+var x = [1, 2, 3].values();
+var y = [4, 5, 6].values();
 var z = [0, 0, 0].values();
 [...iterable.zip([x, y])];
 // [ [ 1, 4 ], [ 2, 5 ], [ 3, 6 ] ]
@@ -29,5 +29,5 @@ var z = [0, 0, 0].values();
 - [Data.List.zipWith(): Haskell](http://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:zipWith)
 - [_.zipWith: lodash](https://lodash.com/docs/4.17.15#zipWith)
 - [zip: Python](https://www.programiz.com/python-programming/methods/built-in/zip)
-- [zip: Ruby](https://apidock.com/ruby/iterable/zip)
+- [zip: Ruby](https://apidock.com/ruby/Array/zip)
 - [List-Extra.zip(): elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#zip)

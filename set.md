@@ -1,10 +1,9 @@
 Sets value at index (+ve, -ve).
-> Alternatives: [default], [update].
 
 ```javascript
 iterable.set(x, i, v);
 // x: an iterable
-// i: index (-ve: from right)
+// i: index
 // v: value
 // --> set iterable
 ```
@@ -13,10 +12,10 @@ iterable.set(x, i, v);
 const iterable = require('extra-iterable');
 
 var x = [2, 4, 6, 8];
-iterable.set(x, 1, -4);
+[...iterable.set(x, 1, -4)];
 // [2, -4, 6, 8]
 
-iterable.set(x, -1, -8);
+[...iterable.set(x, 3, -8)];
 // [2, 4, 6, -8]
 ```
 

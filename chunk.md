@@ -4,17 +4,17 @@ Splits iterable into chunks of given size.
 iterable.chunk(x, [n]);
 // x: an iterable
 // n: chunk size (1)
-// --> chunks
+// --> ...chunks
 ```
 
 ```javascript
 const iterable = require('extra-iterable');
 
 var x = [1, 2, 3, 4, 5];
-iterable.chunk(x, 2);
+[...iterable.chunk(x, 2)];
 // [ [ 1, 2 ], [ 3, 4 ], [ 5 ] ]
 
-iterable.chunk(x, 3);
+[...iterable.chunk(x, 3)];
 // [ [ 1, 2, 3 ], [ 4, 5 ] ]
 ```
 

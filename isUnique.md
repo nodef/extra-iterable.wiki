@@ -5,7 +5,6 @@ Checks if there are no duplicate values.
 iterable.isUnique(x, [fn]);
 // x:  an iterable
 // fn: compare function (a, b)
-// --> true if no duplicates
 ```
 
 ```javascript
