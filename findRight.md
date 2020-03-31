@@ -15,7 +15,6 @@ var x = [1, 2, 3, 4, 5];
 iterable.findRight(x, v => v % 2 == 0);
 // 4              ^
 
-var x = [1, 2, 3, 4, 5];
 iterable.findRight(x, v => v % 2 == 1);
 // 5                 ^
 ```

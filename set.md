@@ -1,11 +1,10 @@
-Sets value at index (+ve, -ve).
+Sets value at index.
 
 ```javascript
 iterable.set(x, i, v);
 // x: an iterable
 // i: index
 // v: value
-// --> set iterable
 ```
 
 ```javascript

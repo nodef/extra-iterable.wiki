@@ -6,7 +6,6 @@ iterable.isPrefix(x, y, [fn]);
 // x:  an iterable
 // y:  prefix?
 // fn: compare function (a, b)
-// --> true if prefix
 ```
 
 ```javascript

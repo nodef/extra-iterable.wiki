@@ -12,11 +12,12 @@ iterable.union(x, y, [fn]);
 const iterable = require('extra-iterable');
 
 var x = [1, 2, 3, 4];
-[...iterable.union(x, [2, 3, 5])];
+var y = [2, 3, 5];
+[...iterable.union(x, y)];
 // [1, 2, 3, 4, 5]
 
-var x = [1, 2, 3, 4];
-[...iterable.union(x, [-2, -3, -5], (a, b) => Math.abs(a) - Math.abs(b))];
+var y = [-2, -3, -5];
+[...iterable.union(x, y, (a, b) => Math.abs(a) - Math.abs(b))];
 // [1, 2, 3, 4, -5]
 ```
 

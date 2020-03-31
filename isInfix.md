@@ -6,7 +6,6 @@ iterable.isInfix(x, y, [fn]);
 // x:  an iterable
 // y:  infix?
 // fn: compare function (a, b)
-// --> true if infix
 ```
 
 ```javascript

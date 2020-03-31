@@ -1,5 +1,5 @@
 Checks if value is a list (not string).
-> Alternatives: [is], [isList].
+> Alternatives: [is], [isList], [isIterator].
 
 ```javascript
 iterable.isList(v);
@@ -25,3 +25,4 @@ iterable.isList(1);
 
 [is]: https://github.com/nodef/extra-iterable/wiki/is
 [isList]: https://github.com/nodef/extra-iterable/wiki/isList
+[isIterator]: https://github.com/nodef/extra-iterable/wiki/isIterator

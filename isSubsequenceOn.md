@@ -2,24 +2,24 @@ Checks if iterable has a subsequence.
 > Alternatives: [compare], [map].
 
 ```javascript
-iterable.isSubsequence(x, y, [fn]);
-// x:  an iterable
-// y:  subsequence?
-// fn: compare function (a, b)
-// --> true if subsequence
+iterable.isSubsequenceOn(x, y, [fn], [ths]);
+// x:   an iterable
+// y:   subsequence?
+// fn:  map function (v, i, x)
+// ths: this argument
 ```
 
 ```javascript
 const iterable = require('extra-iterable');
 
 var x = [1, 2, 3, 4];
-iterable.isSubsequence(x, [2, 4]);
+iterable.isSubsequenceOn(x, [2, 4]);
 // true
 
-iterable.isSubsequence(x, [-2, -4]);
+iterable.isSubsequenceOn(x, [-2, -4]);
 // false
 
-iterable.isSubsequence(x, [-2, -4], (a, b) => Math.abs(a) - Math.abs(b));
+iterable.isSubsequenceOn(x, [-2, -4], v => Math.abs(v));
 // true
 ```
 

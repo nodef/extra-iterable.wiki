@@ -11,9 +11,9 @@ iterable.split(x, fn, [ths]);
 ```javascript
 const iterable = require('extra-iterable');
 
-var x = [1, 2, 4, 5, 7, 8, 9];
+var x = [1, 2, 2, 3, 5, 4, 4, 7];
 [...iterable.split(x, v => v % 2 === 0)];
-// [[1], [5, 7], [9]]
+// [[1], [3, 5], [7]]
 
 var x = [2, 4, 5, 6, 8];
 [...iterable.split(x, v => v % 2 === 0)];

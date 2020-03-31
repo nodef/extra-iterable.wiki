@@ -12,16 +12,19 @@ iterable.compare(x, y, [fn]);
 const iterable = require('extra-iterable');
 
 var x = [1, 2];
-iterable.compare(x, [1, 2, 3]);
+var y = [1, 2, 3];
+iterable.compare(x, y);
 // -1
 
-iterable.compare(x, [1, 2]);
+var y = [1, 2];
+iterable.compare(x, y);
 // 0
 
-iterable.compare(x, [1, -2]);
+var y = [1, -2];
+iterable.compare(x, y);
 // 1
 
-iterable.compare(x, [1, -2], (a, b) => Math.abs(a) - Math.abs(b));
+iterable.compare(x, y, (a, b) => Math.abs(a) - Math.abs(b));
 // 0
 ```
 

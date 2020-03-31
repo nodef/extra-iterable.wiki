@@ -1,4 +1,4 @@
-Splits iterable into chunks of given size.
+Breaks iterable into chunks of given size.
 
 ```javascript
 iterable.chunk(x, [n]);

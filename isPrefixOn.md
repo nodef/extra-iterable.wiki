@@ -7,7 +7,6 @@ iterable.isPrefixOn(x, y, [fn], [ths]);
 // y:   prefix?
 // fn   map function (v, i, x)
 // ths: this argument
-// --> true if prefix
 ```
 
 ```javascript

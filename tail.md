@@ -9,10 +9,12 @@ iterable.tail(x);
 ```javascript
 const iterable = require('extra-iterable');
 
-[...iterable.tail([1, 2, 3])];
+var x = [1, 2, 3];
+[...iterable.tail(x)];
 // [2, 3]
 
-[...iterable.tail([1])];
+var x = [1];
+[...iterable.tail(x)];
 // []
 ```
 

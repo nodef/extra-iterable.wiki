@@ -7,7 +7,6 @@ iterable.isDisjointOn(x, y, [fn], [ths]);
 // y:   another iterable
 // fn:  map function (v, i, x)
 // ths: this argument
-// --> true if disjoint
 ```
 
 ```javascript

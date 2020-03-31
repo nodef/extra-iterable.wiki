@@ -6,7 +6,6 @@ iterable.isDisjoint(x, y, [fn]);
 // x:  an iterable
 // y:  another iterable
 // fn: compare function (a, b)
-// --> true if disjoint
 ```
 
 ```javascript

@@ -1,11 +1,11 @@
-Gets value at indices (+ve, -ve).
+Gets value at indices.
 > Alternatives: [one], [all], [fractional].
 
 ```javascript
 iterable.getAll(x, is);
 // x:  an iterable
-// is: indices (-ve: from right)
-// --> [...values]
+// is: indices (sorted)
+// --> ...values
 ```
 
 ```javascript
@@ -15,8 +15,8 @@ var x = [2, 4, 6, 8];
 [...iterable.getAll(x, [1, 2])];
 // [4, 6]
 
-[...iterable.getAll(x, [-1, -2])];
-// [8, 6]
+[...iterable.getAll(x, [1, 3])];
+// [4, 8]
 ```
 
 ### references

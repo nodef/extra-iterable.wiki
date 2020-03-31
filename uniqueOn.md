@@ -1,4 +1,4 @@
-Removes duplicate elements.
+Removes duplicate values.
 > Alternatives: [compare], [map].
 
 ```javascript
@@ -11,11 +11,11 @@ iterable.uniqueOn(x, [fn], [ths]);
 ```javascript
 const iterable = require('extra-iterable');
 
-var x = [1, 2, 3, 4, 2, 3].values();
+var x = [1, 2, 3, 4, 2, 3];
 [...iterable.uniqueOn(x)];
 // [1, 2, 3, 4]
 
-var x = [1, 2, 3, 4, -2, -3].values();
+var x = [1, 2, 3, 4, -2, -3];
 [...iterable.uniqueOn(x, v => Math.abs(v))];
 // [1, 2, 3, 4]
 ```

@@ -1,23 +1,22 @@
 Appends iterables to the end.
 
 ```javascript
-iterable.concat(x, ...ys);
-// x:  an iterable
-// ys: iterables to append
+iterable.concat(...xs);
+// xs: iterables
 ```
 
 ```javascript
 const iterable = require('extra-iterable');
 
 var x = [1, 2];
-[...iterable.concat(x, [3,  4])];
+var y = [3, 4];
+[...iterable.concat(x, y)];
 // [1, 2, 3, 4]
 
-var y = [5, 6];
 [...iterable.concat(x, y, y)];
 // [
 //   1, 2,
-//   5, 6, 5, 6
+//   3, 4, 3, 4
 // ]
 ```
 

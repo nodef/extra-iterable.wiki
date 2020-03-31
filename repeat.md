@@ -3,7 +3,7 @@ Repeats an iterable given times.
 ```javascript
 iterable.repeat(x, n)
 // x: an iterable
-// n: times
+// n: times (-1 => Inf)
 ```
 
 ```javascript

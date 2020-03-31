@@ -13,11 +13,12 @@ iterable.unionOn(x, y, [fn], [ths]);
 const iterable = require('extra-iterable');
 
 var x = [1, 2, 3, 4];
-[...iterable.unionOn(x, [2, 3, 5])];
+var y = [2, 3, 5];
+[...iterable.unionOn(x, y)];
 // [1, 2, 3, 4, 5]
 
-var x = [1, 2, 3, 4];
-[...iterable.unionOn(x, [-2, -3, -5], v => Math.abs(v))];
+var y = [-2, -3, -5];
+[...iterable.unionOn(x, y, v => Math.abs(v))];
 // [1, 2, 3, 4, -5]
 ```
 

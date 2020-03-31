@@ -7,7 +7,6 @@ iterable.isSuffixOn(x, y, [fn], [ths]);
 // y:   suffix?
 // fn:  map function (v, i, x)
 // ths: this argument
-// --> true if suffix
 ```
 
 ```javascript

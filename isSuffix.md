@@ -6,7 +6,6 @@ iterable.isSuffix(x, y, [fn]);
 // x:  an iterable
 // y:  suffix?
 // fn: compare function (a, b)
-// --> true if suffix
 ```
 
 ```javascript

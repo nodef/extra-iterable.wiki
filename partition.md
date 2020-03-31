@@ -1,4 +1,4 @@
-Breaks iterable into values, by test.
+Segregates iterable keeping similar values together.
 > Alternatives: [compare], [map].
 
 ```javascript
@@ -6,7 +6,7 @@ iterable.partition(x, fn, [ths]);
 // x:   an iterable
 // fn:  test function (v, i, x)
 // ths: this argument
-// --> [[...satisfies], [...doesnt]]
+// --> [satisfies, doesnt]
 ```
 
 ```javascript

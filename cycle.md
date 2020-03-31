@@ -3,7 +3,7 @@ Gives values that cycle through an iterable.
 ```javascript
 iterable.cycle(x, n);
 // x: an iterable
-// n: number of values
+// n: number of values (-1 => Inf)
 ```
 
 ```javascript

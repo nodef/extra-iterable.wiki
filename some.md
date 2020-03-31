@@ -1,0 +1,27 @@
+Checks if any value satisfies a test.
+> Similar: [some], [every].
+
+```javascript
+iterable.some(x, [fn]);
+// x:   an iterable
+// fn:  test function (v, i, x)
+// ths: this argument
+```
+
+```javascript
+const iterable = require('extra-iterable');
+
+var x = [1, 2, -3, -4];
+iterable.some(x, v => v > 10);
+// false
+
+iterable.some(x, v => v < 0);
+// true
+```
+
+### references
+
+- [Math.max(): MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/max)
+
+[some]: https://github.com/nodef/extra-iterable/wiki/some
+[every]: https://github.com/nodef/extra-iterable/wiki/every
