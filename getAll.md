@@ -1,5 +1,5 @@
 Gets value at indices.
-> Alternatives: [one], [all], [fractional].
+> Alternatives: [one], [all].
 
 ```javascript
 iterable.getAll(x, is);
@@ -25,4 +25,3 @@ var x = [2, 4, 6, 8];
 
 [one]: https://github.com/nodef/extra-iterable/wiki/get
 [all]: https://github.com/nodef/extra-iterable/wiki/getAll
-[fractional]: https://github.com/nodef/extra-iterable/wiki/getLerp

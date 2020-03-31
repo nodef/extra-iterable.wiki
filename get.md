@@ -1,5 +1,5 @@
 Gets value at index.
-> Similar: [one], [all], [fractional].
+> Similar: [one], [all].
 
 ```javascript
 iterable.get(x, i);
@@ -24,4 +24,3 @@ iterable.get(x, 3);
 
 [one]: https://github.com/nodef/extra-iterable/wiki/get
 [all]: https://github.com/nodef/extra-iterable/wiki/getAll
-[fractional]: https://github.com/nodef/extra-iterable/wiki/getLerp
