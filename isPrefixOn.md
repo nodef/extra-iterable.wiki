@@ -5,7 +5,7 @@ Checks if iterable starts with a prefix.
 iterable.isPrefixOn(x, y, [fn], [ths]);
 // x:   an iterable
 // y:   prefix?
-// fn   map function (v, i, x)
+// fn:  map function (v, i, x)
 // ths: this argument
 ```
 

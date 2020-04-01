@@ -2,9 +2,9 @@ Checks if any value satisfies a test.
 > Similar: [some], [every].
 
 ```javascript
-iterable.some(x, [fn]);
+iterable.some(x, fn, [ths]);
 // x:   an iterable
-// fn:  test function (v, i, x)
+// fn:  test function (v, i ,x)
 // ths: this argument
 ```
 

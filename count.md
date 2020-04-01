@@ -2,7 +2,7 @@ Counts values which satisfy a test.
 > Alternatives: [one], [all].
 
 ```javascript
-iterable.count(x, v, [fn]);
+iterable.count(x, fn, [ths]);
 // x:   an iterable
 // fn:  test function (v, i, x)
 // ths: this argument

@@ -2,10 +2,10 @@ Gets index range of part of iterable.
 > Similar: [index], [indexRange], [length].
 
 ```javascript
-iterable.indexRange(x, [i], [I]);
+iterable.indexRange(x, i, I);
 // x: an iterable
 // i: start index (-ve: from right) (0)
-// I: end index   (-ve: from right) (end)
+// I: end index (-ve: from right) (end)
 // --> [start index, end index]
 ```
 

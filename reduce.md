@@ -1,7 +1,7 @@
 Reduces values to a single value.
 
 ```javascript
-iterable.reduce(x, fn, [ths]);
+iterable.reduce(x, fn, [acc]);
 // x:   an iterable
 // fn:  reduce function (acc, v, i, x)
 // acc: initial value

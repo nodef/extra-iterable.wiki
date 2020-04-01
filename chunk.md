@@ -4,7 +4,6 @@ Breaks iterable into chunks of given size.
 iterable.chunk(x, [n]);
 // x: an iterable
 // n: chunk size (1)
-// --> ...chunks
 ```
 
 ```javascript

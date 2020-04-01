@@ -5,6 +5,7 @@ Finds smallest and largest values.
 iterable.range(x, [fn]);
 // x:  an iterable
 // fn: compare function (a, b)
+// --> [min, max]
 ```
 
 ```javascript

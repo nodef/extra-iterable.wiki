@@ -4,7 +4,7 @@ Removes or replaces existing values.
 iterable.splice(x, i, [n], ...vs);
 // x:  an iterable
 // i:  remove index
-// n:  no. of values to remove
+// n:  number of values to remove (rest)
 // vs: values to insert
 // --> [removed, iterable]
 ```

@@ -1,4 +1,4 @@
-Finds indices of all values passing the test.
+Finds indices of values passing the test.
 > Alternatives: [left], [all].
 
 ```javascript

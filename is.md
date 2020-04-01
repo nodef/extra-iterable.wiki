@@ -1,9 +1,9 @@
-Checks if value is iterable.
+Checks if value is an iterable.
 > Alternatives: [is], [isList], [isIterator].
 
 ```javascript
 iterable.is(v);
-// v: value
+// v: a value
 ```
 
 ```javascript

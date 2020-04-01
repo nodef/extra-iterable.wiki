@@ -2,9 +2,9 @@ Removes last value.
 > Similar: [push], [pop], [shift], [unshift].
 
 ```javascript
-iterable.push(x, ...vs);
-// x:  an iterable
-// --> [value, array]
+iterable.pop(x);
+// x: an iterable
+// --> [value, iterable]
 ```
 
 ```javascript

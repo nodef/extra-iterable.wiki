@@ -3,7 +3,7 @@ Checks if value is a list (not string).
 
 ```javascript
 iterable.isList(v);
-// v: value
+// v: a value
 ```
 
 ```javascript

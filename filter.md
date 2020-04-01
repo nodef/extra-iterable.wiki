@@ -1,4 +1,4 @@
-Keeps values which pass a test.
+Keeps the values which pass a test.
 
 ```javascript
 iterable.filter(x, fn, [ths]);

@@ -1,4 +1,4 @@
-Finds leftmost value passing the test.
+Finds first value which satisfies a test.
 > Alternatives: [left], [right], [all].
 
 ```javascript

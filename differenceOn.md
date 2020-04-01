@@ -7,7 +7,7 @@ iterable.differenceOn(x, y, [fn], [ths]);
 // y:   another iterable
 // fn:  map function (v, i, x)
 // ths: this argument
- ```
+```
 
 ```javascript
 const iterable = require('extra-iterable');

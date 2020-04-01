@@ -2,7 +2,7 @@ Converts an iterator to iterable.
 > Similar: [from], [iterator].
 
 ```javascript
-iterable.from(v);
+iterable.from(x);
 // x: an iterable
 ```
 

@@ -1,12 +1,12 @@
-Breaks iterable into values, by map.
+Segregates array keeping similar values together.
 > Alternatives: [compare], [map].
 
 ```javascript
-iterable.partitionOn(x, [fn], [ths]);
+iterable.partitionOn(x, fn, [ths]);
 // x:   an iterable
 // fn:  map function (v, i, x)
 // ths: this argument
-// --> {key => [...values]}
+// --> {key => values}
 ```
 
 ```javascript

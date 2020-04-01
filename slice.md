@@ -1,4 +1,4 @@
-Gets a part of iterable.
+Gets part of an iterable.
 
 ```javascript
 iterable.slice(x, [i], [I]);

@@ -2,7 +2,7 @@ Counts the number of values.
 > Similar: [index], [indexRange], [size].
 
 ```javascript
-iterable.size(x, [i], [I]);
+iterable.size(x, i, I);
 // x: an iterable
 // i: start index (0)
 // I: end index (end)
@@ -29,3 +29,4 @@ iterable.size(x, 1, 3);
 [index]: https://github.com/nodef/extra-iterable/wiki/index
 [indexRange]: https://github.com/nodef/extra-iterable/wiki/indexRange
 [length]: https://github.com/nodef/extra-iterable/wiki/length
+[size]: https://github.com/nodef/iterable/wiki/size

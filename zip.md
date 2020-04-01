@@ -1,7 +1,7 @@
 Combines values from n iterables.
 
 ```javascript
-iterable.zip(x, [fn], [ths]);
+iterable.zip(xs, [fn], [ths]);
 // xs:  iterables
 // fn:  combine function (a, b, c, ...)
 // ths: this argument

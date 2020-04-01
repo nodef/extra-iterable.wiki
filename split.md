@@ -5,7 +5,6 @@ iterable.split(x, fn, [ths]);
 // x:   an iterable
 // fn:  test function (v, i, x)
 // ths: this argument
-// --> ...pieces
 ```
 
 ```javascript
