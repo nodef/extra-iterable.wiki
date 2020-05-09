@@ -22,6 +22,7 @@ var x = [2, 4, 5, 6, 8];
 ### references
 
 - [String.prototype.split(): MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/split)
+
 [:running:]: https://npm.runkit.com/@extra-iterable/split
 [:vhs:]: https://asciinema.org/a/JntGQVmhjsZ2JjB2KKTi5cDHu
 [:package:]: https://www.npmjs.com/package/@extra-iterable/split

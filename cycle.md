@@ -24,6 +24,7 @@ var x = [1, 2, 3];
 
 - [List-Extra.cycle(): elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#cycle)
 - [Data.List.cycle(): Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:cycle)
+
 [:running:]: https://npm.runkit.com/@extra-iterable/cycle
 [:vhs:]: https://asciinema.org/a/mjbaL3nJW30DI7bq4wkCUYArL
 [:package:]: https://www.npmjs.com/package/@extra-iterable/cycle

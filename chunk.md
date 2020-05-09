@@ -26,6 +26,7 @@ var x = [1, 2, 3, 4, 5];
 - [chunk-iterable: @haio](https://www.npmjs.com/package/chunk-iterable)
 - [iterable_chunk: PHP](https://www.php.net/manual/en/function.iterable-chunk.php)
 - [List-Extra.groupsOf(): elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#groupsOf)
+
 [:running:]: https://npm.runkit.com/@extra-iterable/chunk
 [:vhs:]: https://asciinema.org/a/OfB8P8N3rU1N7mj7c9vCQJWoq
 [:package:]: https://www.npmjs.com/package/@extra-iterable/chunk
