@@ -1,4 +1,4 @@
-Keeps similar values together and in order.
+Keeps similar values together and in order. [:running:] [:vhs:] [:package:] [:moon:]
 > Alternatives: [compare], [map].
 
 ```javascript
@@ -27,3 +27,7 @@ var x = [1, 2, 2, -2, -2, 4];
 
 [compare]: https://github.com/nodef/extra-iterable/wiki/group
 [map]: https://github.com/nodef/extra-iterable/wiki/groupOn
+[:running:]: https://npm.runkit.com/@extra-iterable/group-on
+[:vhs:]: https://asciinema.org/a/cOdj8gER717CY3l3F16D0B8Rh
+[:package:]: https://www.npmjs.com/package/@extra-iterable/group-on
+[:moon:]: https://www.npmjs.com/package/@extra-iterable/group-on.min

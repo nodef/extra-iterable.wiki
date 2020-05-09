@@ -1,4 +1,4 @@
-Joins values together.
+Joins values together. [:running:] [:vhs:] [:package:] [:moon:]
 
 ```javascript
 iterable.join(x, [sep]);
@@ -24,3 +24,7 @@ iterable.join(x, ' : ');
 [is]: https://github.com/nodef/extra-iterable/wiki/is
 [isList]: https://github.com/nodef/extra-iterable/wiki/isList
 [isIterator]: https://github.com/nodef/extra-iterable/wiki/isIterator
+[:running:]: https://npm.runkit.com/@extra-iterable/join
+[:vhs:]: https://asciinema.org/a/SEThv0299bgfjmnWfpWmMign9
+[:package:]: https://www.npmjs.com/package/@extra-iterable/join
+[:moon:]: https://www.npmjs.com/package/@extra-iterable/join.min

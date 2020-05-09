@@ -1,4 +1,4 @@
-Checks if there are no duplicate values.
+Checks if there are no duplicate values. [:running:] [:vhs:] [:package:] [:moon:]
 > Alternatives: [compare], [map].
 
 ```javascript
@@ -27,3 +27,7 @@ iterable.isUnique(x, (a, b) => Math.abs(a) - Math.abs(b));
 
 [compare]: https://github.com/nodef/extra-iterable/wiki/isUnique
 [map]: https://github.com/nodef/extra-iterable/wiki/isUniqueOn
+[:running:]: https://npm.runkit.com/@extra-iterable/is-unique
+[:vhs:]: https://asciinema.org/a/DcRBEbAXkI4L2foFltNVErt1h
+[:package:]: https://www.npmjs.com/package/@extra-iterable/is-unique
+[:moon:]: https://www.npmjs.com/package/@extra-iterable/is-unique.min

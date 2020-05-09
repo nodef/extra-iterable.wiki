@@ -1,4 +1,4 @@
-Gets values from the left.
+Gets values from the left. [:running:] [:vhs:] [:package:] [:moon:]
 > Similar: [left], [middle], [right].
 
 ```javascript
@@ -28,3 +28,7 @@ iterable.left(x, 2);
 [left]: https://github.com/nodef/extra-iterable/wiki/left
 [middle]: https://github.com/nodef/extra-iterable/wiki/middle
 [right]: https://github.com/nodef/extra-iterable/wiki/right
+[:running:]: https://npm.runkit.com/@extra-iterable/left
+[:vhs:]: https://asciinema.org/a/CsLgENxzU1TuCW1VWLrJRCJsJ
+[:package:]: https://www.npmjs.com/package/@extra-iterable/left
+[:moon:]: https://www.npmjs.com/package/@extra-iterable/left.min

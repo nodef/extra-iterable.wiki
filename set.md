@@ -1,4 +1,4 @@
-Sets value at index.
+Sets value at index. [:running:] [:vhs:] [:package:] [:moon:]
 
 ```javascript
 iterable.set(x, i, v);
@@ -25,3 +25,7 @@ var x = [2, 4, 6, 8];
 
 [default]: https://github.com/nodef/extra-iterable/wiki/set
 [update]: https://github.com/nodef/extra-iterable/wiki/set$
+[:running:]: https://npm.runkit.com/@extra-iterable/set
+[:vhs:]: https://asciinema.org/a/UPnIynSv69MKjuWlbKkwnC0tQ
+[:package:]: https://www.npmjs.com/package/@extra-iterable/set
+[:moon:]: https://www.npmjs.com/package/@extra-iterable/set.min

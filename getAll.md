@@ -1,4 +1,4 @@
-Gets value at indices.
+Gets value at indices. [:running:] [:vhs:] [:package:] [:moon:]
 > Alternatives: [one], [all].
 
 ```javascript
@@ -25,3 +25,7 @@ var x = [2, 4, 6, 8];
 
 [one]: https://github.com/nodef/extra-iterable/wiki/get
 [all]: https://github.com/nodef/extra-iterable/wiki/getAll
+[:running:]: https://npm.runkit.com/@extra-iterable/get-all
+[:vhs:]: https://asciinema.org/a/Lmruvn9gexOtv1521A4fwlUNS
+[:package:]: https://www.npmjs.com/package/@extra-iterable/get-all
+[:moon:]: https://www.npmjs.com/package/@extra-iterable/get-all.min

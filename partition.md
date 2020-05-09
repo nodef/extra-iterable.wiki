@@ -1,4 +1,4 @@
-Segregates iterable keeping similar values together.
+Segregates values by test result. [:running:] [:vhs:] [:package:] [:moon:]
 > Alternatives: [compare], [map].
 
 ```javascript
@@ -27,3 +27,7 @@ iterable.partition(x, v => v % 2 == 1);
 
 [compare]: https://github.com/nodef/extra-iterable/wiki/partition
 [map]: https://github.com/nodef/extra-iterable/wiki/partitionOn
+[:running:]: https://npm.runkit.com/@extra-iterable/partition
+[:vhs:]: https://asciinema.org/a/iSIckZTf8Y0fTX8TKLGKcTwd9
+[:package:]: https://www.npmjs.com/package/@extra-iterable/partition
+[:moon:]: https://www.npmjs.com/package/@extra-iterable/partition.min

@@ -1,4 +1,4 @@
-Finds smallest value.
+Finds smallest value. [:running:] [:vhs:] [:package:] [:moon:]
 > Alternatives: [compare], [map].
 
 ```javascript
@@ -24,3 +24,7 @@ iterable.min(x, (a, b) => Math.abs(a) - Math.abs(b));
 
 [compare]: https://github.com/nodef/extra-iterable/wiki/min
 [map]: https://github.com/nodef/extra-iterable/wiki/minOn
+[:running:]: https://npm.runkit.com/@extra-iterable/min
+[:vhs:]: https://asciinema.org/a/A0C7U2moyfQ9ttJZ464VSAYh7
+[:package:]: https://www.npmjs.com/package/@extra-iterable/min
+[:moon:]: https://www.npmjs.com/package/@extra-iterable/min.min

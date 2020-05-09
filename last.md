@@ -1,4 +1,4 @@
-Gets last value.
+Gets last value. [:running:] [:vhs:] [:package:] [:moon:]
 > Similar: [head], [tail], [init], [last].
 
 ```javascript
@@ -24,3 +24,7 @@ iterable.last([]);
 [tail]: https://github.com/nodef/extra-iterable/wiki/tail
 [init]: https://github.com/nodef/extra-iterable/wiki/init
 [last]: https://github.com/nodef/extra-iterable/wiki/last
+[:running:]: https://npm.runkit.com/@extra-iterable/last
+[:vhs:]: https://asciinema.org/a/qU85TgDCCt2QSmyA82bpG39dL
+[:package:]: https://www.npmjs.com/package/@extra-iterable/last
+[:moon:]: https://www.npmjs.com/package/@extra-iterable/last.min

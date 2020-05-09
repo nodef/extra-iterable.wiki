@@ -1,4 +1,4 @@
-Compares two iterables.
+Compares two iterables. [:running:] [:vhs:] [:package:] [:moon:]
 
 ```javascript
 iterable.compare(x, y, [fn]);
@@ -33,3 +33,7 @@ iterable.compare(x, y, (a, b) => Math.abs(a) - Math.abs(b));
 - [String.prototype.localeCompare(): MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/localeCompare)
 - [string::compare: cplusplus](http://www.cplusplus.com/reference/string/string/compare/)
 - [String.Compare: .NET](https://docs.microsoft.com/en-us/dotnet/api/system.string.compare?view=netframework-4.8)
+[:running:]: https://npm.runkit.com/@extra-iterable/compare
+[:vhs:]: https://asciinema.org/a/NAGCzMMGxfYs9tsvEbqMXhgjw
+[:package:]: https://www.npmjs.com/package/@extra-iterable/compare
+[:moon:]: https://www.npmjs.com/package/@extra-iterable/compare.min

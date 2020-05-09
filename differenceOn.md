@@ -1,4 +1,4 @@
-Gives values of an iterable not present in another.
+Gives values of an iterable not present in another. [:running:] [:vhs:] [:package:] [:moon:]
 > Alternatives: [compare], [map].
 
 ```javascript
@@ -33,3 +33,7 @@ var y = [-2, -4];
 
 [compare]: https://github.com/nodef/extra-iterable/wiki/difference
 [map]: https://github.com/nodef/extra-iterable/wiki/differenceOn
+[:running:]: https://npm.runkit.com/@extra-iterable/difference-on
+[:vhs:]: https://asciinema.org/a/3qtHD6iLdDWZ8WPVtAOvE19Xo
+[:package:]: https://www.npmjs.com/package/@extra-iterable/difference-on
+[:moon:]: https://www.npmjs.com/package/@extra-iterable/difference-on.min

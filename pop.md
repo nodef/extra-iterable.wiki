@@ -1,4 +1,4 @@
-Removes last value.
+Removes last value. [:running:] [:vhs:] [:package:] [:moon:]
 > Similar: [push], [pop], [shift], [unshift].
 
 ```javascript
@@ -28,3 +28,7 @@ iterable.pop(x);
 [pop]: https://github.com/nodef/extra-iterable/wiki/pop
 [shift]: https://github.com/nodef/extra-iterable/wiki/shift
 [unshift]: https://github.com/nodef/extra-iterable/wiki/unshift
+[:running:]: https://npm.runkit.com/@extra-iterable/pop
+[:vhs:]: https://asciinema.org/a/TsVklG8h2RuGZYyAckLRA7vA3
+[:package:]: https://www.npmjs.com/package/@extra-iterable/pop
+[:moon:]: https://www.npmjs.com/package/@extra-iterable/pop.min

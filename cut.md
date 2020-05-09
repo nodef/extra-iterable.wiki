@@ -1,4 +1,4 @@
-Breaks iterable at given indices.
+Breaks iterable at given indices. [:running:] [:vhs:] [:package:] [:moon:]
 > Alternatives: [left], [right].
 
 ```javascript
@@ -31,3 +31,7 @@ var x = [1, 2, 3, 4, 5];
 
 [left]: https://github.com/nodef/extra-iterable/wiki/cut
 [right]: https://github.com/nodef/extra-iterable/wiki/cutRight
+[:running:]: https://npm.runkit.com/@extra-iterable/cut
+[:vhs:]: https://asciinema.org/a/vlCmlSsB0npBYn6W8YrJ3r6Bu
+[:package:]: https://www.npmjs.com/package/@extra-iterable/cut
+[:moon:]: https://www.npmjs.com/package/@extra-iterable/cut.min

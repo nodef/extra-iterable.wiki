@@ -1,4 +1,4 @@
-Gets zero-based index.
+Gets zero-based index. [:running:] [:vhs:] [:package:] [:moon:]
 > Similar: [index], [indexRange], [length].
 
 ```javascript
@@ -28,3 +28,7 @@ iterable.index(x, -10);
 [index]: https://github.com/nodef/extra-iterable/wiki/index
 [indexRange]: https://github.com/nodef/extra-iterable/wiki/indexRange
 [length]: https://github.com/nodef/extra-iterable/wiki/length
+[:running:]: https://npm.runkit.com/@extra-iterable/index
+[:vhs:]: https://asciinema.org/a/qoue3cSBv1xAwTR6Zim57Iarn
+[:package:]: https://www.npmjs.com/package/@extra-iterable/index
+[:moon:]: https://www.npmjs.com/package/@extra-iterable/index.min

@@ -1,4 +1,4 @@
-Gives values present in any iterable.
+Gives values present in any iterable. [:running:] [:vhs:] [:package:] [:moon:]
 > Alternatives: [compare], [map].
 
 ```javascript
@@ -29,3 +29,7 @@ var y = [-2, -3, -5];
 
 [compare]: https://github.com/nodef/extra-iterable/wiki/union
 [map]: https://github.com/nodef/extra-iterable/wiki/unionOn
+[:running:]: https://npm.runkit.com/@extra-iterable/union
+[:vhs:]: https://asciinema.org/a/IjhDrdTCd8uhLF3YA1nkmaKiF
+[:package:]: https://www.npmjs.com/package/@extra-iterable/union
+[:moon:]: https://www.npmjs.com/package/@extra-iterable/union.min

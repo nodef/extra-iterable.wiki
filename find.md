@@ -1,4 +1,4 @@
-Finds first value which satisfies a test.
+Finds first value which satisfies a test. [:running:] [:vhs:] [:package:] [:moon:]
 > Alternatives: [left], [right], [all].
 
 ```javascript
@@ -27,3 +27,7 @@ iterable.find(x, v => v % 2 == 1);
 [left]: https://github.com/nodef/extra-iterable/wiki/find
 [right]: https://github.com/nodef/extra-iterable/wiki/findRight
 [all]: https://github.com/nodef/extra-iterable/wiki/filter
+[:running:]: https://npm.runkit.com/@extra-iterable/find
+[:vhs:]: https://asciinema.org/a/knXMbU1lmYpsI0J8La7oMRgF2
+[:package:]: https://www.npmjs.com/package/@extra-iterable/find
+[:moon:]: https://www.npmjs.com/package/@extra-iterable/find.min

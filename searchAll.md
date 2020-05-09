@@ -1,4 +1,4 @@
-Searches a value throughout.
+Searches a value throughout. [:running:] [:vhs:] [:package:] [:moon:]
 > Alternatives: [left], [right], [all].
 
 ```javascript
@@ -30,3 +30,7 @@ iterable.searchAll(x, 2, (a, b) => Math.abs(a) - Math.abs(b));
 [left]: https://github.com/nodef/extra-iterable/wiki/search
 [right]: https://github.com/nodef/extra-iterable/wiki/searchRight
 [all]: https://github.com/nodef/extra-iterable/wiki/searchAll
+[:running:]: https://npm.runkit.com/@extra-iterable/search-all
+[:vhs:]: https://asciinema.org/a/9vDH5TvY0FI2XUuux1q1uOxuV
+[:package:]: https://www.npmjs.com/package/@extra-iterable/search-all
+[:moon:]: https://www.npmjs.com/package/@extra-iterable/search-all.min

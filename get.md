@@ -1,4 +1,4 @@
-Gets value at index.
+Gets value at index. [:running:] [:vhs:] [:package:] [:moon:]
 > Similar: [one], [all].
 
 ```javascript
@@ -24,3 +24,7 @@ iterable.get(x, 3);
 
 [one]: https://github.com/nodef/extra-iterable/wiki/get
 [all]: https://github.com/nodef/extra-iterable/wiki/getAll
+[:running:]: https://npm.runkit.com/@extra-iterable/get
+[:vhs:]: https://asciinema.org/a/XfJicLYjytYRORolYzgYan4HI
+[:package:]: https://www.npmjs.com/package/@extra-iterable/get
+[:moon:]: https://www.npmjs.com/package/@extra-iterable/get.min

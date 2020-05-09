@@ -1,4 +1,4 @@
-Adds values to the start.
+Adds values to the start. [:running:] [:vhs:] [:package:] [:moon:]
 > Similar: [push], [pop], [shift], [unshift].
 
 ```javascript
@@ -28,3 +28,7 @@ var x = [3, 4];
 [pop]: https://github.com/nodef/extra-iterable/wiki/pop
 [shift]: https://github.com/nodef/extra-iterable/wiki/shift
 [unshift]: https://github.com/nodef/extra-iterable/wiki/unshift
+[:running:]: https://npm.runkit.com/@extra-iterable/unshift
+[:vhs:]: https://asciinema.org/a/XJ2rAlUhS0LSMzaBaLDuSylTO
+[:package:]: https://www.npmjs.com/package/@extra-iterable/unshift
+[:moon:]: https://www.npmjs.com/package/@extra-iterable/unshift.min

@@ -1,4 +1,4 @@
-Checks if value is an iterable.
+Checks if value is an iterable. [:running:] [:vhs:] [:package:] [:moon:]
 > Alternatives: [is], [isList], [isIterator].
 
 ```javascript
@@ -26,3 +26,7 @@ iterable.is(1);
 [is]: https://github.com/nodef/extra-iterable/wiki/is
 [isList]: https://github.com/nodef/extra-iterable/wiki/isList
 [isIterator]: https://github.com/nodef/extra-iterable/wiki/isIterator
+[:running:]: https://npm.runkit.com/@extra-iterable/is
+[:vhs:]: https://asciinema.org/a/LKrSS9PbkRfromM3ZtR2jTfKr
+[:package:]: https://www.npmjs.com/package/@extra-iterable/is
+[:moon:]: https://www.npmjs.com/package/@extra-iterable/is.min

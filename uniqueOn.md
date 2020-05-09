@@ -1,4 +1,4 @@
-Removes duplicate values.
+Removes duplicate values. [:running:] [:vhs:] [:package:] [:moon:]
 > Alternatives: [compare], [map].
 
 ```javascript
@@ -29,3 +29,7 @@ var x = [1, 2, 3, 4, -2, -3];
 
 [compare]: https://github.com/nodef/extra-iterable/wiki/unique
 [map]: https://github.com/nodef/extra-iterable/wiki/uniqueOn
+[:running:]: https://npm.runkit.com/@extra-iterable/unique-on
+[:vhs:]: https://asciinema.org/a/N35GuKQCYAEJxkhOtVTBxktGG
+[:package:]: https://www.npmjs.com/package/@extra-iterable/unique-on
+[:moon:]: https://www.npmjs.com/package/@extra-iterable/unique-on.min

@@ -1,4 +1,4 @@
-Gets first value.
+Gets first value. [:running:] [:vhs:] [:package:] [:moon:]
 > Similar: [head], [tail], [init], [last].
 
 ```javascript
@@ -24,3 +24,7 @@ iterable.head([]);
 [tail]: https://github.com/nodef/extra-iterable/wiki/tail
 [init]: https://github.com/nodef/extra-iterable/wiki/init
 [last]: https://github.com/nodef/extra-iterable/wiki/last
+[:running:]: https://npm.runkit.com/@extra-iterable/head
+[:vhs:]: https://asciinema.org/a/1BKysPAnspqLi6Hlk8rtr85uT
+[:package:]: https://www.npmjs.com/package/@extra-iterable/head
+[:moon:]: https://www.npmjs.com/package/@extra-iterable/head.min

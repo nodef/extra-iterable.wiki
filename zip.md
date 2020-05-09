@@ -1,9 +1,9 @@
-Combines values from n iterables.
+Combines values from iterables. [:running:] [:vhs:] [:package:] [:moon:]
 
 ```javascript
 iterable.zip(xs, [fn], [ths]);
 // xs:  iterables
-// fn:  combine function (a, b, c, ...)
+// fn:  map function (vs, i, xs)
 // ths: this argument
 ```
 
@@ -26,3 +26,7 @@ var y = [4, 5, 6];
 - [zip: Python](https://www.programiz.com/python-programming/methods/built-in/zip)
 - [zip: Ruby](https://apidock.com/ruby/Array/zip)
 - [List-Extra.zip(): elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#zip)
+[:running:]: https://npm.runkit.com/@extra-iterable/zip
+[:vhs:]: https://asciinema.org/a/RCxPWjxorN8P6RRT55m6odw1B
+[:package:]: https://www.npmjs.com/package/@extra-iterable/zip
+[:moon:]: https://www.npmjs.com/package/@extra-iterable/zip.min

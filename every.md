@@ -1,4 +1,4 @@
-Checks if all values satisfy a test.
+Checks if all values satisfy a test. [:running:] [:vhs:] [:package:] [:moon:]
 > Similar: [some], [every].
 
 ```javascript
@@ -25,3 +25,7 @@ iterable.every(x, v => v > -10);
 
 [some]: https://github.com/nodef/extra-iterable/wiki/some
 [every]: https://github.com/nodef/extra-iterable/wiki/every
+[:running:]: https://npm.runkit.com/@extra-iterable/every
+[:vhs:]: https://asciinema.org/a/D9PIAAgIVEIOUMHfKBqHSiIXx
+[:package:]: https://www.npmjs.com/package/@extra-iterable/every
+[:moon:]: https://www.npmjs.com/package/@extra-iterable/every.min

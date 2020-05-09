@@ -1,4 +1,4 @@
-Checks if iterable starts with a prefix.
+Checks if iterable starts with a prefix. [:running:] [:vhs:] [:package:] [:moon:]
 > Alternatives: [compare], [map].
 
 ```javascript
@@ -31,3 +31,7 @@ iterable.isPrefix(x, [-1, -2], (a, b) => Math.abs(a) - Math.abs(b));
 
 [compare]: https://github.com/nodef/extra-iterable/wiki/isPrefix
 [map]: https://github.com/nodef/extra-iterable/wiki/isPrefixOn
+[:running:]: https://npm.runkit.com/@extra-iterable/is-prefix
+[:vhs:]: https://asciinema.org/a/xjyG9AarSbVNAMBboWIRoHfNu
+[:package:]: https://www.npmjs.com/package/@extra-iterable/is-prefix
+[:moon:]: https://www.npmjs.com/package/@extra-iterable/is-prefix.min

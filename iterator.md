@@ -1,4 +1,4 @@
-Gives iterator for iterable.
+Gives iterator for iterable. [:running:] [:vhs:] [:package:] [:moon:]
 
 ```javascript
 iterable.iterator(x);
@@ -25,3 +25,7 @@ iterable.iterator([1, 2].values());
 [is]: https://github.com/nodef/extra-iterable/wiki/is
 [isList]: https://github.com/nodef/extra-iterable/wiki/isList
 [isIterator]: https://github.com/nodef/extra-iterable/wiki/isIterator
+[:running:]: https://npm.runkit.com/@extra-iterable/iterator
+[:vhs:]: https://asciinema.org/a/Awc37WIzXIRxzowckDDiXoDo0
+[:package:]: https://www.npmjs.com/package/@extra-iterable/iterator
+[:moon:]: https://www.npmjs.com/package/@extra-iterable/iterator.min

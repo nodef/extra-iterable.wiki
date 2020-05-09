@@ -1,10 +1,10 @@
-Removes first value.
+Removes first value. [:running:] [:vhs:] [:package:] [:moon:]
 > Similar: [push], [pop], [shift], [unshift].
 
 ```javascript
 iterable.shift(x);
 // x: an iterable
-// --> [value, iterable]
+// --> [value, iterator]
 ```
 
 ```javascript
@@ -28,3 +28,7 @@ iterable.shift(x);
 [pop]: https://github.com/nodef/extra-iterable/wiki/pop
 [shift]: https://github.com/nodef/extra-iterable/wiki/shift
 [unshift]: https://github.com/nodef/extra-iterable/wiki/unshift
+[:running:]: https://npm.runkit.com/@extra-iterable/shift
+[:vhs:]: https://asciinema.org/a/Y2Bd7PmNd8eSAdbEVOLQFriCV
+[:package:]: https://www.npmjs.com/package/@extra-iterable/shift
+[:moon:]: https://www.npmjs.com/package/@extra-iterable/shift.min

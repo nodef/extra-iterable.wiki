@@ -1,4 +1,4 @@
-Fills with given value.
+Fills with given value. [:running:] [:vhs:] [:package:] [:moon:]
 
 ```javascript
 iterable.fill(x, v, [i], [I]);
@@ -26,3 +26,7 @@ var x = [1, 2, 3, 4];
 
 - [immutable-iterable-prototype: @azu](https://github.com/azu/immutable-iterable-prototype)
 - [Array.prototype.fill(): MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/fill)
+[:running:]: https://npm.runkit.com/@extra-iterable/fill
+[:vhs:]: https://asciinema.org/a/vPaegGdJEpO4Ty2lw7A50S6FN
+[:package:]: https://www.npmjs.com/package/@extra-iterable/fill
+[:moon:]: https://www.npmjs.com/package/@extra-iterable/fill.min

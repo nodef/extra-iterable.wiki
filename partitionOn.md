@@ -1,12 +1,12 @@
-Segregates array keeping similar values together.
+Segregates values by similarity. [:running:] [:vhs:] [:package:] [:moon:]
 > Alternatives: [compare], [map].
 
 ```javascript
-iterable.partitionOn(x, fn, [ths]);
+iterable.partitionOn(x, [fn], [ths]);
 // x:   an iterable
 // fn:  map function (v, i, x)
 // ths: this argument
-// --> {key => values}
+// --> Map {key => values}
 ```
 
 ```javascript
@@ -27,3 +27,7 @@ iterable.partitionOn(x, v => v % 3);
 
 [compare]: https://github.com/nodef/extra-iterable/wiki/partition
 [map]: https://github.com/nodef/extra-iterable/wiki/partitionOn
+[:running:]: https://npm.runkit.com/@extra-iterable/partition-on
+[:vhs:]: https://asciinema.org/a/YMUSFoHK0m9AhvzhQCoyj4tiA
+[:package:]: https://www.npmjs.com/package/@extra-iterable/partition-on
+[:moon:]: https://www.npmjs.com/package/@extra-iterable/partition-on.min

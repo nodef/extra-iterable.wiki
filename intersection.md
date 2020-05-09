@@ -1,4 +1,4 @@
-Gives values present in both iterables.
+Gives values present in both iterables. [:running:] [:vhs:] [:package:] [:moon:]
 > Alternatives: [compare], [map].
 
 ```javascript
@@ -26,3 +26,7 @@ var x = [1, 2, 3, 4];
 
 [compare]: https://github.com/nodef/extra-iterable/wiki/intersection
 [map]: https://github.com/nodef/extra-iterable/wiki/intersectionOn
+[:running:]: https://npm.runkit.com/@extra-iterable/intersection
+[:vhs:]: https://asciinema.org/a/kU7rTDBV3FEX0K8K2lUfig5Cr
+[:package:]: https://www.npmjs.com/package/@extra-iterable/intersection
+[:moon:]: https://www.npmjs.com/package/@extra-iterable/intersection.min

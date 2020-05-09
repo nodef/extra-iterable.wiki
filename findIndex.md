@@ -1,4 +1,4 @@
-Finds index of leftmost value passing the test.
+Finds index of leftmost value passing a test. [:running:] [:vhs:] [:package:] [:moon:]
 > Alternatives: [left], [all].
 
 ```javascript
@@ -27,3 +27,7 @@ iterable.findIndex(x, v => v % 2 == 1);
 
 [left]: https://github.com/nodef/extra-iterable/wiki/findIndex
 [all]: https://github.com/nodef/extra-iterable/wiki/findIndices
+[:running:]: https://npm.runkit.com/@extra-iterable/find-index
+[:vhs:]: https://asciinema.org/a/N3taGZ5N0VVD35UQhwwQFoMRq
+[:package:]: https://www.npmjs.com/package/@extra-iterable/find-index
+[:moon:]: https://www.npmjs.com/package/@extra-iterable/find-index.min
