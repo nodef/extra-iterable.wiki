@@ -12,10 +12,10 @@ const iterable = require('extra-iterable');
 
 var x = [1, 2, 2, -2, -2, 4];
 [...iterable.group(x)];
-// [[1], [2, 2], [-2, -2], [4]]
+// [ [ 1 ], [ 2, 2 ], [ -2, -2 ], [ 4 ] ]
 
 [...iterable.group(x, (a, b) => Math.abs(a) - Math.abs(b))];
-// [[1], [2, 2, -2, -2], [4]]
+// [ [ 1 ], [ 2, 2, -2, -2 ], [ 4 ] ]
 ```
 
 ### references
