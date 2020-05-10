@@ -19,11 +19,8 @@ iterable.join(x, ' : ');
 
 ### references
 
-- [Symbol.iterator: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Symbol/iterator)
+- [Array.prototype.join: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/join)
 
-[is]: https://github.com/nodef/extra-iterable/wiki/is
-[isList]: https://github.com/nodef/extra-iterable/wiki/isList
-[isIterator]: https://github.com/nodef/extra-iterable/wiki/isIterator
 [:running:]: https://npm.runkit.com/@extra-iterable/join
 [:vhs:]: https://asciinema.org/a/SEThv0299bgfjmnWfpWmMign9
 [:package:]: https://www.npmjs.com/package/@extra-iterable/join

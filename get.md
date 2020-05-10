@@ -20,7 +20,7 @@ iterable.get(x, 3);
 
 ### references
 
-- [iterableList.get(): Java](https://docs.oracle.com/javase/7/docs/api/java/util/iterableList.html#get(int))
+- [iterableList.get: Java](https://docs.oracle.com/javase/7/docs/api/java/util/iterableList.html#get(int))
 
 [one]: https://github.com/nodef/extra-iterable/wiki/get
 [all]: https://github.com/nodef/extra-iterable/wiki/getAll

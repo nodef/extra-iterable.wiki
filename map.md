@@ -17,9 +17,9 @@ var x = [1, 2, 3, 4];
 
 ### references
 
-- [Array.prototype.map(): MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/map)
-- [iterable_filter: PHP](https://www.php.net/manual/en/function.iterable-reduce.php)
-- [Data.List.map(): Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:map)
+- [Data.List.map: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:map)
+- [Array.prototype.map: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/map)
+- [array_map: PHP](https://www.php.net/manual/en/function.array-map.php)
 
 [:running:]: https://npm.runkit.com/@extra-iterable/map
 [:vhs:]: https://asciinema.org/a/1QdC9RRGnNEw4fM1yb3uHoQqp

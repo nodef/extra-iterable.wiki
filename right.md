@@ -20,10 +20,10 @@ iterable.right(x, 2);
 
 ### references
 
-- [RIGHT$(): QBasic 1.1](https://www.qbasic.net/en/reference/qb11/Function/RIGHT_.htm)
-- [Strings.Right(): Visual Basic](https://docs.microsoft.com/en-us/dotnet/api/microsoft.visualbasic.strings.right?view=netframework-4.8)
-- [Right(): Visual Basic for Applications](https://docs.microsoft.com/en-us/office/vba/language/reference/user-interface-help/right-function)
-- [Data.List.tail(): Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:tail)
+- [RIGHT$: QBasic 1.1](https://www.qbasic.net/en/reference/qb11/Function/RIGHT_.htm)
+- [Strings.Right: Visual Basic](https://docs.microsoft.com/en-us/dotnet/api/microsoft.visualbasic.strings.right?view=netframework-4.8)
+- [Right: Visual Basic for Applications](https://docs.microsoft.com/en-us/office/vba/language/reference/user-interface-help/right-function)
+- [Data.List.tail: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:tail)
 
 [left]: https://github.com/nodef/extra-iterable/wiki/left
 [middle]: https://github.com/nodef/extra-iterable/wiki/middle

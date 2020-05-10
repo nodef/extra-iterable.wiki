@@ -21,7 +21,8 @@ iterable.some(x, v => v < 0);
 
 ### references
 
-- [Math.max(): MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/max)
+- [Array.prototype.some: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/some)
+- [any: Python](https://docs.python.org/3/library/functions.html#any)
 
 [some]: https://github.com/nodef/extra-iterable/wiki/some
 [every]: https://github.com/nodef/extra-iterable/wiki/every

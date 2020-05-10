@@ -1,5 +1,5 @@
 Checks if value is a list (not string). [:running:] [:vhs:] [:package:] [:moon:]
-> Alternatives: [is], [isList], [isIterator].
+> Alternatives: [is], [isList], [isIterator], [isOnce], [isMany].
 
 ```javascript
 iterable.isList(v);
@@ -18,10 +18,6 @@ iterable.isList('ab');
 iterable.isList(1);
 // false
 ```
-
-### references
-
-- [Symbol.iterator: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Symbol/iterator)
 
 [is]: https://github.com/nodef/extra-iterable/wiki/is
 [isList]: https://github.com/nodef/extra-iterable/wiki/isList

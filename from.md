@@ -1,5 +1,5 @@
 Converts a one-time iterable to iterable. [:running:] [:vhs:] [:package:] [:moon:]
-> Similar: [from], [iterator].
+> Similar: [isIterator], [iterator], [from].
 
 ```javascript
 iterable.from(x);
@@ -9,14 +9,10 @@ iterable.from(x);
 ```javascript
 const iterable = require('extra-iterable');
 
-iterable.from([1, 2]);
-// [1, 2]
-
-iterable.from(new Set([1, 2]));
-// Set(2) {1, 2}
-
-iterable.from([1, 2].values());
-// [1, 2]
+var x = [1, 2].values();
+var xi = x[Symbol.iterator]();
+iterable.from(xi);
+// Iterable [1, 2]
 ```
 
 ### references

@@ -20,7 +20,7 @@ var x = [1, 2, 3, 4, 5];
 
 ### references
 
-- [Array.prototype.slice(): MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/slice)
+- [Array.prototype.slice: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/slice)
 
 [:running:]: https://npm.runkit.com/@extra-iterable/slice
 [:vhs:]: https://asciinema.org/a/ZmAIO14mdZRzcon2pukUGHWdk

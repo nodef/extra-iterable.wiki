@@ -24,8 +24,8 @@ var x = [1, 2, 3, 4];
 
 ### references
 
+- [Array.prototype.fill: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/fill)
 - [immutable-iterable-prototype: @azu](https://github.com/azu/immutable-iterable-prototype)
-- [Array.prototype.fill(): MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/fill)
 
 [:running:]: https://npm.runkit.com/@extra-iterable/fill
 [:vhs:]: https://asciinema.org/a/vPaegGdJEpO4Ty2lw7A50S6FN

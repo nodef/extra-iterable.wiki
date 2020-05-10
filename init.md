@@ -18,7 +18,7 @@ const iterable = require('extra-iterable');
 
 ### references
 
-- [Data.List.init(): Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:init)
+- [Data.List.init: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:init)
 
 [head]: https://github.com/nodef/extra-iterable/wiki/head
 [tail]: https://github.com/nodef/extra-iterable/wiki/tail

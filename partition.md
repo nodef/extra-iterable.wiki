@@ -23,7 +23,7 @@ iterable.partition(x, v => v % 2 == 1);
 
 ### references
 
-- [Data.List.partition(): Haskell](http://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:partition)
+- [Data.List.partition: Haskell](http://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:partition)
 
 [compare]: https://github.com/nodef/extra-iterable/wiki/partition
 [map]: https://github.com/nodef/extra-iterable/wiki/partitionOn

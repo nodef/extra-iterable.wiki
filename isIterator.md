@@ -1,5 +1,6 @@
 Checks if value is an iterator (can iterate only once). [:running:] [:vhs:] [:package:] [:moon:]
-> Alternatives: [is], [isList], [isIterator].
+> Alternatives: [is], [isList], [isIterator], [isOnce], [isMany].<br>
+> Similar: [isIterator], [iterator], [from].
 
 ```javascript
 iterable.isIterator(v);

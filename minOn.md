@@ -21,7 +21,7 @@ iterable.minOn(x, v => Math.abs(v));
 
 ### references
 
-- [Math.min(): MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/min)
+- [Math.min: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/min)
 
 [compare]: https://github.com/nodef/extra-iterable/wiki/min
 [map]: https://github.com/nodef/extra-iterable/wiki/minOn

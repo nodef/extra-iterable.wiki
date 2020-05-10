@@ -23,9 +23,9 @@ iterable.countOn(x, v => v % 2);
 
 ### references
 
+- [List-Extra.count: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#count)
+- [_.countBy: lodash](https://lodash.com/docs/4.17.15#countBy)
 - [count-iterable-values: @zeke](https://www.npmjs.com/package/count-iterable-values)
-- [_.countBy(): lodash](https://lodash.com/docs/4.17.15#countBy)
-- [List-Extra.count(): elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#count)
 
 [one]: https://github.com/nodef/extra-iterable/wiki/count
 [all]: https://github.com/nodef/extra-iterable/wiki/countOn

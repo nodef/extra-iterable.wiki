@@ -18,7 +18,7 @@ iterable.head([]);
 
 ### references
 
-- [Data.List.head(): Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:head)
+- [Data.List.head: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:head)
 
 [head]: https://github.com/nodef/extra-iterable/wiki/head
 [tail]: https://github.com/nodef/extra-iterable/wiki/tail

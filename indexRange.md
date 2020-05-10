@@ -4,8 +4,8 @@ Gets index range of part of iterable. [:running:] [:vhs:] [:package:] [:moon:]
 ```javascript
 iterable.indexRange(x, [i], [I]);
 // x: an iterable
-// i: start index (-ve: from right) (0)
-// I: end index (-ve: from right) (end)
+// i: start index (0)
+// I: end index (end)
 // --> [start index, end index]
 ```
 
@@ -25,7 +25,7 @@ iterable.indexRange(x, 1, -10);
 
 ### references
 
-- [Array.prototype.slice(): MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/slice)
+- [Array.prototype.slice: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/slice)
 
 [index]: https://github.com/nodef/extra-iterable/wiki/index
 [indexRange]: https://github.com/nodef/extra-iterable/wiki/indexRange

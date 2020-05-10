@@ -21,9 +21,9 @@ iterable.middle(x, 1, 2);
 
 ### references
 
-- [MID$(): QBasic 1.1](https://www.qbasic.net/en/reference/qb11/Function/MID_.htm)
-- [Strings.Mid(): Visual Basic](https://docs.microsoft.com/en-us/dotnet/api/microsoft.visualbasic.strings.mid?view=netframework-4.8)
-- [Mid(): Visual Basic for Applications](https://docs.microsoft.com/en-us/office/vba/language/reference/user-interface-help/mid-function)
+- [MID$: QBasic 1.1](https://www.qbasic.net/en/reference/qb11/Function/MID_.htm)
+- [Strings.Mid: Visual Basic](https://docs.microsoft.com/en-us/dotnet/api/microsoft.visualbasic.strings.mid?view=netframework-4.8)
+- [Mid: Visual Basic for Applications](https://docs.microsoft.com/en-us/office/vba/language/reference/user-interface-help/mid-function)
 
 [left]: https://github.com/nodef/extra-iterable/wiki/left
 [middle]: https://github.com/nodef/extra-iterable/wiki/middle

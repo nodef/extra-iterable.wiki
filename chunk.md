@@ -19,13 +19,16 @@ var x = [1, 2, 3, 4, 5];
 
 ### references
 
+- [List-Extra.groupsOf: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#groupsOf)
 - [_.chunk: lodash](https://lodash.com/docs/4.17.15#chunk)
+- [iterable_chunk: PHP](https://www.php.net/manual/en/function.iterable-chunk.php)
+- [array_chunk: PHP](https://www.php.net/manual/en/function.array-chunk.php)
+- [str_split: PHP](https://www.php.net/manual/en/function.str-split.php)
+- [numpy.split: Python](https://docs.scipy.org/doc/numpy/reference/generated/numpy.split.html)
 - [even-chunks: @addaleax](https://www.npmjs.com/package/even-chunks)
 - [chunk: @ryancole](https://www.npmjs.com/package/chunk)
 - [iterable.chunk: @zhiyelee](https://www.npmjs.com/package/iterable.chunk)
 - [chunk-iterable: @haio](https://www.npmjs.com/package/chunk-iterable)
-- [iterable_chunk: PHP](https://www.php.net/manual/en/function.iterable-chunk.php)
-- [List-Extra.groupsOf(): elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#groupsOf)
 
 [:running:]: https://npm.runkit.com/@extra-iterable/chunk
 [:vhs:]: https://asciinema.org/a/OfB8P8N3rU1N7mj7c9vCQJWoq

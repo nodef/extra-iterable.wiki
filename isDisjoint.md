@@ -24,8 +24,8 @@ iterable.isDisjoint(x, [-2, -5], (a, b) => Math.abs(a) - Math.abs(b));
 
 ### references
 
-- [Data.Set.disjoint(): Haskell](http://hackage.haskell.org/package/containers-0.6.2.1/docs/Data-Set.html#v:disjoint)
-- [Set.isdisjoint(): Python](https://www.programiz.com/python-programming/methods/set/isdisjoint)
+- [Data.Set.disjoint: Haskell](http://hackage.haskell.org/package/containers-0.6.2.1/docs/Data-Set.html#v:disjoint)
+- [Set.isdisjoint: Python](https://www.programiz.com/python-programming/methods/set/isdisjoint)
 
 [compare]: https://github.com/nodef/extra-iterable/wiki/isDisjoint
 [map]: https://github.com/nodef/extra-iterable/wiki/isDisjointOn

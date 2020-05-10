@@ -27,9 +27,9 @@ var y = [-2, -4];
 
 ### references
 
-- [Data.List.\\(): Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:-92--92-)
-- [Data.Set.difference(): Haskell](http://hackage.haskell.org/package/containers-0.6.2.1/docs/Data-Set.html#v:difference)
-- [Set.difference(): Python](https://www.programiz.com/python-programming/methods/set/difference)
+- [Data.List.\\: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:-92--92-)
+- [Data.Set.difference: Haskell](http://hackage.haskell.org/package/containers-0.6.2.1/docs/Data-Set.html#v:difference)
+- [Set.difference: Python](https://www.programiz.com/python-programming/methods/set/difference)
 
 [compare]: https://github.com/nodef/extra-iterable/wiki/difference
 [map]: https://github.com/nodef/extra-iterable/wiki/differenceOn

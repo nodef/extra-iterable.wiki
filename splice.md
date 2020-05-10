@@ -3,7 +3,7 @@ Removes or replaces existing values.
 ```javascript
 iterable.splice(x, i, [n], ...vs);
 // x:  an iterable
-// i:  remove index
+// i:  remove index (0)
 // n:  number of values to remove (rest)
 // vs: values to insert
 // --> [removed, iterable]

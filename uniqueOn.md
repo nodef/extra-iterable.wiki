@@ -22,10 +22,10 @@ var x = [1, 2, 3, 4, -2, -3];
 
 ### references
 
-- [_.uniq(): lodash](https://lodash.com/docs/4.17.15#uniq)
-- [Data.List.nub(): Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:nub)
-- [List-Extra.unique(): elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#unique)
-- [List-Extra.uniqueBy(): elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#uniqueBy)
+- [Data.List.nub: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:nub)
+- [List-Extra.unique: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#unique)
+- [List-Extra.uniqueBy: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#uniqueBy)
+- [_.uniq: lodash](https://lodash.com/docs/4.17.15#uniq)
 
 [compare]: https://github.com/nodef/extra-iterable/wiki/unique
 [map]: https://github.com/nodef/extra-iterable/wiki/uniqueOn

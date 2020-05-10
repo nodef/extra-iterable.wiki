@@ -22,7 +22,7 @@ var y = [3, 4];
 
 ### references
 
-- [Array.prototype.concat(): MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/concat)
+- [Array.prototype.concat: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/concat)
 
 [:running:]: https://npm.runkit.com/@extra-iterable/concat
 [:vhs:]: https://asciinema.org/a/Af690Y6nufHpUALdY0ZUXH1Gb

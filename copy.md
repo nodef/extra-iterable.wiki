@@ -30,8 +30,8 @@ var y = [10, 20, 30];
 
 ### references
 
-- [Collections.copy(): Java](https://docs.oracle.com/javase/7/docs/api/java/util/Collections.html#copy(java.util.List,%20java.util.List))
-- [Array.prototype.copyWithin(): MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/copyWithin)
+- [Array.prototype.copyWithin: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/copyWithin)
+- [Collections.copy: Java](https://docs.oracle.com/javase/7/docs/api/java/util/Collections.html#copy(java.util.List,%20java.util.List))
 
 [within]: https://github.com/nodef/extra-iterable/wiki/copyWithin
 [another]: https://github.com/nodef/extra-iterable/wiki/copy

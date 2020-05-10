@@ -1,5 +1,5 @@
 Checks if value is an iterable. [:running:] [:vhs:] [:package:] [:moon:]
-> Alternatives: [is], [isList], [isIterator].
+> Alternatives: [is], [isList], [isIterator], [isOnce], [isMany].
 
 ```javascript
 iterable.is(v);

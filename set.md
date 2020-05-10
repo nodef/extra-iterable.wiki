@@ -11,17 +11,17 @@ iterable.set(x, i, v);
 const iterable = require('extra-iterable');
 
 var x = [2, 4, 6, 8];
-[...iterable.set(x, 1, -4)];
-// [2, -4, 6, 8]
+[...iterable.set(x, 1, 40)];
+// [2, 40, 6, 8]
 
-[...iterable.set(x, 3, -8)];
-// [2, 4, 6, -8]
+[...iterable.set(x, 3, 80)];
+// [2, 4, 6, 80]
 ```
 
 ### references
 
-- [List.set(): Java](https://docs.oracle.com/javase/7/docs/api/java/util/List.html#set(int,%20E))
-- [List-Extra.updateAt(): elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#updateAt)
+- [List-Extra.updateAt: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#updateAt)
+- [List.set: Java](https://docs.oracle.com/javase/7/docs/api/java/util/List.html#set(int,%20E))
 
 [default]: https://github.com/nodef/extra-iterable/wiki/set
 [update]: https://github.com/nodef/extra-iterable/wiki/set$

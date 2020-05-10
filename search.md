@@ -23,9 +23,9 @@ iterable.search(x, 2, (a, b) => Math.abs(a) - Math.abs(b));
 
 ### references
 
+- [List-Extra.elemIndex: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#elemIndex)
 - [iterable-binsearch: @krisselden](https://www.npmjs.com/package/iterable-binsearch)
 - [binarysearch: @soldair](https://www.npmjs.com/package/binarysearch)
-- [List-Extra.elemIndex(): elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#elemIndex)
 
 [left]: https://github.com/nodef/extra-iterable/wiki/search
 [right]: https://github.com/nodef/extra-iterable/wiki/searchRight

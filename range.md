@@ -21,7 +21,7 @@ iterable.range(x, (a, b) => Math.abs(a) - Math.abs(b));
 
 ### references
 
-- [range(): MATLAB](https://www.mathworks.com/help/stats/range.html)
+- [range: MATLAB](https://www.mathworks.com/help/stats/range.html)
 
 [compare]: https://github.com/nodef/extra-iterable/wiki/range
 [map]: https://github.com/nodef/extra-iterable/wiki/rangeOn
