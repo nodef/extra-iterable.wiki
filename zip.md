@@ -1,4 +1,5 @@
 Combines values from iterables. [:running:] [:vhs:] [:package:] [:moon:]
+> Alternatives: [zip], [zipLongest].
 
 ```javascript
 iterable.zip(xs, [fn], [ths]);
