@@ -24,7 +24,6 @@ iterable.isMany(x.values());
 [is]: https://github.com/nodef/extra-iterable/wiki/is
 [isList]: https://github.com/nodef/extra-iterable/wiki/isList
 [isIterator]: https://github.com/nodef/extra-iterable/wiki/isIterator
-[:vhs:]: https://asciinema.org/a/xjyG9AarSbVNAMBboWIRoHfNu
 [:running:]: https://npm.runkit.com/@extra-iterable/is-many
 [:package:]: https://www.npmjs.com/package/@extra-iterable/is-many
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/is-many.min

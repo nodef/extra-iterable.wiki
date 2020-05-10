@@ -31,6 +31,5 @@ iterable.search(x, 2, (a, b) => Math.abs(a) - Math.abs(b));
 [right]: https://github.com/nodef/extra-iterable/wiki/searchRight
 [all]: https://github.com/nodef/extra-iterable/wiki/searchAll
 [:running:]: https://npm.runkit.com/@extra-iterable/search
-[:vhs:]: https://asciinema.org/a/GFJJm5oNgZc3UIbqoOuHO7hVv
 [:package:]: https://www.npmjs.com/package/@extra-iterable/search
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/search.min

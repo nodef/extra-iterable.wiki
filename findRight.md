@@ -29,6 +29,5 @@ iterable.findRight(x, v => v % 2 == 1);
 [right]: https://github.com/nodef/extra-iterable/wiki/findRight
 [all]: https://github.com/nodef/extra-iterable/wiki/filter
 [:running:]: https://npm.runkit.com/@extra-iterable/find-right
-[:vhs:]: https://asciinema.org/a/BopWlF10cldDY1KLvdTcjDS8C
 [:package:]: https://www.npmjs.com/package/@extra-iterable/find-right
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/find-right.min

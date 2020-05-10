@@ -22,6 +22,5 @@ iterable.isValue(x, 3, (a, b) => Math.abs(a) - Math.abs(b));
 [compare]: https://github.com/nodef/extra-iterable/wiki/isValue
 [map]: https://github.com/nodef/extra-iterable/wiki/isValueOn
 [:running:]: https://npm.runkit.com/@extra-iterable/is-value
-[:vhs:]: https://asciinema.org/a/iM2rAP8rHniTyR1J0rVcskRjy
 [:package:]: https://www.npmjs.com/package/@extra-iterable/is-value
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/is-value.min

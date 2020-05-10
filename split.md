@@ -27,6 +27,5 @@ var x = [2, 4, 5, 6, 8];
 - [explode: PHP](https://www.php.net/manual/en/function.explode.php)
 
 [:running:]: https://npm.runkit.com/@extra-iterable/split
-[:vhs:]: https://asciinema.org/a/JntGQVmhjsZ2JjB2KKTi5cDHu
 [:package:]: https://www.npmjs.com/package/@extra-iterable/split
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/split.min

@@ -30,6 +30,5 @@ iterable.countOn(x, v => v % 2);
 [one]: https://github.com/nodef/extra-iterable/wiki/count
 [all]: https://github.com/nodef/extra-iterable/wiki/countOn
 [:running:]: https://npm.runkit.com/@extra-iterable/count-on
-[:vhs:]: https://asciinema.org/a/2ghIVUkDjV63jk2p4JYq8BSuf
 [:package:]: https://www.npmjs.com/package/@extra-iterable/count-on
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/count-on.min

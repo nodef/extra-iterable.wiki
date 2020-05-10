@@ -23,6 +23,5 @@ var x = [1, 2];
 - [Collections.nCopies: Java](https://docs.oracle.com/javase/7/docs/api/java/util/Collections.html#nCopies(int,%20T))
 
 [:running:]: https://npm.runkit.com/@extra-iterable/repeat
-[:vhs:]: https://asciinema.org/a/Hw7i7bTp4JRv34Lwf4JYxdiIT
 [:package:]: https://www.npmjs.com/package/@extra-iterable/repeat
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/repeat.min

@@ -25,6 +25,5 @@ iterable.reduce(x, (acc, v) => acc+v, 100);
 - [iterable_reduce: PHP](https://www.php.net/manual/en/function.iterable-reduce.php)
 
 [:running:]: https://npm.runkit.com/@extra-iterable/reduce
-[:vhs:]: https://asciinema.org/a/vAxGu2mHltEZaHzzWTpCExH1p
 [:package:]: https://www.npmjs.com/package/@extra-iterable/reduce
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/reduce.min

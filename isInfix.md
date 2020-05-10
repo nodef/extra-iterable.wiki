@@ -30,6 +30,5 @@ iterable.isInfix(x, [-2, -3], (a, b) => Math.abs(a) - Math.abs(b));
 [compare]: https://github.com/nodef/extra-iterable/wiki/isInfix
 [map]: https://github.com/nodef/extra-iterable/wiki/isInfixOn
 [:running:]: https://npm.runkit.com/@extra-iterable/is-infix
-[:vhs:]: https://asciinema.org/a/FdJmaT24fsCRxbhgwDulg2h1n
 [:package:]: https://www.npmjs.com/package/@extra-iterable/is-infix
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/is-infix.min

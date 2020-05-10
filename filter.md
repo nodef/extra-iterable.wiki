@@ -25,6 +25,5 @@ var x = [1, 2, 3, 4, 5];
 - [iterable_filter: PHP](https://www.php.net/manual/en/function.iterable-filter.php)
 
 [:running:]: https://npm.runkit.com/@extra-iterable/filter
-[:vhs:]: https://asciinema.org/a/xhdLLhqcfQQAg35XR8pNcurNY
 [:package:]: https://www.npmjs.com/package/@extra-iterable/filter
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/filter.min

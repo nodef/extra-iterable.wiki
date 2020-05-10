@@ -29,6 +29,5 @@ iterable.shift(x);
 [shift]: https://github.com/nodef/extra-iterable/wiki/shift
 [unshift]: https://github.com/nodef/extra-iterable/wiki/unshift
 [:running:]: https://npm.runkit.com/@extra-iterable/shift
-[:vhs:]: https://asciinema.org/a/Y2Bd7PmNd8eSAdbEVOLQFriCV
 [:package:]: https://www.npmjs.com/package/@extra-iterable/shift
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/shift.min

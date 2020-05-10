@@ -32,6 +32,5 @@ iterable.size(x, 1, 3);
 [length]: https://github.com/nodef/extra-iterable/wiki/length
 [size]: https://github.com/nodef/iterable/wiki/size
 [:running:]: https://npm.runkit.com/@extra-iterable/size
-[:vhs:]: https://asciinema.org/a/xf5bSOcZzJNSBx7IiwbHunWuy
 [:package:]: https://www.npmjs.com/package/@extra-iterable/size
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/size.min

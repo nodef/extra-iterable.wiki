@@ -32,6 +32,5 @@ iterable.isSuffix(x, [-3, -4], (a, b) => Math.abs(a) - Math.abs(b));
 [compare]: https://github.com/nodef/extra-iterable/wiki/isSuffix
 [map]: https://github.com/nodef/extra-iterable/wiki/isSuffixOn
 [:running:]: https://npm.runkit.com/@extra-iterable/is-suffix
-[:vhs:]: https://asciinema.org/a/v4Ejgosx0H0U0gH80t6IZmDgL
 [:package:]: https://www.npmjs.com/package/@extra-iterable/is-suffix
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/is-suffix.min

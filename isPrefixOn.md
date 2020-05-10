@@ -33,6 +33,5 @@ iterable.isPrefixOn(x, [-1, -2], v => Math.abs(v));
 [compare]: https://github.com/nodef/extra-iterable/wiki/isPrefix
 [map]: https://github.com/nodef/extra-iterable/wiki/isPrefixOn
 [:running:]: https://npm.runkit.com/@extra-iterable/is-prefix-on
-[:vhs:]: https://asciinema.org/a/3p4fhnJUarorAZ8V6wlv3wCeo
 [:package:]: https://www.npmjs.com/package/@extra-iterable/is-prefix-on
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/is-prefix-on.min

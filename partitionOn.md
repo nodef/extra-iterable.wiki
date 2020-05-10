@@ -28,6 +28,5 @@ iterable.partitionOn(x, v => v % 3);
 [compare]: https://github.com/nodef/extra-iterable/wiki/partition
 [map]: https://github.com/nodef/extra-iterable/wiki/partitionOn
 [:running:]: https://npm.runkit.com/@extra-iterable/partition-on
-[:vhs:]: https://asciinema.org/a/YMUSFoHK0m9AhvzhQCoyj4tiA
 [:package:]: https://www.npmjs.com/package/@extra-iterable/partition-on
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/partition-on.min

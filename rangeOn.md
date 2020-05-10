@@ -27,6 +27,5 @@ iterable.rangeOn(x, v => Math.abs(v));
 [compare]: https://github.com/nodef/extra-iterable/wiki/range
 [map]: https://github.com/nodef/extra-iterable/wiki/rangeOn
 [:running:]: https://npm.runkit.com/@extra-iterable/range-on
-[:vhs:]: https://asciinema.org/a/dQt19M2cu3pjvjaNzroesEA8R
 [:package:]: https://www.npmjs.com/package/@extra-iterable/range-on
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/range-on.min

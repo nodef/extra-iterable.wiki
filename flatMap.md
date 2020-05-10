@@ -26,7 +26,6 @@ var x = [[1, 2], [3, [4, [5]]]];
 - [Array.prototype.flatMap: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/flatMap)
 - [_.flatten: lodash](https://lodash.com/docs/#flatten)
 
-[:vhs:]: https://asciinema.org/a/BjrrSTyTvTgRnpZaPtJENA4VO
 [:running:]: https://npm.runkit.com/@extra-iterable/flat-map
 [:package:]: https://www.npmjs.com/package/@extra-iterable/flat-map
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/flat-map.min

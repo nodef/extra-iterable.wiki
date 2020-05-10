@@ -22,6 +22,5 @@ var x = [1, 2, 3, 4];
 - [array_map: PHP](https://www.php.net/manual/en/function.array-map.php)
 
 [:running:]: https://npm.runkit.com/@extra-iterable/map
-[:vhs:]: https://asciinema.org/a/1QdC9RRGnNEw4fM1yb3uHoQqp
 [:package:]: https://www.npmjs.com/package/@extra-iterable/map
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/map.min

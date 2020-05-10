@@ -29,6 +29,5 @@ iterable.index(x, -10);
 [indexRange]: https://github.com/nodef/extra-iterable/wiki/indexRange
 [length]: https://github.com/nodef/extra-iterable/wiki/length
 [:running:]: https://npm.runkit.com/@extra-iterable/index
-[:vhs:]: https://asciinema.org/a/qoue3cSBv1xAwTR6Zim57Iarn
 [:package:]: https://www.npmjs.com/package/@extra-iterable/index
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/index.min

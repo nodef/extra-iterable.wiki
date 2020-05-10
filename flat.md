@@ -26,6 +26,5 @@ var x = [[1, 2], [3, [4, [5]]]];
 - [_.flatten: lodash](https://lodash.com/docs/#flatten)
 
 [:running:]: https://npm.runkit.com/@extra-iterable/flat
-[:vhs:]: https://asciinema.org/a/BjrrSTyTvTgRnpZaPtJENA4VO
 [:package:]: https://www.npmjs.com/package/@extra-iterable/flat
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/flat.min

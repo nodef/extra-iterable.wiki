@@ -27,6 +27,5 @@ var x = [1, 2, 3, 4, 5];
 [left]: https://github.com/nodef/extra-iterable/wiki/cut
 [right]: https://github.com/nodef/extra-iterable/wiki/cutRight
 [:running:]: https://npm.runkit.com/@extra-iterable/cut-right
-[:vhs:]: https://asciinema.org/a/9U9MxvT76LeZemmEXehAyycAM
 [:package:]: https://www.npmjs.com/package/@extra-iterable/cut-right
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/cut-right.min

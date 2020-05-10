@@ -28,6 +28,5 @@ var x = [1, 2, 3, 4];
 [compare]: https://github.com/nodef/extra-iterable/wiki/intersection
 [map]: https://github.com/nodef/extra-iterable/wiki/intersectionOn
 [:running:]: https://npm.runkit.com/@extra-iterable/intersection-on
-[:vhs:]: https://asciinema.org/a/WzNlogPWr6HYaeiV1RVJew5xY
 [:package:]: https://www.npmjs.com/package/@extra-iterable/intersection-on
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/intersection-on.min

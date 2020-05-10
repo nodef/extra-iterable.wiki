@@ -26,6 +26,5 @@ iterable.forEach(x, v => console.log(v));
 [some]: https://github.com/nodef/extra-iterable/wiki/some
 [every]: https://github.com/nodef/extra-iterable/wiki/every
 [:running:]: https://npm.runkit.com/@extra-iterable/for-each
-[:vhs:]: https://asciinema.org/a/AZnUE3H8MpsD30idAadBZHUfc
 [:package:]: https://www.npmjs.com/package/@extra-iterable/for-each
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/for-each.min

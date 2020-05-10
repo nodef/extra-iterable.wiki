@@ -33,6 +33,5 @@ iterable.isSuffixOn(x, [-3, -4], v => Math.abs(v));
 [compare]: https://github.com/nodef/extra-iterable/wiki/isSuffix
 [map]: https://github.com/nodef/extra-iterable/wiki/isSuffixOn
 [:running:]: https://npm.runkit.com/@extra-iterable/is-suffix-on
-[:vhs:]: https://asciinema.org/a/jOzKktPwggoZpNGMhd28FkoXg
 [:package:]: https://www.npmjs.com/package/@extra-iterable/is-suffix-on
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/is-suffix-on.min

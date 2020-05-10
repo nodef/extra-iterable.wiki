@@ -27,6 +27,5 @@ iterable.isEqual(x, [11, 12], (a, b) => (a % 10) - (b % 10));
 - [shallow-equal: @moroshko](https://www.npmjs.com/package/shallow-equal)
 
 [:running:]: https://npm.runkit.com/@extra-iterable/is-equal
-[:vhs:]: https://asciinema.org/a/Vf76rxvVhZmskPzgBDGiwXeaS
 [:package:]: https://www.npmjs.com/package/@extra-iterable/is-equal
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/is-equal.min

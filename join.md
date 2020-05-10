@@ -22,6 +22,5 @@ iterable.join(x, ' : ');
 - [Array.prototype.join: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/join)
 
 [:running:]: https://npm.runkit.com/@extra-iterable/join
-[:vhs:]: https://asciinema.org/a/SEThv0299bgfjmnWfpWmMign9
 [:package:]: https://www.npmjs.com/package/@extra-iterable/join
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/join.min

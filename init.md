@@ -25,6 +25,5 @@ const iterable = require('extra-iterable');
 [init]: https://github.com/nodef/extra-iterable/wiki/init
 [last]: https://github.com/nodef/extra-iterable/wiki/last
 [:running:]: https://npm.runkit.com/@extra-iterable/init
-[:vhs:]: https://asciinema.org/a/4wYG1kqGuLuMf5tIYSFaDjUDL
 [:package:]: https://www.npmjs.com/package/@extra-iterable/init
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/init.min

@@ -29,6 +29,5 @@ iterable.is(1);
 [isOnce]: https://github.com/nodef/extra-iterable/wiki/isOnce
 [isMany]: https://github.com/nodef/extra-iterable/wiki/isMany
 [:running:]: https://npm.runkit.com/@extra-iterable/is
-[:vhs:]: https://asciinema.org/a/LKrSS9PbkRfromM3ZtR2jTfKr
 [:package:]: https://www.npmjs.com/package/@extra-iterable/is
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/is.min

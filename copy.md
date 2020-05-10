@@ -36,6 +36,5 @@ var y = [10, 20, 30];
 [within]: https://github.com/nodef/extra-iterable/wiki/copyWithin
 [another]: https://github.com/nodef/extra-iterable/wiki/copy
 [:running:]: https://npm.runkit.com/@extra-iterable/copy
-[:vhs:]: https://asciinema.org/a/gvjI3pmev7FoFhByn7DZb5gh2
 [:package:]: https://www.npmjs.com/package/@extra-iterable/copy
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/copy.min

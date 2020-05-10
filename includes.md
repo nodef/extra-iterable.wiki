@@ -26,6 +26,5 @@ iterable.includes(x, -3);
 [values]: https://github.com/nodef/extra-iterable/wiki/values
 [entries]: https://github.com/nodef/extra-iterable/wiki/entries
 [:running:]: https://npm.runkit.com/@extra-iterable/includes
-[:vhs:]: https://asciinema.org/a/0EIGT4jDrbJuQxdJNEvGmKeva
 [:package:]: https://www.npmjs.com/package/@extra-iterable/includes
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/includes.min

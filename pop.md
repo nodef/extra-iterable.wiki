@@ -29,6 +29,5 @@ iterable.pop(x);
 [shift]: https://github.com/nodef/extra-iterable/wiki/shift
 [unshift]: https://github.com/nodef/extra-iterable/wiki/unshift
 [:running:]: https://npm.runkit.com/@extra-iterable/pop
-[:vhs:]: https://asciinema.org/a/TsVklG8h2RuGZYyAckLRA7vA3
 [:package:]: https://www.npmjs.com/package/@extra-iterable/pop
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/pop.min

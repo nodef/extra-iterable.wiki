@@ -26,6 +26,5 @@ iterable.maxOn(x, v => Math.abs(v));
 [compare]: https://github.com/nodef/extra-iterable/wiki/max
 [map]: https://github.com/nodef/extra-iterable/wiki/maxOn
 [:running:]: https://npm.runkit.com/@extra-iterable/max-on
-[:vhs:]: https://asciinema.org/a/5oH3bijRYj2A4kGgplAx7riZJ
 [:package:]: https://www.npmjs.com/package/@extra-iterable/max-on
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/max-on.min

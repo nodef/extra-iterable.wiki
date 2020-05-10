@@ -31,6 +31,5 @@ var x = [1, 2, 3, 4, 5];
 [within]: https://github.com/nodef/extra-iterable/wiki/copyWithin
 [another]: https://github.com/nodef/extra-iterable/wiki/copy
 [:running:]: https://npm.runkit.com/@extra-iterable/copy-within
-[:vhs:]: https://asciinema.org/a/RD0IY6dRlciG0SfgB1gxAilTW
 [:package:]: https://www.npmjs.com/package/@extra-iterable/copy-within
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/copy-within.min

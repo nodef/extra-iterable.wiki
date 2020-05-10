@@ -28,6 +28,5 @@ iterable.count(x, v => v % 2 === 0);
 [one]: https://github.com/nodef/extra-iterable/wiki/count
 [all]: https://github.com/nodef/extra-iterable/wiki/countOn
 [:running:]: https://npm.runkit.com/@extra-iterable/count
-[:vhs:]: https://asciinema.org/a/vAeOLWOlIE8YtdA5W5zUyku0e
 [:package:]: https://www.npmjs.com/package/@extra-iterable/count
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/count.min

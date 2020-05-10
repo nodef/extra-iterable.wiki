@@ -31,6 +31,5 @@ var x = [1, 2, 3, -2, 5];
 [right]: https://github.com/nodef/extra-iterable/wiki/searchRight
 [all]: https://github.com/nodef/extra-iterable/wiki/searchAll
 [:running:]: https://npm.runkit.com/@extra-iterable/search-all
-[:vhs:]: https://asciinema.org/a/9vDH5TvY0FI2XUuux1q1uOxuV
 [:package:]: https://www.npmjs.com/package/@extra-iterable/search-all
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/search-all.min

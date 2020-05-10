@@ -27,6 +27,5 @@ var x = [1, 2, 2, -2, -2, 4];
 [compare]: https://github.com/nodef/extra-iterable/wiki/group
 [map]: https://github.com/nodef/extra-iterable/wiki/groupOn
 [:running:]: https://npm.runkit.com/@extra-iterable/group
-[:vhs:]: https://asciinema.org/a/wYQFNe83fFgk3BLDTJhmZgqp6
 [:package:]: https://www.npmjs.com/package/@extra-iterable/group
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/group.min

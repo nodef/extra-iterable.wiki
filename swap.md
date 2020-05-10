@@ -25,6 +25,5 @@ var x = [1, 2, 3, 4];
 - [pure-swap: @alferov](https://www.npmjs.com/package/pure-swap)
 
 [:running:]: https://npm.runkit.com/@extra-iterable/swap
-[:vhs:]: https://asciinema.org/a/EU8HavAAkEwmkH9Eteb8Sj9Bx
 [:package:]: https://www.npmjs.com/package/@extra-iterable/swap
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/swap.min

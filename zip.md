@@ -28,6 +28,5 @@ var y = [4, 5, 6];
 - [zip: Ruby](https://apidock.com/ruby/Array/zip)
 
 [:running:]: https://npm.runkit.com/@extra-iterable/zip
-[:vhs:]: https://asciinema.org/a/RCxPWjxorN8P6RRT55m6odw1B
 [:package:]: https://www.npmjs.com/package/@extra-iterable/zip
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/zip.min

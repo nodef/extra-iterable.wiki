@@ -22,6 +22,5 @@ var x = [1, 2, 3];
 [values]: https://github.com/nodef/extra-iterable/wiki/values
 [entries]: https://github.com/nodef/extra-iterable/wiki/entries
 [:running:]: https://npm.runkit.com/@extra-iterable/keys
-[:vhs:]: https://asciinema.org/a/0mUgGAgSgOQkt6fXTdCx8jAWH
 [:package:]: https://www.npmjs.com/package/@extra-iterable/keys
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/keys.min

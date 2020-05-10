@@ -27,6 +27,5 @@ var x = [1, 2, 3, 4, 5];
 [left]: https://github.com/nodef/extra-iterable/wiki/findIndex
 [all]: https://github.com/nodef/extra-iterable/wiki/findIndices
 [:running:]: https://npm.runkit.com/@extra-iterable/find-indices
-[:vhs:]: https://asciinema.org/a/IKUyaK0HEGHFViWxn9deT4RAF
 [:package:]: https://www.npmjs.com/package/@extra-iterable/find-indices
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/find-indices.min

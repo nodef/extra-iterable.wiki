@@ -31,6 +31,5 @@ var x = [1, 2, 3, 4, 5];
 - [chunk-iterable: @haio](https://www.npmjs.com/package/chunk-iterable)
 
 [:running:]: https://npm.runkit.com/@extra-iterable/chunk
-[:vhs:]: https://asciinema.org/a/OfB8P8N3rU1N7mj7c9vCQJWoq
 [:package:]: https://www.npmjs.com/package/@extra-iterable/chunk
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/chunk.min

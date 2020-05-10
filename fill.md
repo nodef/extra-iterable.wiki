@@ -28,6 +28,5 @@ var x = [1, 2, 3, 4];
 - [immutable-iterable-prototype: @azu](https://github.com/azu/immutable-iterable-prototype)
 
 [:running:]: https://npm.runkit.com/@extra-iterable/fill
-[:vhs:]: https://asciinema.org/a/vPaegGdJEpO4Ty2lw7A50S6FN
 [:package:]: https://www.npmjs.com/package/@extra-iterable/fill
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/fill.min

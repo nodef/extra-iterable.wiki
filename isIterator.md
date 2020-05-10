@@ -33,6 +33,5 @@ iterable.isIterator(x.values());
 [iterator]: https://github.com/nodef/extra-iterable/wiki/iterator
 [from]: https://github.com/nodef/extra-iterable/wiki/from
 [:running:]: https://npm.runkit.com/@extra-iterable/is-iterator
-[:vhs:]: https://asciinema.org/a/eUme5WDwaTGE7ihdaYVQjaWL4
 [:package:]: https://www.npmjs.com/package/@extra-iterable/is-iterator
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/is-iterator.min

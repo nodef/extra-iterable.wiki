@@ -25,6 +25,5 @@ iterable.max(x, (a, b) => Math.abs(a) - Math.abs(b));
 [compare]: https://github.com/nodef/extra-iterable/wiki/max
 [map]: https://github.com/nodef/extra-iterable/wiki/maxOn
 [:running:]: https://npm.runkit.com/@extra-iterable/max
-[:vhs:]: https://asciinema.org/a/kVLTgwaiRzmo4ZhqCrSq3l95o
 [:package:]: https://www.npmjs.com/package/@extra-iterable/max
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/max.min

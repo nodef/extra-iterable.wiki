@@ -29,6 +29,5 @@ iterable.isUniqueOn(x, v => Math.abs(v));
 [compare]: https://github.com/nodef/extra-iterable/wiki/isUnique
 [map]: https://github.com/nodef/extra-iterable/wiki/isUniqueOn
 [:running:]: https://npm.runkit.com/@extra-iterable/is-unique-on
-[:vhs:]: https://asciinema.org/a/67g6j4eL9JgxrPS8v3hQJbosd
 [:package:]: https://www.npmjs.com/package/@extra-iterable/is-unique-on
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/is-unique-on.min

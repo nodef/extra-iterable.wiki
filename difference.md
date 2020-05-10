@@ -33,6 +33,5 @@ var y = [-2, -4];
 [compare]: https://github.com/nodef/extra-iterable/wiki/difference
 [map]: https://github.com/nodef/extra-iterable/wiki/differenceOn
 [:running:]: https://npm.runkit.com/@extra-iterable/difference
-[:vhs:]: https://asciinema.org/a/jS2EKeg272UyZYPU9Fb6my2Zs
 [:package:]: https://www.npmjs.com/package/@extra-iterable/difference
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/difference.min
