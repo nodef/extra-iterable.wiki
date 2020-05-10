@@ -12,11 +12,11 @@ const iterable = require('extra-iterable');
 
 var x = [1, 2, 3];
 iterable.pop(x);
-// [ 3, Iterable [ 1, 2 ] ]
+// [ 1, 2 ]
 
 var x = [1, 2, 3, 4];
 iterable.pop(x);
-// [ 4, Iterable [ 1, 2, 3 ] ]
+// [ 1, 2, 3 ]
 ```
 
 ### references

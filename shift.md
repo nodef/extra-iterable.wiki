@@ -11,12 +11,12 @@ iterable.shift(x);
 const iterable = require('extra-iterable');
 
 var x = [1, 2, 3];
-iterable.shift(x);
-// [1, Iterable [2, 3]]
+[...iterable.shift(x)];
+// [ 2, 3 ]
 
 var x = [1, 2, 3, 4];
-iterable.shift(x);
-// [1, Iterable [2, 3, 4]]
+[...iterable.shift(x)];
+// [ 2, 3, 4 ]
 ```
 
 ### references
