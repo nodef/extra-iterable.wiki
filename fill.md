@@ -30,3 +30,4 @@ var x = [1, 2, 3, 4];
 [:running:]: https://npm.runkit.com/@extra-iterable/fill
 [:package:]: https://www.npmjs.com/package/@extra-iterable/fill
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/fill.min
+[:vhs:]: https://asciinema.org/a/328711

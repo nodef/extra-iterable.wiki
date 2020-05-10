@@ -29,3 +29,4 @@ iterable.every(x, v => v > -10);
 [:running:]: https://npm.runkit.com/@extra-iterable/every
 [:package:]: https://www.npmjs.com/package/@extra-iterable/every
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/every.min
+[:vhs:]: https://asciinema.org/a/328710

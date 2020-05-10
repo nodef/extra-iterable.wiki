@@ -28,3 +28,4 @@ iterable.minOn(x, v => Math.abs(v));
 [:running:]: https://npm.runkit.com/@extra-iterable/min-on
 [:package:]: https://www.npmjs.com/package/@extra-iterable/min-on
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/min-on.min
+[:vhs:]: https://asciinema.org/a/328766

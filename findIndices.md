@@ -29,3 +29,4 @@ var x = [1, 2, 3, 4, 5];
 [:running:]: https://npm.runkit.com/@extra-iterable/find-indices
 [:package:]: https://www.npmjs.com/package/@extra-iterable/find-indices
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/find-indices.min
+[:vhs:]: https://asciinema.org/a/328715

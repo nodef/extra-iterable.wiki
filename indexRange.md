@@ -33,3 +33,4 @@ iterable.indexRange(x, 1, -10);
 [:running:]: https://npm.runkit.com/@extra-iterable/index-range
 [:package:]: https://www.npmjs.com/package/@extra-iterable/index-range
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/index-range.min
+[:vhs:]: https://asciinema.org/a/328728

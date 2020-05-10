@@ -34,3 +34,4 @@ iterable.length(x, 1, 3);
 [:running:]: https://npm.runkit.com/@extra-iterable/length
 [:package:]: https://www.npmjs.com/package/@extra-iterable/length
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/length.min
+[:vhs:]: https://asciinema.org/a/328758

@@ -33,3 +33,4 @@ var x = [1, 2, 3, -2, 5];
 [:running:]: https://npm.runkit.com/@extra-iterable/search-all
 [:package:]: https://www.npmjs.com/package/@extra-iterable/search-all
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/search-all.min
+[:vhs:]: https://asciinema.org/a/328777

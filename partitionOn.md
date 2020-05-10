@@ -30,3 +30,4 @@ iterable.partitionOn(x, v => v % 3);
 [:running:]: https://npm.runkit.com/@extra-iterable/partition-on
 [:package:]: https://www.npmjs.com/package/@extra-iterable/partition-on
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/partition-on.min
+[:vhs:]: https://asciinema.org/a/328768

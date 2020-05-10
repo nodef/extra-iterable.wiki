@@ -30,3 +30,4 @@ var x = [1];
 [:running:]: https://npm.runkit.com/@extra-iterable/tail
 [:package:]: https://www.npmjs.com/package/@extra-iterable/tail
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/tail.min
+[:vhs:]: https://asciinema.org/a/328787

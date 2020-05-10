@@ -31,3 +31,4 @@ var x = [1, 2, 3, 4, -2, -3];
 [:running:]: https://npm.runkit.com/@extra-iterable/unique
 [:package:]: https://www.npmjs.com/package/@extra-iterable/unique
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/unique.min
+[:vhs:]: https://asciinema.org/a/328791

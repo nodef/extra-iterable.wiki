@@ -31,3 +31,4 @@ iterable.pop(x);
 [:running:]: https://npm.runkit.com/@extra-iterable/pop
 [:package:]: https://www.npmjs.com/package/@extra-iterable/pop
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/pop.min
+[:vhs:]: https://asciinema.org/a/328769

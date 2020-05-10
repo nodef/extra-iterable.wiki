@@ -25,3 +25,4 @@ var x = [1, 2, 3, 4, 5];
 [:running:]: https://npm.runkit.com/@extra-iterable/slice
 [:package:]: https://www.npmjs.com/package/@extra-iterable/slice
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/slice.min
+[:vhs:]: https://asciinema.org/a/328782

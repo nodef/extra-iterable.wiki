@@ -31,3 +31,4 @@ var x = [1, 2, 3];
 [:running:]: https://npm.runkit.com/@extra-iterable/middle
 [:package:]: https://www.npmjs.com/package/@extra-iterable/middle
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/middle.min
+[:vhs:]: https://asciinema.org/a/328764

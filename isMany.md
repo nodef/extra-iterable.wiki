@@ -27,3 +27,4 @@ iterable.isMany(x.values());
 [:running:]: https://npm.runkit.com/@extra-iterable/is-many
 [:package:]: https://www.npmjs.com/package/@extra-iterable/is-many
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/is-many.min
+[:vhs:]: https://asciinema.org/a/328740

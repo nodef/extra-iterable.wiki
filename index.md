@@ -31,3 +31,4 @@ iterable.index(x, -10);
 [:running:]: https://npm.runkit.com/@extra-iterable/index
 [:package:]: https://www.npmjs.com/package/@extra-iterable/index
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/index.min
+[:vhs:]: https://asciinema.org/a/328727

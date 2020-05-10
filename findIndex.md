@@ -30,3 +30,4 @@ iterable.findIndex(x, v => v % 2 == 1);
 [:running:]: https://npm.runkit.com/@extra-iterable/find-index
 [:package:]: https://www.npmjs.com/package/@extra-iterable/find-index
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/find-index.min
+[:vhs:]: https://asciinema.org/a/328714

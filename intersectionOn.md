@@ -30,3 +30,4 @@ var x = [1, 2, 3, 4];
 [:running:]: https://npm.runkit.com/@extra-iterable/intersection-on
 [:package:]: https://www.npmjs.com/package/@extra-iterable/intersection-on
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/intersection-on.min
+[:vhs:]: https://asciinema.org/a/328731

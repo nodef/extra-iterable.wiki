@@ -30,3 +30,4 @@ var y = [4, 5, 6];
 [:running:]: https://npm.runkit.com/@extra-iterable/zip
 [:package:]: https://www.npmjs.com/package/@extra-iterable/zip
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/zip.min
+[:vhs:]: https://asciinema.org/a/328795

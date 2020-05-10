@@ -30,3 +30,4 @@ iterable.find(x, v => v % 2 == 1);
 [:running:]: https://npm.runkit.com/@extra-iterable/find
 [:package:]: https://www.npmjs.com/package/@extra-iterable/find
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/find.min
+[:vhs:]: https://asciinema.org/a/328713

@@ -27,3 +27,4 @@ const iterable = require('extra-iterable');
 [:running:]: https://npm.runkit.com/@extra-iterable/init
 [:package:]: https://www.npmjs.com/package/@extra-iterable/init
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/init.min
+[:vhs:]: https://asciinema.org/a/328729
