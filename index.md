@@ -2,9 +2,9 @@ Gets zero-based index. [:running:] [:vhs:] [:package:] [:moon:]
 > Similar: [index], [indexRange], [length].
 
 ```javascript
-iterable.index(x, i);
+iterable.index(x, [i]);
 // x: an iterable
-// i: index (-ve: from right)
+// i: index (-ve: from right) (0)
 ```
 
 ```javascript

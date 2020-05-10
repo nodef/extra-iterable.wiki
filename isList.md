@@ -1,4 +1,4 @@
-Checks if value is a list (not string). [:running:] [:vhs:] [:package:] [:moon:]
+Checks if value is list (not string). [:running:] [:vhs:] [:package:] [:moon:]
 > Alternatives: [is], [isList], [isIterator], [isOnce], [isMany].
 
 ```javascript
@@ -22,6 +22,8 @@ iterable.isList(1);
 [is]: https://github.com/nodef/extra-iterable/wiki/is
 [isList]: https://github.com/nodef/extra-iterable/wiki/isList
 [isIterator]: https://github.com/nodef/extra-iterable/wiki/isIterator
+[isOnce]: https://github.com/nodef/extra-iterable/wiki/isOnce
+[isMany]: https://github.com/nodef/extra-iterable/wiki/isMany
 [:running:]: https://npm.runkit.com/@extra-iterable/is-list
 [:vhs:]: https://asciinema.org/a/EdMyPpxdBp0rWKOROPLDE46rq
 [:package:]: https://www.npmjs.com/package/@extra-iterable/is-list

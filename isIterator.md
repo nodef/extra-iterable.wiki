@@ -1,4 +1,4 @@
-Checks if value is an iterator (can iterate only once). [:running:] [:vhs:] [:package:] [:moon:]
+Checks if value is iterator. [:running:] [:vhs:] [:package:] [:moon:]
 > Alternatives: [is], [isList], [isIterator], [isOnce], [isMany].<br>
 > Similar: [isIterator], [iterator], [from].
 
@@ -27,6 +27,10 @@ iterable.isIterator([1, 2].values());
 [is]: https://github.com/nodef/extra-iterable/wiki/is
 [isList]: https://github.com/nodef/extra-iterable/wiki/isList
 [isIterator]: https://github.com/nodef/extra-iterable/wiki/isIterator
+[isOnce]: https://github.com/nodef/extra-iterable/wiki/isOnce
+[isMany]: https://github.com/nodef/extra-iterable/wiki/isMany
+[iterator]: https://github.com/nodef/extra-iterable/wiki/iterator
+[from]: https://github.com/nodef/extra-iterable/wiki/from
 [:running:]: https://npm.runkit.com/@extra-iterable/is-iterator
 [:vhs:]: https://asciinema.org/a/eUme5WDwaTGE7ihdaYVQjaWL4
 [:package:]: https://www.npmjs.com/package/@extra-iterable/is-iterator

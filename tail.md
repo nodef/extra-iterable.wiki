@@ -21,7 +21,6 @@ var x = [1];
 ### references
 
 - [Data.List.tail: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:tail)
-- [Array.tail: Scala](https://www.scala-lang.org/api/current/scala/Array.html#tail:Array[A])
 - [_.tail: lodash](https://lodash.com/docs/4.17.15#tail)
 
 [head]: https://github.com/nodef/extra-iterable/wiki/head

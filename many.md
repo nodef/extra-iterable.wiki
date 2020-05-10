@@ -1,11 +1,9 @@
-Updates values based on map function. [:running:] [:vhs:] [:package:] [:moon:]
+Converts a once iterable to many. [:running:] [:vhs:] [:package:] [:moon:]
 > Similar: [isOnce], [isMany], [many].
 
 ```javascript
-iterable.map(x, fn, [ths]);
-// x:   an iterable
-// fn:  map function (v, i, x)
-// ths: this argument
+iterable.many(x);
+// x: an iterable
 ```
 
 ```javascript
@@ -23,7 +21,10 @@ var y = iterable.many(x);
 // ("y" can be)
 ```
 
-[:running:]: https://npm.runkit.com/@extra-iterable/map
+[isOnce]: https://github.com/nodef/extra-iterable/wiki/isOnce
+[isMany]: https://github.com/nodef/extra-iterable/wiki/isMany
+[many]: https://github.com/nodef/extra-iterable/wiki/many
+[:running:]: https://npm.runkit.com/@extra-iterable/many
+[:package:]: https://www.npmjs.com/package/@extra-iterable/many
+[:moon:]: https://www.npmjs.com/package/@extra-iterable/many.min
 [:vhs:]: https://asciinema.org/a/1QdC9RRGnNEw4fM1yb3uHoQqp
-[:package:]: https://www.npmjs.com/package/@extra-iterable/map
-[:moon:]: https://www.npmjs.com/package/@extra-iterable/map.min

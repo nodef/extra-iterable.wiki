@@ -1,9 +1,9 @@
-Converts a one-time iterable to iterable. [:running:] [:vhs:] [:package:] [:moon:]
+Converts iterator to iterable. [:running:] [:vhs:] [:package:] [:moon:]
 > Similar: [isIterator], [iterator], [from].
 
 ```javascript
 iterable.from(x);
-// x: an iterable
+// x: an iterator
 ```
 
 ```javascript
@@ -25,3 +25,4 @@ iterable.from(xi);
 [:vhs:]: https://asciinema.org/a/AZWU07mRislVuXpgUqNtfF2h3
 [:package:]: https://www.npmjs.com/package/@extra-iterable/from
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/from.min
+[isIterator]: https://github.com/nodef/extra-iterable/wiki/isIterator
