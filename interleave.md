@@ -1,4 +1,5 @@
-Places values of an iterable between another.
+Places values of an iterable between another. [:running:] [:vhs:] [:package:] [:moon:]
+> Similar: [interleave], [intersperse].
 
 ```javascript
 iterable.interleave(x, y, [m], [n]);
@@ -30,3 +31,10 @@ var y = [10, 20, 30];
 
 - [Data.List.intersperse: Haskell](http://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:intersperse)
 - [Data.List.intercalate: Haskell](http://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:intercalate)
+
+[interleave]: https://github.com/nodef/extra-iterable/wiki/interleave
+[intersperse]: https://github.com/nodef/extra-iterable/wiki/intersperse
+[:running:]: https://npm.runkit.com/@extra-iterable/interleave
+[:vhs:]: https://asciinema.org/a/328806
+[:package:]: https://www.npmjs.com/package/@extra-iterable/interleave
+[:moon:]: https://www.npmjs.com/package/@extra-iterable/interleave.min
