@@ -30,3 +30,4 @@ iterable.count(x, v => v % 2 === 0);
 [:running:]: https://npm.runkit.com/@extra-iterable/count
 [:package:]: https://www.npmjs.com/package/@extra-iterable/count
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/count.min
+[:vhs:]: https://asciinema.org/a/tVHgE3ztQ2wQp4yizkkVrK7n6

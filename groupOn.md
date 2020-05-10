@@ -30,3 +30,4 @@ var x = [1, 2, 2, -2, -2, 4];
 [:running:]: https://npm.runkit.com/@extra-iterable/group-on
 [:package:]: https://www.npmjs.com/package/@extra-iterable/group-on
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/group-on.min
+[:vhs:]: https://asciinema.org/a/7qNTVKaRNhVxdxMld2IayUSce

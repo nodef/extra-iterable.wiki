@@ -29,3 +29,4 @@ var x = [[1, 2], [3, [4, [5]]]];
 [:running:]: https://npm.runkit.com/@extra-iterable/flat-map
 [:package:]: https://www.npmjs.com/package/@extra-iterable/flat-map
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/flat-map.min
+[:vhs:]: https://asciinema.org/a/NfI710CwsN12kiNx06hcp86TS

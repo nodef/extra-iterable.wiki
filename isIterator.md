@@ -35,3 +35,4 @@ iterable.isIterator(x.values());
 [:running:]: https://npm.runkit.com/@extra-iterable/is-iterator
 [:package:]: https://www.npmjs.com/package/@extra-iterable/is-iterator
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/is-iterator.min
+[:vhs:]: https://asciinema.org/a/DHKsSTkWTcRWl0lChwkqfWVqD

@@ -34,3 +34,4 @@ iterable.size(x, 1, 3);
 [:running:]: https://npm.runkit.com/@extra-iterable/size
 [:package:]: https://www.npmjs.com/package/@extra-iterable/size
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/size.min
+[:vhs:]: https://asciinema.org/a/Hofkr4qdbpdFwirJt8SGq1qO0

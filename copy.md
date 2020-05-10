@@ -38,3 +38,4 @@ var y = [10, 20, 30];
 [:running:]: https://npm.runkit.com/@extra-iterable/copy
 [:package:]: https://www.npmjs.com/package/@extra-iterable/copy
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/copy.min
+[:vhs:]: https://asciinema.org/a/ih76gC4MTVr9CULbSqcPt5AZU

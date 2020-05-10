@@ -29,3 +29,4 @@ iterable.isEqual(x, [11, 12], (a, b) => (a % 10) - (b % 10));
 [:running:]: https://npm.runkit.com/@extra-iterable/is-equal
 [:package:]: https://www.npmjs.com/package/@extra-iterable/is-equal
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/is-equal.min
+[:vhs:]: https://asciinema.org/a/iQtwnKzCvIdIgBVWCPLBbTbFT

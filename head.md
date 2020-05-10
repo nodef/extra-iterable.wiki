@@ -27,3 +27,4 @@ iterable.head([]);
 [:running:]: https://npm.runkit.com/@extra-iterable/head
 [:package:]: https://www.npmjs.com/package/@extra-iterable/head
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/head.min
+[:vhs:]: https://asciinema.org/a/gfO2v4QsU4yt9zJq72y6isWDS

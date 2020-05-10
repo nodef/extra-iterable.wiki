@@ -27,3 +27,4 @@ iterable.isList(1);
 [:running:]: https://npm.runkit.com/@extra-iterable/is-list
 [:package:]: https://www.npmjs.com/package/@extra-iterable/is-list
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/is-list.min
+[:vhs:]: https://asciinema.org/a/miU5e8TeEmLED4jG6zXZxaYeh

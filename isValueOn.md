@@ -25,3 +25,4 @@ iterable.isValueOn(x, 3, v => Math.abs(v));
 [:running:]: https://npm.runkit.com/@extra-iterable/is-value-on
 [:package:]: https://www.npmjs.com/package/@extra-iterable/is-value-on
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/is-value-on.min
+[:vhs:]: https://asciinema.org/a/ORzCjEUWTY41KoZlKuS6A2g62

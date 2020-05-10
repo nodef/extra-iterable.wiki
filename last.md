@@ -27,3 +27,4 @@ iterable.last([]);
 [:running:]: https://npm.runkit.com/@extra-iterable/last
 [:package:]: https://www.npmjs.com/package/@extra-iterable/last
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/last.min
+[:vhs:]: https://asciinema.org/a/yQsMfRyxF7ROu4EfT4DmS5ZPJ

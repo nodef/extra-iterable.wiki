@@ -29,3 +29,4 @@ iterable.rangeOn(x, v => Math.abs(v));
 [:running:]: https://npm.runkit.com/@extra-iterable/range-on
 [:package:]: https://www.npmjs.com/package/@extra-iterable/range-on
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/range-on.min
+[:vhs:]: https://asciinema.org/a/53etx0ug3ykvtLfJJk1Dnrsp5
