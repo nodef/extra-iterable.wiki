@@ -33,4 +33,3 @@ var y = [-2, -3, -5];
 [:running:]: https://npm.runkit.com/@extra-iterable/union-on
 [:package:]: https://www.npmjs.com/package/@extra-iterable/union-on
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/union-on.min
-[:vhs:]: https://asciinema.org/a/DDkl2jflXhcNdPWgklI2yF3Bh

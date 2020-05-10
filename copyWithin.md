@@ -33,4 +33,3 @@ var x = [1, 2, 3, 4, 5];
 [:running:]: https://npm.runkit.com/@extra-iterable/copy-within
 [:package:]: https://www.npmjs.com/package/@extra-iterable/copy-within
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/copy-within.min
-[:vhs:]: https://asciinema.org/a/78pLAAT9YtHHwqfn6nHZo4EPc

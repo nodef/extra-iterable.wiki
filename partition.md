@@ -30,4 +30,3 @@ iterable.partition(x, v => v % 2 == 1);
 [:running:]: https://npm.runkit.com/@extra-iterable/partition
 [:package:]: https://www.npmjs.com/package/@extra-iterable/partition
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/partition.min
-[:vhs:]: https://asciinema.org/a/vJsJYDrPuifV6OGPMrDZanHjI

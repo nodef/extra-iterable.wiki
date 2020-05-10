@@ -27,4 +27,3 @@ iterable.get(x, 3);
 [:running:]: https://npm.runkit.com/@extra-iterable/get
 [:package:]: https://www.npmjs.com/package/@extra-iterable/get
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/get.min
-[:vhs:]: https://asciinema.org/a/uNj4KerOB5f0JI73mQxTmqu9S

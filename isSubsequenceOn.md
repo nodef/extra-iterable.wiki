@@ -33,4 +33,3 @@ iterable.isSubsequenceOn(x, [-2, -4], v => Math.abs(v));
 [:running:]: https://npm.runkit.com/@extra-iterable/is-subsequence-on
 [:package:]: https://www.npmjs.com/package/@extra-iterable/is-subsequence-on
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/is-subsequence-on.min
-[:vhs:]: https://asciinema.org/a/4JXGxBGAq1Z5IQkbLqHwYw5bG

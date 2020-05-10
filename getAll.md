@@ -28,4 +28,3 @@ var x = [2, 4, 6, 8];
 [:running:]: https://npm.runkit.com/@extra-iterable/get-all
 [:package:]: https://www.npmjs.com/package/@extra-iterable/get-all
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/get-all.min
-[:vhs:]: https://asciinema.org/a/HWfXuCWKzQYw5kUvTJJaypsOG

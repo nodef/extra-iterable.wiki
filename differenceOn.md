@@ -36,4 +36,3 @@ var y = [-2, -4];
 [:running:]: https://npm.runkit.com/@extra-iterable/difference-on
 [:package:]: https://www.npmjs.com/package/@extra-iterable/difference-on
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/difference-on.min
-[:vhs:]: https://asciinema.org/a/5dtz2LiVvtjyItROHJfZKJ5ED

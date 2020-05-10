@@ -33,4 +33,3 @@ iterable.searchRight(x, 2, (a, b) => Math.abs(a) - Math.abs(b));
 [:running:]: https://npm.runkit.com/@extra-iterable/search-right
 [:package:]: https://www.npmjs.com/package/@extra-iterable/search-right
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/search-right.min
-[:vhs:]: https://asciinema.org/a/hprewHOhg8Ku16Mgg7cXzwND0

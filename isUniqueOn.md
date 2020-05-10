@@ -31,4 +31,3 @@ iterable.isUniqueOn(x, v => Math.abs(v));
 [:running:]: https://npm.runkit.com/@extra-iterable/is-unique-on
 [:package:]: https://www.npmjs.com/package/@extra-iterable/is-unique-on
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/is-unique-on.min
-[:vhs:]: https://asciinema.org/a/GIvDoHBGidyIntwU8D6lgzP48

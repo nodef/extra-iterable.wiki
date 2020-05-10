@@ -28,4 +28,3 @@ iterable.maxOn(x, v => Math.abs(v));
 [:running:]: https://npm.runkit.com/@extra-iterable/max-on
 [:package:]: https://www.npmjs.com/package/@extra-iterable/max-on
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/max-on.min
-[:vhs:]: https://asciinema.org/a/37RLDmRfjULVpbOCeKaDOxXfv

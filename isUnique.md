@@ -30,4 +30,3 @@ iterable.isUnique(x, (a, b) => Math.abs(a) - Math.abs(b));
 [:running:]: https://npm.runkit.com/@extra-iterable/is-unique
 [:package:]: https://www.npmjs.com/package/@extra-iterable/is-unique
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/is-unique.min
-[:vhs:]: https://asciinema.org/a/GuYaURfAWYgqxh7LJU3XnUbFf

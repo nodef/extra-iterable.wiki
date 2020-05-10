@@ -27,4 +27,3 @@ var x = [1, 2, 3, 4];
 [:running:]: https://npm.runkit.com/@extra-iterable/swap
 [:package:]: https://www.npmjs.com/package/@extra-iterable/swap
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/swap.min
-[:vhs:]: https://asciinema.org/a/8zSVTAcJyMaWKPEqm57zKFXRW

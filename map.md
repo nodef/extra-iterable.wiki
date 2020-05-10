@@ -24,4 +24,3 @@ var x = [1, 2, 3, 4];
 [:running:]: https://npm.runkit.com/@extra-iterable/map
 [:package:]: https://www.npmjs.com/package/@extra-iterable/map
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/map.min
-[:vhs:]: https://asciinema.org/a/NI6ACA4wBoqcMYldlApzN7paO

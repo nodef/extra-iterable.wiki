@@ -32,4 +32,3 @@ iterable.isDisjoint(x, [-2, -5], (a, b) => Math.abs(a) - Math.abs(b));
 [:running:]: https://npm.runkit.com/@extra-iterable/is-disjoint
 [:package:]: https://www.npmjs.com/package/@extra-iterable/is-disjoint
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/is-disjoint.min
-[:vhs:]: https://asciinema.org/a/QXOs3suqK7XdgBwN55zJqsT2s

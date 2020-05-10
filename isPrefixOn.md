@@ -35,4 +35,3 @@ iterable.isPrefixOn(x, [-1, -2], v => Math.abs(v));
 [:running:]: https://npm.runkit.com/@extra-iterable/is-prefix-on
 [:package:]: https://www.npmjs.com/package/@extra-iterable/is-prefix-on
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/is-prefix-on.min
-[:vhs:]: https://asciinema.org/a/cf7sobAXxe7hbB2oD2PZyVksD

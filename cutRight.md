@@ -29,4 +29,3 @@ var x = [1, 2, 3, 4, 5];
 [:running:]: https://npm.runkit.com/@extra-iterable/cut-right
 [:package:]: https://www.npmjs.com/package/@extra-iterable/cut-right
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/cut-right.min
-[:vhs:]: https://asciinema.org/a/3FIrGBqBhF9Z1AsQ8cESP27Hp

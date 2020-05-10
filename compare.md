@@ -37,4 +37,3 @@ iterable.compare(x, y, (a, b) => Math.abs(a) - Math.abs(b));
 [:running:]: https://npm.runkit.com/@extra-iterable/compare
 [:package:]: https://www.npmjs.com/package/@extra-iterable/compare
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/compare.min
-[:vhs:]: https://asciinema.org/a/6MLnWVrgTyBCAyEhEBFPsrjet

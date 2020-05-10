@@ -31,4 +31,3 @@ iterable.findRight(x, v => v % 2 == 1);
 [:running:]: https://npm.runkit.com/@extra-iterable/find-right
 [:package:]: https://www.npmjs.com/package/@extra-iterable/find-right
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/find-right.min
-[:vhs:]: https://asciinema.org/a/FskKUKDHoqGjjI5fXJmc4ZAkb

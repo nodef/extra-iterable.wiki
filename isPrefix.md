@@ -34,4 +34,3 @@ iterable.isPrefix(x, [-1, -2], (a, b) => Math.abs(a) - Math.abs(b));
 [:running:]: https://npm.runkit.com/@extra-iterable/is-prefix
 [:package:]: https://www.npmjs.com/package/@extra-iterable/is-prefix
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/is-prefix.min
-[:vhs:]: https://asciinema.org/a/HiUdATQdmD3EAuRORwHUVW0lP

@@ -31,4 +31,3 @@ iterable.is(1);
 [:running:]: https://npm.runkit.com/@extra-iterable/is
 [:package:]: https://www.npmjs.com/package/@extra-iterable/is
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/is.min
-[:vhs:]: https://asciinema.org/a/dZb99NxfFjd43hmRBqwvK7Rk6
