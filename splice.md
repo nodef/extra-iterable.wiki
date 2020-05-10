@@ -13,14 +13,14 @@ iterable.splice(x, [i], [n], ...vs);
 const iterable = require('extra-iterable');
 
 var x = [1, 2, 3, 4, 5];
-iterable.splice(x, 2);
-// [ [ 3, 4, 5 ], Iterable [ 1, 2 ] ]
+[...iterable.splice(x, 2)];
+// [ 1, 2 ]
 
-iterable.splice(x, 2, 2);
-// [ [ 3, 4 ], Iterable [ 1, 2, 5 ] ]
+[...iterable.splice(x, 2, 2)];
+// [ 1, 2, 5 ]
 
-iterable.splice(x, 2, 2, 30, 40);
-// [ [ 3, 4 ], Iterable [ 1, 2, 30, 40, 5 ] ]
+[...iterable.splice(x, 2, 2, 30, 40)];
+// [ 1, 2, 30, 40, 5 ]
 ```
 
 ### references

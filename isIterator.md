@@ -10,13 +10,14 @@ iterable.isIterator(v);
 ```javascript
 const iterable = require('extra-iterable');
 
-iterable.isIterator([1, 2]);
+var x = [1, 2];
+iterable.isIterator(x);
 // false
 
-iterable.isIterator(new Set([1, 2]));
-// false
+iterable.isIterator(x[Symbol.iterator]());
+// true
 
-iterable.isIterator([1, 2].values());
+iterable.isIterator(x.values());
 // true
 ```
 

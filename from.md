@@ -11,8 +11,8 @@ const iterable = require('extra-iterable');
 
 var x = [1, 2].values();
 var xi = x[Symbol.iterator]();
-iterable.from(xi);
-// Iterable [1, 2]
+[...iterable.from(xi)];
+// [ 1, 2 ]
 ```
 
 ### references

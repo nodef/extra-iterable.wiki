@@ -13,11 +13,11 @@ const iterable = require('extra-iterable');
 
 var x = [1, 2, 3, 4, 2, 3];
 [...iterable.uniqueOn(x)];
-// [1, 2, 3, 4]
+// [ 1, 2, 3, 4 ]
 
 var x = [1, 2, 3, 4, -2, -3];
 [...iterable.uniqueOn(x, v => Math.abs(v))];
-// [1, 2, 3, 4]
+// [ 1, 2, 3, 4 ]
 ```
 
 ### references

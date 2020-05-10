@@ -11,7 +11,7 @@ const iterable = require('extra-iterable');
 
 var x = [1, 2, 3];
 [...iterable.entries(x)];
-// [ [0, 1], [1, 2], [2, 3] ]
+// [ [ 0, 1 ], [ 1, 2 ], [ 2, 3 ] ]
 ```
 
 ### references

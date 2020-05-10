@@ -16,16 +16,16 @@ const iterable = require('extra-iterable');
 var x = [1, 2, 3, 4, 5];
 var y = [10, 20, 30];
 [...iterable.copy(x, y)];
-// [10, 20, 30, 4, 5]
+// [ 10, 20, 30, 4, 5 ]
 
 [...iterable.copy(x, y, 1)];
-// [1, 10, 20, 30, 5]
+// [ 1, 10, 20, 30, 5 ]
 
 [...iterable.copy(x, y, 1, 1)];
-// [1, 20, 30, 4, 5]
+// [ 1, 20, 30, 4, 5 ]
 
 [...iterable.copy(x, y, 1, 1, 2)];
-// [1, 20, 3, 4, 5]
+// [ 1, 20, 3, 4, 5 ]
 ```
 
 ### references

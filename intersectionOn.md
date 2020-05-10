@@ -14,10 +14,10 @@ const iterable = require('extra-iterable');
 
 var x = [1, 2, 3, 4];
 [...iterable.intersectionOn(x, [2, 3, 5])];
-// [2, 3]
+// [ 2, 3 ]
 
 [...iterable.intersectionOn(x, [-2, -3, -5], v => Math.abs(v))];
-// [2, 3]
+// [ 2, 3 ]
 ```
 
 ### references

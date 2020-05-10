@@ -12,10 +12,10 @@ const iterable = require('extra-iterable');
 
 var x = [2, 4, 6, 8];
 [...iterable.set(x, 1, 40)];
-// [2, 40, 6, 8]
+// [ 2, 40, 6, 8 ]
 
 [...iterable.set(x, 3, 80)];
-// [2, 4, 6, 80]
+// [ 2, 4, 6, 80 ]
 ```
 
 ### references

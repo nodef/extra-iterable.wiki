@@ -12,7 +12,7 @@ const iterable = require('extra-iterable');
 
 var x = [1, 2, 3, 4];
 [...iterable.map(x, v => v * 2)];
-// [2, 4, 6, 8]
+// [ 2, 4, 6, 8 ]
 ```
 
 ### references

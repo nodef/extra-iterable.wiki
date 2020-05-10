@@ -10,10 +10,10 @@ iterable.iterator(x);
 const iterable = require('extra-iterable');
 
 iterable.iterator([1, 2]);
-// Iterator [1, 2]
+// Object [Array Iterator] {}
 
 iterable.iterator(new Set([1, 2]));
-// Iterator [1, 2]
+// [Set Iterator] { 1, 2 }
 ```
 
 ### references

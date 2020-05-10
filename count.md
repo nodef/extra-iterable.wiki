@@ -12,6 +12,9 @@ iterable.count(x, fn, [ths]);
 const iterable = require('extra-iterable');
 
 var x = [1, 1, 2, 2, 4];
+iterable.count(x, v => v % 2 === 1);
+// 2
+
 iterable.count(x, v => v % 2 === 0);
 // 3
 ```

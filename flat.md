@@ -11,13 +11,13 @@ const iterable = require('extra-iterable');
 
 var x = [[1, 2], [3, [4, [5]]]];
 [...iterable.flat(x)];
-// [1, 2, 3, 4, 5]
+// [ 1, 2, 3, 4, 5 ]
 
 [...iterable.flat(x, 1)];
-// [1, 2, 3, [4, [5]]]
+// [ 1, 2, 3, [ 4, [ 5 ] ] ]
 
 [...iterable.flat(x, 2)];
-// [1, 2, 3, 4, [5]]
+// [ 1, 2, 3, 4, [ 5 ] ]
 ```
 
 ### references

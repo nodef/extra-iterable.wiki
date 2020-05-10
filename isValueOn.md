@@ -16,7 +16,7 @@ var x = [1, 2, -3];
 iterable.isValueOn(x, 3);
 // false
 
-iterable.isValueOn(x, 3, v => Math.abs(a));
+iterable.isValueOn(x, 3, v => Math.abs(v));
 // true
 ```
 

@@ -12,10 +12,10 @@ const iterable = require('extra-iterable');
 
 var x = [1, 2, 3, 4, 5];
 [...iterable.slice(x, 2)];
-// [3, 4, 5]
+// [ 3, 4, 5 ]
 
 [...iterable.slice(x, 2, 4)];
-// [3, 4]
+// [ 3, 4 ]
 ```
 
 ### references

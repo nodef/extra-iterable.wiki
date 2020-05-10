@@ -11,8 +11,11 @@ iterable.filter(x, fn, [ths]);
 const iterable = require('extra-iterable');
 
 var x = [1, 2, 3, 4, 5];
+[...iterable.filter(x, v => v % 2 === 1)];
+// [ 1, 3, 5 ]
+
 [...iterable.filter(x, v => v % 2 === 0)];
-// [2, 4]
+// [ 2, 4 ]
 ```
 
 ### references

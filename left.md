@@ -11,11 +11,11 @@ iterable.left(x, [n]);
 const iterable = require('extra-iterable');
 
 var x = [1, 2, 3];
-iterable.left(x, 1);
-// [1]
+[...iterable.left(x, 1)];
+// [ 1 ]
 
-iterable.left(x, 2);
-// [1, 2]
+[...iterable.left(x, 2)];
+// [ 1, 2 ]
 ```
 
 ### references

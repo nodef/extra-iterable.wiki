@@ -13,12 +13,12 @@ iterable.searchAll(x, v, [fn]);
 const iterable = require('extra-iterable');
 
 var x = [1, 2, 3, 2, 5];
-iterable.searchAll(x, 2);
-// [1, 3]   ^     ^
+[...iterable.searchAll(x, 2)];
+// [ 1, 3 ] ^     ^
 
 var x = [1, 2, 3, -2, 5];
-iterable.searchAll(x, 2, (a, b) => Math.abs(a) - Math.abs(b));
-// [1, 3]   ^      ^
+[...iterable.searchAll(x, 2, (a, b) => Math.abs(a) - Math.abs(b))];
+// [ 1, 3 ] ^      ^
 ```
 
 ### references

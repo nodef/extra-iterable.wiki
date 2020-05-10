@@ -15,14 +15,14 @@ const iterable = require('extra-iterable');
 var x = [1, 2, 3, 4, 5];
 var y = [2, 4];
 [...iterable.differenceOn(x, y)];
-// [1, 3, 5]
+// [ 1, 3, 5 ]
 
 var y = [-2, -4];
 [...iterable.differenceOn(x, y)];
-// [1, 2, 3, 4, 5]
+// [ 1, 2, 3, 4, 5 ]
 
 [...iterable.differenceOn(x, y, v => Math.abs(v))];
-// [1, 3, 5]
+// [ 1, 3, 5 ]
 ```
 
 ### references

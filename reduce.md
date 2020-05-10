@@ -11,10 +11,10 @@ iterable.reduce(x, fn, [acc]);
 const iterable = require('extra-iterable');
 
 var x = [1, 2, 3, 4];
-[...iterable.reduce(x, (acc, v) => acc+v)];
+iterable.reduce(x, (acc, v) => acc+v);
 // 10
 
-[...iterable.reduce(x, (acc, v) => acc+v, 100)];
+iterable.reduce(x, (acc, v) => acc+v, 100);
 // 110
 ```
 

@@ -14,13 +14,13 @@ const iterable = require('extra-iterable');
 
 var x = [1, 2, 3, 4, 5];
 [...iterable.copyWithin(x, 3)];
-// [1, 2, 3, 1, 2]
+// [ 1, 2, 3, 1, 2 ]
 
 [...iterable.copyWithin(x, 3, 1)];
-// [1, 2, 3, 2, 3]
+// [ 1, 2, 3, 2, 3 ]
 
 [...iterable.copyWithin(x, 3, 1, 2)];
-// [1, 2, 3, 2, 5]
+// [ 1, 2, 3, 2, 5 ]
 ```
 
 ### references

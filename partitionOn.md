@@ -14,11 +14,11 @@ const iterable = require('extra-iterable');
 
 var x = [1, 2, 3, 4];
 iterable.partitionOn(x, v => v % 2 == 0);
-// Map { false => [ 1, 3 ], true => [ 2, 4 ] }
+// Map(2) { false => [ 1, 3 ], true => [ 2, 4 ] }
 
 var x = [1, 2, 3, 4, 5];
 iterable.partitionOn(x, v => v % 3);
-// Map { 1 => [ 1, 4 ], 2 => [ 2, 5 ], 0 => [ 3 ] }
+// Map(3) { 1 => [ 1, 4 ], 2 => [ 2, 5 ], 0 => [ 3 ] }
 ```
 
 ### references

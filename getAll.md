@@ -13,10 +13,10 @@ const iterable = require('extra-iterable');
 
 var x = [2, 4, 6, 8];
 [...iterable.getAll(x, [1, 2])];
-// [4, 6]
+// [ 4, 6 ]
 
 [...iterable.getAll(x, [1, 3])];
-// [4, 8]
+// [ 4, 8 ]
 ```
 
 ### references

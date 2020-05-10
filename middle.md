@@ -12,11 +12,11 @@ iterable.middle(x, [i], [n]);
 const iterable = require('extra-iterable');
 
 var x = [1, 2, 3];
-iterable.middle(x, 1, 1);
-// [2]
+[...iterable.middle(x, 1, 1)];
+// [ 2 ]
 
-iterable.middle(x, 1, 2);
-// [2, 3]
+[...iterable.middle(x, 1, 2)];
+// [ 2, 3 ]
 ```
 
 ### references

@@ -11,7 +11,7 @@ const iterable = require('extra-iterable');
 
 var x = [1, 2, 3];
 [...iterable.tail(x)];
-// [2, 3]
+// [ 2, 3 ]
 
 var x = [1];
 [...iterable.tail(x)];
