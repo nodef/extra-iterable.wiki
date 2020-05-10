@@ -1,9 +1,10 @@
-Combines values from iterables.
+Combines values from iterables, till longest. [:running:] [:vhs:] [:package:] [:moon:]
 > Alternatives: [zip], [zipLongest].
 
 ```javascript
-iterable.zip(xs, [fn], [ths]);
+iterable.zipLongest(xs, vd, [fn], [ths]);
 // xs:  iterables
+// vd:  default value
 // fn:  map function (vs, i, xs)
 // ths: this argument
 ```
@@ -27,3 +28,10 @@ var y = [4, 5];
 - [_.zipWith: lodash](https://lodash.com/docs/4.17.15#zipWith)
 - [zip: Python](https://www.programiz.com/python-programming/methods/built-in/zip)
 - [zip: Ruby](https://apidock.com/ruby/Array/zip)
+
+[zip]: https://github.com/nodef/extra-iterable/wiki/zip
+[zipLongest]: https://github.com/nodef/extra-iterable/wiki/zipLongest
+[:running:]: https://npm.runkit.com/@extra-iterable/zip-longest
+[:vhs:]: https://asciinema.org/a/328836
+[:package:]: https://www.npmjs.com/package/@extra-iterable/zip-longest
+[:moon:]: https://www.npmjs.com/package/@extra-iterable/zip-longest.min

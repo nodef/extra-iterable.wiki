@@ -28,6 +28,8 @@ var y = [4, 5, 6];
 - [zip: Python](https://www.programiz.com/python-programming/methods/built-in/zip)
 - [zip: Ruby](https://apidock.com/ruby/Array/zip)
 
+[zip]: https://github.com/nodef/extra-iterable/wiki/zip
+[zipLongest]: https://github.com/nodef/extra-iterable/wiki/zipLongest
 [:running:]: https://npm.runkit.com/@extra-iterable/zip
 [:package:]: https://www.npmjs.com/package/@extra-iterable/zip
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/zip.min
