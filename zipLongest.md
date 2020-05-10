@@ -32,6 +32,6 @@ var y = [4, 5];
 [zip]: https://github.com/nodef/extra-iterable/wiki/zip
 [zipLongest]: https://github.com/nodef/extra-iterable/wiki/zipLongest
 [:running:]: https://npm.runkit.com/@extra-iterable/zip-longest
-[:vhs:]: https://asciinema.org/a/328836
 [:package:]: https://www.npmjs.com/package/@extra-iterable/zip-longest
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/zip-longest.min
+[:vhs:]: https://asciinema.org/a/328908
