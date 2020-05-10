@@ -2,9 +2,11 @@ Checks if iterable has a value. [:running:] [:vhs:] [:package:] [:moon:]
 > Alternatives: [compare], [map].
 
 ```javascript
-iterable.isValueOn(x, v);
-// x: an iterable
-// v: value?
+iterable.isValueOn(x, v, [fn], [ths]);
+// x:   an iterable
+// v:   value?
+// fn:  map function (v, i, x)
+// ths: this argument
 ```
 
 ```javascript
