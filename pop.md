@@ -4,7 +4,6 @@ Removes last value. [:running:] [:vhs:] [:package:] [:moon:]
 ```javascript
 iterable.pop(x);
 // x: an iterable
-// --> [value, iterable]
 ```
 
 ```javascript

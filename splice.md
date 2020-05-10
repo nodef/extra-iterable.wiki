@@ -6,7 +6,6 @@ iterable.splice(x, [i], [n], ...vs);
 // i:  remove index (0)
 // n:  number of values to remove (rest)
 // vs: values to insert
-// --> [removed, iterable]
 ```
 
 ```javascript

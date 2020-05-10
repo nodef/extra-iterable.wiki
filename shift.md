@@ -4,7 +4,6 @@ Removes first value. [:running:] [:vhs:] [:package:] [:moon:]
 ```javascript
 iterable.shift(x);
 // x: an iterable
-// --> [value, iterator]
 ```
 
 ```javascript

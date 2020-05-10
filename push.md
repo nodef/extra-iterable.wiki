@@ -5,7 +5,6 @@ Adds values to the end. [:running:] [:vhs:] [:package:] [:moon:]
 iterable.push(x, ...vs);
 // x:  an iterable
 // vs: values to add
-// --> iterable
 ```
 
 ```javascript

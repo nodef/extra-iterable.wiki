@@ -5,7 +5,6 @@ Adds values to the start. [:running:] [:vhs:] [:package:] [:moon:]
 iterable.unshift(x, ...vs);
 // x:  an iterable
 // vs: values to add
-// --> iterable
 ```
 
 ```javascript
