@@ -26,7 +26,7 @@ var y = [4, 5];
 - [Data.List.zipWith: Haskell](http://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:zipWith)
 - [List-Extra.zip: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#zip)
 - [_.zipWith: lodash](https://lodash.com/docs/4.17.15#zipWith)
-- [zip: Python](https://www.programiz.com/python-programming/methods/built-in/zip)
+- [itertools.zip_longest: Python](https://docs.python.org/3/library/itertools.html#itertools.zip_longest)
 - [zip: Ruby](https://apidock.com/ruby/Array/zip)
 
 [zip]: https://github.com/nodef/extra-iterable/wiki/zip
