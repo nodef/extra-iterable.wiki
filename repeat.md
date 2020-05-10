@@ -1,7 +1,7 @@
 Repeats an iterable given times. [:running:] [:vhs:] [:package:] [:moon:]
 
 ```javascript
-iterable.repeat(x, n);
+iterable.repeat(x, [n]);
 // x: an iterable
 // n: times (-1 => Inf)
 ```
