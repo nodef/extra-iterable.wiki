@@ -1,11 +1,10 @@
-Gets part of an iterable. [:running:] [:vhs:] [:package:] [:moon:]
+Checks if iterable has a value. [:running:] [:vhs:] [:package:] [:moon:]
 > Similar: [keys], [values], [entries].
 
 ```javascript
-iterable.slice(x, [i], [I]);
+iterable.includes(x, v);
 // x: an iterable
-// i: start index (0)
-// I: end index (end)
+// v: search value
 ```
 
 ```javascript
@@ -22,3 +21,11 @@ iterable.includes(x, -3);
 ### references
 
 - [Array.prototype.includes: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/includes)
+
+[keys]: https://github.com/nodef/extra-iterable/wiki/keys
+[values]: https://github.com/nodef/extra-iterable/wiki/values
+[entries]: https://github.com/nodef/extra-iterable/wiki/entries
+[:running:]: https://npm.runkit.com/@extra-iterable/includes
+[:vhs:]: https://asciinema.org/a/0EIGT4jDrbJuQxdJNEvGmKeva
+[:package:]: https://www.npmjs.com/package/@extra-iterable/includes
+[:moon:]: https://www.npmjs.com/package/@extra-iterable/includes.min

@@ -1,11 +1,9 @@
-Gets part of an iterable. [:running:] [:vhs:] [:package:] [:moon:]
+Lists all index-value pairs. [:running:] [:vhs:] [:package:] [:moon:]
 > Similar: [keys], [values], [entries].
 
 ```javascript
-iterable.slice(x, [i], [I]);
+iterable.entries(x);
 // x: an iterable
-// i: start index (0)
-// I: end index (end)
 ```
 
 ```javascript
@@ -19,3 +17,11 @@ var x = [1, 2, 3];
 ### references
 
 - [Array.prototype.entries: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/entries)
+
+[keys]: https://github.com/nodef/extra-iterable/wiki/keys
+[values]: https://github.com/nodef/extra-iterable/wiki/values
+[entries]: https://github.com/nodef/extra-iterable/wiki/entries
+[:running:]: https://npm.runkit.com/@extra-iterable/entries
+[:vhs:]: https://asciinema.org/a/IPMKwGw1wRh47XlgQjbXYur5G
+[:package:]: https://www.npmjs.com/package/@extra-iterable/entries
+[:moon:]: https://www.npmjs.com/package/@extra-iterable/entries.min

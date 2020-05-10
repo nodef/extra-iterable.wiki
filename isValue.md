@@ -1,11 +1,10 @@
-Gets part of an iterable. [:running:] [:vhs:] [:package:] [:moon:]
-> Similar: [keys], [values], [entries].
+Checks if iterable has a value. [:running:] [:vhs:] [:package:] [:moon:]
+> Alternatives: [compare], [map].
 
 ```javascript
-iterable.slice(x, [i], [I]);
+iterable.isValue(x, v);
 // x: an iterable
-// i: start index (0)
-// I: end index (end)
+// v: value?
 ```
 
 ```javascript
@@ -18,3 +17,10 @@ iterable.isValue(x, 3);
 iterable.isValue(x, 3, (a, b) => Math.abs(a) - Math.abs(b));
 // true
 ```
+
+[compare]: https://github.com/nodef/extra-iterable/wiki/isValue
+[map]: https://github.com/nodef/extra-iterable/wiki/isValueOn
+[:running:]: https://npm.runkit.com/@extra-iterable/is-value
+[:vhs:]: https://asciinema.org/a/iM2rAP8rHniTyR1J0rVcskRjy
+[:package:]: https://www.npmjs.com/package/@extra-iterable/is-value
+[:moon:]: https://www.npmjs.com/package/@extra-iterable/is-value.min
