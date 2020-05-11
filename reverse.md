@@ -1,0 +1,21 @@
+Reverses the values.
+
+```javascript
+array.reverse(x);
+// x: an array
+// --> reversed
+```
+
+```javascript
+const iterable = require('extra-iterable');
+
+var x = [1, 2, 3, 4];
+[...iterable.reverse(x)];
+// [4, 3, 2, 1]
+```
+
+### references
+
+- [Array.prototype.reverse: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/reverse)
+- [Collections.reverse: Java](https://docs.oracle.com/javase/7/docs/api/java/util/Collections.html#reverse(java.util.List))
+- [immutable-array-prototype: @azu](https://github.com/azu/immutable-array-prototype)
