@@ -1,4 +1,4 @@
-Segregates values by test result. [:running:] [:vhs:] [:package:] [:moon:]
+Segregates values by test result. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [compare], [map].
 
 ```javascript
@@ -31,3 +31,4 @@ iterable.partition(x, v => v % 2 == 1);
 [:package:]: https://www.npmjs.com/package/@extra-iterable/partition
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/partition.min
 [:vhs:]: https://asciinema.org/a/328767
+[:ledger:]: https://unpkg.com/@extra-iterable/partition/

@@ -1,4 +1,4 @@
-Gets part of an iterable. [:running:] [:vhs:] [:package:] [:moon:]
+Gets part of an iterable. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 ```javascript
 iterable.slice(x, [i], [I]);
@@ -26,3 +26,4 @@ var x = [1, 2, 3, 4, 5];
 [:package:]: https://www.npmjs.com/package/@extra-iterable/slice
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/slice.min
 [:vhs:]: https://asciinema.org/a/328782
+[:ledger:]: https://unpkg.com/@extra-iterable/slice/

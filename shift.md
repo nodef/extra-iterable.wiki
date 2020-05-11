@@ -1,4 +1,4 @@
-Removes first value. [:running:] [:vhs:] [:package:] [:moon:]
+Removes first value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [push], [pop], [shift], [unshift].
 
 ```javascript
@@ -31,3 +31,4 @@ var x = [1, 2, 3, 4];
 [:package:]: https://www.npmjs.com/package/@extra-iterable/shift
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/shift.min
 [:vhs:]: https://asciinema.org/a/328780
+[:ledger:]: https://unpkg.com/@extra-iterable/shift/

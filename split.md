@@ -1,4 +1,4 @@
-Breaks iterable considering test as separator. [:running:] [:vhs:] [:package:] [:moon:]
+Breaks iterable considering test as separator. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 ```javascript
 iterable.split(x, fn, [ths]);
@@ -30,3 +30,4 @@ var x = [2, 4, 5, 6, 8];
 [:package:]: https://www.npmjs.com/package/@extra-iterable/split
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/split.min
 [:vhs:]: https://asciinema.org/a/328785
+[:ledger:]: https://unpkg.com/@extra-iterable/split/

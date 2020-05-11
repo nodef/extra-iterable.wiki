@@ -1,4 +1,4 @@
-Gets first value. [:running:] [:vhs:] [:package:] [:moon:]
+Gets first value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [head], [tail], [init], [last].
 
 ```javascript
@@ -28,3 +28,4 @@ iterable.head([]);
 [:package:]: https://www.npmjs.com/package/@extra-iterable/head
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/head.min
 [:vhs:]: https://asciinema.org/a/328725
+[:ledger:]: https://unpkg.com/@extra-iterable/head/

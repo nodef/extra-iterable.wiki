@@ -1,4 +1,4 @@
-Gets zero-based index. [:running:] [:vhs:] [:package:] [:moon:]
+Gets zero-based index. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [index], [indexRange], [length].
 
 ```javascript
@@ -32,3 +32,4 @@ iterable.index(x, -10);
 [:package:]: https://www.npmjs.com/package/@extra-iterable/index
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/index.min
 [:vhs:]: https://asciinema.org/a/328727
+[:ledger:]: https://unpkg.com/@extra-iterable/index/

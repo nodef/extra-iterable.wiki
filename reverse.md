@@ -1,4 +1,4 @@
-Reverses the values. [:running:] [:vhs:] [:package:] [:moon:]
+Reverses the values. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 ```javascript
 iterable.reverse(x);
@@ -23,3 +23,4 @@ var x = [1, 2, 3, 4];
 [:vhs:]: https://asciinema.org/a/329129
 [:package:]: https://www.npmjs.com/package/@extra-iterable/reverse
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/reverse.min
+[:ledger:]: https://unpkg.com/@extra-iterable/reverse/

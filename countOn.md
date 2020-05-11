@@ -1,4 +1,4 @@
-Counts occurrences of values. [:running:] [:vhs:] [:package:] [:moon:]
+Counts occurrences of values. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [one], [all].
 
 ```javascript
@@ -33,3 +33,4 @@ iterable.countOn(x, v => v % 2);
 [:package:]: https://www.npmjs.com/package/@extra-iterable/count-on
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/count-on.min
 [:vhs:]: https://asciinema.org/a/328703
+[:ledger:]: https://unpkg.com/@extra-iterable/count-on/

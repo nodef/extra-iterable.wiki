@@ -1,4 +1,4 @@
-Gets values from the left. [:running:] [:vhs:] [:package:] [:moon:]
+Gets values from the left. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [left], [middle], [right].
 
 ```javascript
@@ -32,3 +32,4 @@ var x = [1, 2, 3];
 [:package:]: https://www.npmjs.com/package/@extra-iterable/left
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/left.min
 [:vhs:]: https://asciinema.org/a/328757
+[:ledger:]: https://unpkg.com/@extra-iterable/left/

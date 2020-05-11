@@ -1,4 +1,4 @@
-Keeps similar values together and in order. [:running:] [:vhs:] [:package:] [:moon:]
+Keeps similar values together and in order. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [compare], [map].
 
 ```javascript
@@ -31,3 +31,4 @@ var x = [1, 2, 2, -2, -2, 4];
 [:package:]: https://www.npmjs.com/package/@extra-iterable/group-on
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/group-on.min
 [:vhs:]: https://asciinema.org/a/328724
+[:ledger:]: https://unpkg.com/@extra-iterable/group-on/

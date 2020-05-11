@@ -1,4 +1,4 @@
-Breaks iterable into chunks of given size. [:running:] [:vhs:] [:package:] [:moon:]
+Breaks iterable into chunks of given size. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 ```javascript
 iterable.chunk(x, [n]);
@@ -34,3 +34,4 @@ var x = [1, 2, 3, 4, 5];
 [:package:]: https://www.npmjs.com/package/@extra-iterable/chunk
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/chunk.min
 [:vhs:]: https://asciinema.org/a/328697
+[:ledger:]: https://unpkg.com/@extra-iterable/chunk/

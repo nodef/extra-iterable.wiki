@@ -1,4 +1,4 @@
-Flattens nested iterable to given depth. [:running:] [:vhs:] [:package:] [:moon:]
+Flattens nested iterable to given depth. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 ```javascript
 iterable.flat(x, [dep]);
@@ -29,3 +29,4 @@ var x = [[1, 2], [3, [4, [5]]]];
 [:package:]: https://www.npmjs.com/package/@extra-iterable/flat
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/flat.min
 [:vhs:]: https://asciinema.org/a/328717
+[:ledger:]: https://unpkg.com/@extra-iterable/flat/

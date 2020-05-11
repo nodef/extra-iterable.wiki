@@ -1,4 +1,4 @@
-Checks if iterable has a subsequence. [:running:] [:vhs:] [:package:] [:moon:]
+Checks if iterable has a subsequence. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [compare], [map].
 
 ```javascript
@@ -33,3 +33,4 @@ iterable.isSubsequence(x, [-2, -4], (a, b) => Math.abs(a) - Math.abs(b));
 [:package:]: https://www.npmjs.com/package/@extra-iterable/is-subsequence
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/is-subsequence.min
 [:vhs:]: https://asciinema.org/a/328745
+[:ledger:]: https://unpkg.com/@extra-iterable/is-subsequence/

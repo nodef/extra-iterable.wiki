@@ -1,4 +1,4 @@
-Checks if iterable has a value. [:running:] [:vhs:] [:package:] [:moon:]
+Checks if iterable has a value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [keys], [values], [entries].
 
 ```javascript
@@ -29,3 +29,4 @@ iterable.includes(x, -3);
 [:package:]: https://www.npmjs.com/package/@extra-iterable/includes
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/includes.min
 [:vhs:]: https://asciinema.org/a/328726
+[:ledger:]: https://unpkg.com/@extra-iterable/includes/

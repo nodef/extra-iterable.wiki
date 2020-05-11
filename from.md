@@ -1,4 +1,4 @@
-Converts iterator to iterable. [:running:] [:vhs:] [:package:] [:moon:]
+Converts iterator to iterable. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [isIterator], [iterator], [from].
 
 ```javascript
@@ -26,3 +26,4 @@ var xi = x[Symbol.iterator]();
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/from.min
 [isIterator]: https://github.com/nodef/extra-iterable/wiki/isIterator
 [:vhs:]: https://asciinema.org/a/328720
+[:ledger:]: https://unpkg.com/@extra-iterable/from/

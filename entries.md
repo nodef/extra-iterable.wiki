@@ -1,4 +1,4 @@
-Lists all index-value pairs. [:running:] [:vhs:] [:package:] [:moon:]
+Lists all index-value pairs. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [keys], [values], [entries].
 
 ```javascript
@@ -25,3 +25,4 @@ var x = [1, 2, 3];
 [:package:]: https://www.npmjs.com/package/@extra-iterable/entries
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/entries.min
 [:vhs:]: https://asciinema.org/a/328709
+[:ledger:]: https://unpkg.com/@extra-iterable/entries/

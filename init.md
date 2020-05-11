@@ -1,4 +1,4 @@
-Gets values except last. [:running:] [:vhs:] [:package:] [:moon:]
+Gets values except last. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [head], [tail], [init], [last].
 
 ```javascript
@@ -28,3 +28,4 @@ const iterable = require('extra-iterable');
 [:package:]: https://www.npmjs.com/package/@extra-iterable/init
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/init.min
 [:vhs:]: https://asciinema.org/a/328729
+[:ledger:]: https://unpkg.com/@extra-iterable/init/

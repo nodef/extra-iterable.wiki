@@ -1,4 +1,4 @@
-Counts values which satisfy a test. [:running:] [:vhs:] [:package:] [:moon:]
+Counts values which satisfy a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [one], [all].
 
 ```javascript
@@ -31,3 +31,4 @@ iterable.count(x, v => v % 2 === 0);
 [:package:]: https://www.npmjs.com/package/@extra-iterable/count
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/count.min
 [:vhs:]: https://asciinema.org/a/328702
+[:ledger:]: https://unpkg.com/@extra-iterable/count/

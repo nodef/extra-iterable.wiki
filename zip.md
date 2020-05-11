@@ -1,4 +1,4 @@
-Combines values from iterables. [:running:] [:vhs:] [:package:] [:moon:]
+Combines values from iterables. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [zip], [zipLongest].
 
 ```javascript
@@ -34,3 +34,4 @@ var y = [4, 5, 6];
 [:package:]: https://www.npmjs.com/package/@extra-iterable/zip
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/zip.min
 [:vhs:]: https://asciinema.org/a/328907
+[:ledger:]: https://unpkg.com/@extra-iterable/zip/

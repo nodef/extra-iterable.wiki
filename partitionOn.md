@@ -1,4 +1,4 @@
-Segregates values by similarity. [:running:] [:vhs:] [:package:] [:moon:]
+Segregates values by similarity. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [compare], [map].
 
 ```javascript
@@ -31,3 +31,4 @@ iterable.partitionOn(x, v => v % 3);
 [:package:]: https://www.npmjs.com/package/@extra-iterable/partition-on
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/partition-on.min
 [:vhs:]: https://asciinema.org/a/328768
+[:ledger:]: https://unpkg.com/@extra-iterable/partition-on/

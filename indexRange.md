@@ -1,4 +1,4 @@
-Gets index range of part of iterable. [:running:] [:vhs:] [:package:] [:moon:]
+Gets index range of part of iterable. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [index], [indexRange], [length].
 
 ```javascript
@@ -34,3 +34,4 @@ iterable.indexRange(x, 1, -10);
 [:package:]: https://www.npmjs.com/package/@extra-iterable/index-range
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/index-range.min
 [:vhs:]: https://asciinema.org/a/328728
+[:ledger:]: https://unpkg.com/@extra-iterable/index-range/

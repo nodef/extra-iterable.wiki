@@ -1,4 +1,4 @@
-Places a separator between every value. [:running:] [:vhs:] [:package:] [:moon:]
+Places a separator between every value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [interleave], [intersperse].
 
 ```javascript
@@ -30,3 +30,4 @@ var x = [1, 2, 3, 4];
 [:vhs:]: https://asciinema.org/a/328807
 [:package:]: https://www.npmjs.com/package/@extra-iterable/intersperse
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/intersperse.min
+[:ledger:]: https://unpkg.com/@extra-iterable/intersperse/

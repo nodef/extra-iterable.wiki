@@ -1,4 +1,4 @@
-Checks if value is list (not string). [:running:] [:vhs:] [:package:] [:moon:]
+Checks if value is list (not string). [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [is], [isList], [isIterator], [isOnce], [isMany].
 
 ```javascript
@@ -28,3 +28,4 @@ iterable.isList(1);
 [:package:]: https://www.npmjs.com/package/@extra-iterable/is-list
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/is-list.min
 [:vhs:]: https://asciinema.org/a/328739
+[:ledger:]: https://unpkg.com/@extra-iterable/is-list/

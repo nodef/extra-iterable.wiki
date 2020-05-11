@@ -1,4 +1,4 @@
-Checks if two iterables are equal. [:running:] [:vhs:] [:package:] [:moon:]
+Checks if two iterables are equal. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 ```javascript
 iterable.isEqual(x, y, [fn]);
@@ -30,3 +30,4 @@ iterable.isEqual(x, [11, 12], (a, b) => (a % 10) - (b % 10));
 [:package:]: https://www.npmjs.com/package/@extra-iterable/is-equal
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/is-equal.min
 [:vhs:]: https://asciinema.org/a/328735
+[:ledger:]: https://unpkg.com/@extra-iterable/is-equal/

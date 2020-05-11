@@ -1,4 +1,4 @@
-Calls a function for each value. [:running:] [:vhs:] [:package:] [:moon:]
+Calls a function for each value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 ```javascript
 iterable.forEach(x, fn, [ths]);
@@ -29,3 +29,4 @@ iterable.forEach(x, v => console.log(v));
 [:package:]: https://www.npmjs.com/package/@extra-iterable/for-each
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/for-each.min
 [:vhs:]: https://asciinema.org/a/328719
+[:ledger:]: https://unpkg.com/@extra-iterable/for-each/

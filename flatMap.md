@@ -1,4 +1,4 @@
-Flattens nested iterable, based on map function. [:running:] [:vhs:] [:package:] [:moon:]
+Flattens nested iterable, based on map function. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 ```javascript
 iterable.flatMap(x, [fn], [ths]);
@@ -30,3 +30,4 @@ var x = [[1, 2], [3, [4, [5]]]];
 [:package:]: https://www.npmjs.com/package/@extra-iterable/flat-map
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/flat-map.min
 [:vhs:]: https://asciinema.org/a/328718
+[:ledger:]: https://unpkg.com/@extra-iterable/flat-map/

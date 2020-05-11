@@ -1,4 +1,4 @@
-Reduces values to a single value. [:running:] [:vhs:] [:package:] [:moon:]
+Reduces values to a single value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 ```javascript
 iterable.reduce(x, fn, [acc]);
@@ -28,3 +28,4 @@ iterable.reduce(x, (acc, v) => acc+v, 100);
 [:package:]: https://www.npmjs.com/package/@extra-iterable/reduce
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/reduce.min
 [:vhs:]: https://asciinema.org/a/328773
+[:ledger:]: https://unpkg.com/@extra-iterable/reduce/

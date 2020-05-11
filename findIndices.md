@@ -1,4 +1,4 @@
-Finds indices of values passing a test. [:running:] [:vhs:] [:package:] [:moon:]
+Finds indices of values passing a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [left], [all].
 
 ```javascript
@@ -30,3 +30,4 @@ var x = [1, 2, 3, 4, 5];
 [:package:]: https://www.npmjs.com/package/@extra-iterable/find-indices
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/find-indices.min
 [:vhs:]: https://asciinema.org/a/328715
+[:ledger:]: https://unpkg.com/@extra-iterable/find-indices/

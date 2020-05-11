@@ -1,4 +1,4 @@
-Checks if all values satisfy a test. [:running:] [:vhs:] [:package:] [:moon:]
+Checks if all values satisfy a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [some], [every].
 
 ```javascript
@@ -30,3 +30,4 @@ iterable.every(x, v => v > -10);
 [:package:]: https://www.npmjs.com/package/@extra-iterable/every
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/every.min
 [:vhs:]: https://asciinema.org/a/328710
+[:ledger:]: https://unpkg.com/@extra-iterable/every/

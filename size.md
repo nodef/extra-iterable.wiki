@@ -1,4 +1,4 @@
-Counts the number of values. [:running:] [:vhs:] [:package:] [:moon:]
+Counts the number of values. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [index], [indexRange], [size].
 
 ```javascript
@@ -35,3 +35,4 @@ iterable.size(x, 1, 3);
 [:package:]: https://www.npmjs.com/package/@extra-iterable/size
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/size.min
 [:vhs:]: https://asciinema.org/a/328781
+[:ledger:]: https://unpkg.com/@extra-iterable/size/

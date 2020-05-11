@@ -1,4 +1,4 @@
-Checks if iterables have no value in common. [:running:] [:vhs:] [:package:] [:moon:]
+Checks if iterables have no value in common. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [compare], [map].
 
 ```javascript
@@ -33,3 +33,4 @@ iterable.isDisjoint(x, [-2, -5], (a, b) => Math.abs(a) - Math.abs(b));
 [:package:]: https://www.npmjs.com/package/@extra-iterable/is-disjoint
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/is-disjoint.min
 [:vhs:]: https://asciinema.org/a/328733
+[:ledger:]: https://unpkg.com/@extra-iterable/is-disjoint/

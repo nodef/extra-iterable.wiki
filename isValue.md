@@ -1,4 +1,4 @@
-Checks if iterable has a value. [:running:] [:vhs:] [:package:] [:moon:]
+Checks if iterable has a value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [compare], [map].
 
 ```javascript
@@ -25,3 +25,4 @@ iterable.isValue(x, 3, (a, b) => Math.abs(a) - Math.abs(b));
 [:package:]: https://www.npmjs.com/package/@extra-iterable/is-value
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/is-value.min
 [:vhs:]: https://asciinema.org/a/328751
+[:ledger:]: https://unpkg.com/@extra-iterable/is-value/

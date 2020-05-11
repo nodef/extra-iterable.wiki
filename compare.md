@@ -1,4 +1,4 @@
-Compares two iterables. [:running:] [:vhs:] [:package:] [:moon:]
+Compares two iterables. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 ```javascript
 iterable.compare(x, y, [fn]);
@@ -38,3 +38,4 @@ iterable.compare(x, y, (a, b) => Math.abs(a) - Math.abs(b));
 [:package:]: https://www.npmjs.com/package/@extra-iterable/compare
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/compare.min
 [:vhs:]: https://asciinema.org/a/328698
+[:ledger:]: https://unpkg.com/@extra-iterable/compare/

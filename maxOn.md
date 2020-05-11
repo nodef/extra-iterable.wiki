@@ -1,4 +1,4 @@
-Finds largest value. [:running:] [:vhs:] [:package:] [:moon:]
+Finds largest value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [compare], [map].
 
 ```javascript
@@ -29,3 +29,4 @@ iterable.maxOn(x, v => Math.abs(v));
 [:package:]: https://www.npmjs.com/package/@extra-iterable/max-on
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/max-on.min
 [:vhs:]: https://asciinema.org/a/328762
+[:ledger:]: https://unpkg.com/@extra-iterable/max-on/

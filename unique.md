@@ -1,4 +1,4 @@
-Removes duplicate values. [:running:] [:vhs:] [:package:] [:moon:]
+Removes duplicate values. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [compare], [map].
 
 ```javascript
@@ -32,3 +32,4 @@ var x = [1, 2, 3, 4, -2, -3];
 [:package:]: https://www.npmjs.com/package/@extra-iterable/unique
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/unique.min
 [:vhs:]: https://asciinema.org/a/328791
+[:ledger:]: https://unpkg.com/@extra-iterable/unique/

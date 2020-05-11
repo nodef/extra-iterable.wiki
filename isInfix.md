@@ -1,4 +1,4 @@
-Checks if iterable contains an infix. [:running:] [:vhs:] [:package:] [:moon:]
+Checks if iterable contains an infix. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [compare], [map].
 
 ```javascript
@@ -33,3 +33,4 @@ iterable.isInfix(x, [-2, -3], (a, b) => Math.abs(a) - Math.abs(b));
 [:package:]: https://www.npmjs.com/package/@extra-iterable/is-infix
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/is-infix.min
 [:vhs:]: https://asciinema.org/a/328736
+[:ledger:]: https://unpkg.com/@extra-iterable/is-infix/

@@ -1,4 +1,4 @@
-Searches a value throughout. [:running:] [:vhs:] [:package:] [:moon:]
+Searches a value throughout. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [left], [right], [all].
 
 ```javascript
@@ -34,3 +34,4 @@ var x = [1, 2, 3, -2, 5];
 [:package:]: https://www.npmjs.com/package/@extra-iterable/search-all
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/search-all.min
 [:vhs:]: https://asciinema.org/a/328777
+[:ledger:]: https://unpkg.com/@extra-iterable/search-all/

@@ -1,4 +1,4 @@
-Checks if iterable ends with a suffix. [:running:] [:vhs:] [:package:] [:moon:]
+Checks if iterable ends with a suffix. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [compare], [map].
 
 ```javascript
@@ -36,3 +36,4 @@ iterable.isSuffixOn(x, [-3, -4], v => Math.abs(v));
 [:package:]: https://www.npmjs.com/package/@extra-iterable/is-suffix-on
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/is-suffix-on.min
 [:vhs:]: https://asciinema.org/a/328748
+[:ledger:]: https://unpkg.com/@extra-iterable/is-suffix-on/

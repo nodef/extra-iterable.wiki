@@ -1,4 +1,4 @@
-Updates values based on map function. [:running:] [:vhs:] [:package:] [:moon:]
+Updates values based on map function. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 ```javascript
 iterable.map(x, fn, [ths]);
@@ -25,3 +25,4 @@ var x = [1, 2, 3, 4];
 [:package:]: https://www.npmjs.com/package/@extra-iterable/map
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/map.min
 [:vhs:]: https://asciinema.org/a/328760
+[:ledger:]: https://unpkg.com/@extra-iterable/map/

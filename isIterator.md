@@ -1,4 +1,4 @@
-Checks if value is iterator. [:running:] [:vhs:] [:package:] [:moon:]
+Checks if value is iterator. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [is], [isList], [isIterator], [isOnce], [isMany].<br>
 > Similar: [isIterator], [iterator], [from].
 
@@ -36,3 +36,4 @@ iterable.isIterator(x.values());
 [:package:]: https://www.npmjs.com/package/@extra-iterable/is-iterator
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/is-iterator.min
 [:vhs:]: https://asciinema.org/a/328738
+[:ledger:]: https://unpkg.com/@extra-iterable/is-iterator/

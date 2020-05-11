@@ -1,4 +1,4 @@
-Repeats an iterable given times. [:running:] [:vhs:] [:package:] [:moon:]
+Repeats an iterable given times. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 ```javascript
 iterable.repeat(x, [n]);
@@ -26,3 +26,4 @@ var x = [1, 2];
 [:package:]: https://www.npmjs.com/package/@extra-iterable/repeat
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/repeat.min
 [:vhs:]: https://asciinema.org/a/328774
+[:ledger:]: https://unpkg.com/@extra-iterable/repeat/

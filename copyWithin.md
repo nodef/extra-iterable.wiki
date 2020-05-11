@@ -1,4 +1,4 @@
-Copies part of iterable within. [:running:] [:vhs:] [:package:] [:moon:]
+Copies part of iterable within. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [within], [another].
 
 ```javascript
@@ -34,3 +34,4 @@ var x = [1, 2, 3, 4, 5];
 [:package:]: https://www.npmjs.com/package/@extra-iterable/copy-within
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/copy-within.min
 [:vhs:]: https://asciinema.org/a/328701
+[:ledger:]: https://unpkg.com/@extra-iterable/copy-within/

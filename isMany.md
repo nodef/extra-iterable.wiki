@@ -1,4 +1,4 @@
-Checks if value is many iterable. [:running:] [:vhs:] [:package:] [:moon:]
+Checks if value is many iterable. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [is], [isList], [isIterator], [isOnce], [isMany].<br>
 > Similar: [isOnce], [isMany], [many].
 
@@ -28,3 +28,4 @@ iterable.isMany(x.values());
 [:package:]: https://www.npmjs.com/package/@extra-iterable/is-many
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/is-many.min
 [:vhs:]: https://asciinema.org/a/328740
+[:ledger:]: https://unpkg.com/@extra-iterable/is-many/

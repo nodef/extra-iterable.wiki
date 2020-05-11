@@ -1,4 +1,4 @@
-Searches a value from right. [:running:] [:vhs:] [:package:] [:moon:]
+Searches a value from right. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [left], [right], [all].
 
 ```javascript
@@ -34,3 +34,4 @@ iterable.searchRight(x, 2, (a, b) => Math.abs(a) - Math.abs(b));
 [:package:]: https://www.npmjs.com/package/@extra-iterable/search-right
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/search-right.min
 [:vhs:]: https://asciinema.org/a/328778
+[:ledger:]: https://unpkg.com/@extra-iterable/search-right/

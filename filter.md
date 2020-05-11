@@ -1,4 +1,4 @@
-Keeps the values which pass a test. [:running:] [:vhs:] [:package:] [:moon:]
+Keeps the values which pass a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 ```javascript
 iterable.filter(x, fn, [ths]);
@@ -28,3 +28,4 @@ var x = [1, 2, 3, 4, 5];
 [:package:]: https://www.npmjs.com/package/@extra-iterable/filter
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/filter.min
 [:vhs:]: https://asciinema.org/a/328712
+[:ledger:]: https://unpkg.com/@extra-iterable/filter/

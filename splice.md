@@ -1,4 +1,4 @@
-Removes or replaces existing values. [:running:] [:vhs:] [:package:] [:moon:]
+Removes or replaces existing values. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 ```javascript
 iterable.splice(x, [i], [n], ...vs);
@@ -31,3 +31,4 @@ var x = [1, 2, 3, 4, 5];
 [:package:]: https://www.npmjs.com/package/@extra-iterable/splice
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/splice.min
 [:vhs:]: https://asciinema.org/a/328784
+[:ledger:]: https://unpkg.com/@extra-iterable/splice/

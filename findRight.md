@@ -1,4 +1,4 @@
-Finds last value passing a test. [:running:] [:vhs:] [:package:] [:moon:]
+Finds last value passing a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [left], [right], [all].
 
 ```javascript
@@ -32,3 +32,4 @@ iterable.findRight(x, v => v % 2 == 1);
 [:package:]: https://www.npmjs.com/package/@extra-iterable/find-right
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/find-right.min
 [:vhs:]: https://asciinema.org/a/328716
+[:ledger:]: https://unpkg.com/@extra-iterable/find-right/

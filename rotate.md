@@ -1,4 +1,4 @@
-Rotates values in iterable. [:running:] [:vhs:] [:package:] [:moon:]
+Rotates values in iterable. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 ```javascript
 iterable.rotate(x, [n]);
@@ -29,3 +29,4 @@ var x = [1, 2, 3, 4];
 [:vhs:]: https://asciinema.org/a/329126
 [:package:]: https://www.npmjs.com/package/@extra-iterable/rotate
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/rotate.min
+[:ledger:]: https://unpkg.com/@extra-iterable/rotate/

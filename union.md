@@ -1,4 +1,4 @@
-Gives values present in any iterable. [:running:] [:vhs:] [:package:] [:moon:]
+Gives values present in any iterable. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [compare], [map].
 
 ```javascript
@@ -33,3 +33,4 @@ var y = [-2, -3, -5];
 [:package:]: https://www.npmjs.com/package/@extra-iterable/union
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/union.min
 [:vhs:]: https://asciinema.org/a/328789
+[:ledger:]: https://unpkg.com/@extra-iterable/union/

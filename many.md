@@ -1,4 +1,4 @@
-Converts a once iterable to many. [:running:] [:vhs:] [:package:] [:moon:]
+Converts a once iterable to many. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [isOnce], [isMany], [many].
 
 ```javascript
@@ -28,3 +28,4 @@ var y = iterable.many(x);
 [:package:]: https://www.npmjs.com/package/@extra-iterable/many
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/many.min
 [:vhs:]: https://asciinema.org/a/328759
+[:ledger:]: https://unpkg.com/@extra-iterable/many/

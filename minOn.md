@@ -1,4 +1,4 @@
-Finds smallest value. [:running:] [:vhs:] [:package:] [:moon:]
+Finds smallest value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [compare], [map].
 
 ```javascript
@@ -29,3 +29,4 @@ iterable.minOn(x, v => Math.abs(v));
 [:package:]: https://www.npmjs.com/package/@extra-iterable/min-on
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/min-on.min
 [:vhs:]: https://asciinema.org/a/328766
+[:ledger:]: https://unpkg.com/@extra-iterable/min-on/

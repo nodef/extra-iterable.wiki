@@ -1,4 +1,4 @@
-Breaks iterable at given indices. [:running:] [:vhs:] [:package:] [:moon:]
+Breaks iterable at given indices. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [left], [right].
 
 ```javascript
@@ -30,3 +30,4 @@ var x = [1, 2, 3, 4, 5];
 [:package:]: https://www.npmjs.com/package/@extra-iterable/cut
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/cut.min
 [:vhs:]: https://asciinema.org/a/328704
+[:ledger:]: https://unpkg.com/@extra-iterable/cut/

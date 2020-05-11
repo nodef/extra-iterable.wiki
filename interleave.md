@@ -1,4 +1,4 @@
-Places values of an iterable between another. [:running:] [:vhs:] [:package:] [:moon:]
+Places values of an iterable between another. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [interleave], [intersperse].
 
 ```javascript
@@ -38,3 +38,4 @@ var y = [10, 20, 30];
 [:vhs:]: https://asciinema.org/a/328806
 [:package:]: https://www.npmjs.com/package/@extra-iterable/interleave
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/interleave.min
+[:ledger:]: https://unpkg.com/@extra-iterable/interleave/

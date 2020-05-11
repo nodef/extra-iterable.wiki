@@ -1,4 +1,4 @@
-Finds smallest and largest values. [:running:] [:vhs:] [:package:] [:moon:]
+Finds smallest and largest values. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [compare], [map].
 
 ```javascript
@@ -30,3 +30,4 @@ iterable.rangeOn(x, v => Math.abs(v));
 [:package:]: https://www.npmjs.com/package/@extra-iterable/range-on
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/range-on.min
 [:vhs:]: https://asciinema.org/a/328772
+[:ledger:]: https://unpkg.com/@extra-iterable/range-on/

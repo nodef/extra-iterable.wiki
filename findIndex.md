@@ -1,4 +1,4 @@
-Finds index of first value passing a test. [:running:] [:vhs:] [:package:] [:moon:]
+Finds index of first value passing a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [left], [all].
 
 ```javascript
@@ -31,3 +31,4 @@ iterable.findIndex(x, v => v % 2 == 1);
 [:package:]: https://www.npmjs.com/package/@extra-iterable/find-index
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/find-index.min
 [:vhs:]: https://asciinema.org/a/328714
+[:ledger:]: https://unpkg.com/@extra-iterable/find-index/
