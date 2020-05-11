@@ -24,7 +24,7 @@ var x = [1, 2, 3, 4, 5];
 
 ### references
 
-- [Array.prototype.splice(): MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/splice)
+- [Array.prototype.splice: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/splice)
 - [immutable-iterable-prototype: @azu](https://github.com/azu/immutable-iterable-prototype)
 
 [:running:]: https://npm.runkit.com/@extra-iterable/splice
