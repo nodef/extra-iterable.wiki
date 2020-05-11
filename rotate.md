@@ -1,9 +1,9 @@
-Rotates values in iterable.
+Rotates values in iterable. [:running:] [:vhs:] [:package:] [:moon:]
 
 ```javascript
-array.rotate(x, n);
-// x: an array
-// n: rotate amount (-ve: left, +ve: right)
+iterable.rotate(x, [n]);
+// x: an iterable
+// n: rotate amount (-ve: left, +ve: right) (0)
 ```
 
 ```javascript
@@ -24,3 +24,8 @@ var x = [1, 2, 3, 4];
 
 - [Collections.rotate: Java](https://docs.oracle.com/javase/7/docs/api/java/util/Collections.html#rotate(java.util.List,%20int))
 - [arr-rotate: @kevva](https://www.npmjs.com/package/arr-rotate)
+
+[:running:]: https://npm.runkit.com/@extra-iterable/rotate
+[:vhs:]: https://asciinema.org/a/329126
+[:package:]: https://www.npmjs.com/package/@extra-iterable/rotate
+[:moon:]: https://www.npmjs.com/package/@extra-iterable/rotate.min
