@@ -5,7 +5,6 @@ Breaks iterable after given indices. [:running:] [:vhs:] [:package:] [:moon:] [:
 iterable.cutRight(x, is);
 // x:  an iterable
 // is: split indices (sorted)
-// --> ...pieces
 ```
 
 ```javascript

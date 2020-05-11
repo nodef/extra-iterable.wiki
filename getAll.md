@@ -1,11 +1,10 @@
-Gets value at indices. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Gets values at indices. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [one], [all].
 
 ```javascript
 iterable.getAll(x, is);
 // x:  an iterable
 // is: indices (sorted)
-// --> ...values
 ```
 
 ```javascript
