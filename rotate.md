@@ -3,7 +3,7 @@ Rotates values in iterable. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 ```javascript
 iterable.rotate(x, [n]);
 // x: an iterable
-// n: rotate amount (-ve: left, +ve: right) (0)
+// n: rotate amount (+ve: left, -ve: right) (0)
 ```
 
 ```javascript
@@ -26,7 +26,7 @@ var x = [1, 2, 3, 4];
 - [arr-rotate: @kevva](https://www.npmjs.com/package/arr-rotate)
 
 [:running:]: https://npm.runkit.com/@extra-iterable/rotate
-[:vhs:]: https://asciinema.org/a/329126
 [:package:]: https://www.npmjs.com/package/@extra-iterable/rotate
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/rotate.min
 [:ledger:]: https://unpkg.com/@extra-iterable/rotate/
+[:vhs:]: https://asciinema.org/a/329431
