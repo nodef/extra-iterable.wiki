@@ -16,6 +16,9 @@ var x = [1, 2, 3, 4, 5];
 
 [...iterable.slice(x, 2, 4)];
 // [ 3, 4 ]
+
+[...iterable.slice(x, -3, -1)];
+// [ 3, 4 ]
 ```
 
 ### references
@@ -25,5 +28,5 @@ var x = [1, 2, 3, 4, 5];
 [:running:]: https://npm.runkit.com/@extra-iterable/slice
 [:package:]: https://www.npmjs.com/package/@extra-iterable/slice
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/slice.min
-[:vhs:]: https://asciinema.org/a/328782
 [:ledger:]: https://unpkg.com/@extra-iterable/slice/
+[:vhs:]: https://asciinema.org/a/329587
