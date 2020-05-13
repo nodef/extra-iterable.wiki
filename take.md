@@ -1,12 +1,11 @@
-Gets part of an iterable. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Extracts given number of values from iterable. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [take], [takeWhile].<br>
 > Similar: [take], [drop].
 
 ```javascript
-iterable.slice(x, [i], [I]);
+iterable.take(x, [n]);
 // x: an iterable
-// i: start index (-ve: from right) (0)
-// I: end index (-ve: from right) (end)
+// n: number of values
 ```
 
 ```javascript
@@ -24,3 +23,12 @@ var x = [1, 2, 3, 4, 5];
 
 - [Data.List.take: Haskell](https://hackage.haskell.org/package/base-4.14.0.0/docs/Data-List.html#v:take)
 - [Array.prototype.slice: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/slice)
+
+[take]: https://github.com/nodef/extra-iterable/wiki/take
+[takeWhile]: https://github.com/nodef/extra-iterable/wiki/takeWhile
+[drop]: https://github.com/nodef/extra-iterable/wiki/drop
+[:running:]: https://npm.runkit.com/@extra-iterable/take
+[:vhs:]: https://asciinema.org/a/329841
+[:package:]: https://www.npmjs.com/package/@extra-iterable/take
+[:moon:]: https://www.npmjs.com/package/@extra-iterable/take.min
+[:ledger:]: https://unpkg.com/@extra-iterable/take/

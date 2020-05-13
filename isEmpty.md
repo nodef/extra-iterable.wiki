@@ -1,11 +1,9 @@
-Counts the number of values. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Checks is iterable is empty. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [isEmpty], [size].
 
 ```javascript
-iterable.size(x, [i], [I]);
+iterable.isEmpty(x);
 // x: an iterable
-// i: start index (0)
-// I: end index (end)
 ```
 
 ```javascript
@@ -25,3 +23,11 @@ iterable.isEmpty(x);
 - [Data.List.null: Haskell](https://hackage.haskell.org/package/base-4.14.0.0/docs/Data-List.html#v:null)
 - [List.isEmpty: elm](https://package.elm-lang.org/packages/elm/core/latest/List#isEmpty)
 - [Array.length: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/length)
+
+[isEmpty]: https://github.com/nodef/extra-iterable/wiki/isEmpty
+[size]: https://github.com/nodef/extra-iterable/wiki/size
+[:running:]: https://npm.runkit.com/@extra-iterable/is-empty
+[:vhs:]: https://asciinema.org/a/329840
+[:package:]: https://www.npmjs.com/package/@extra-iterable/is-empty
+[:moon:]: https://www.npmjs.com/package/@extra-iterable/is-empty.min
+[:ledger:]: https://unpkg.com/@extra-iterable/is-empty/
