@@ -1,8 +1,8 @@
 Combines values from iterables, till longest. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Alternatives: [zip], [zipLongest].
+> Alternatives: [zip], [zipShortest], [zipLongest], [zipFirst].
 
 ```javascript
-iterable.zipLongest(xs, vd, [fn], [ths]);
+iterable.zipLongest(xs, [vd], [fn], [ths]);
 // xs:  iterables
 // vd:  default value
 // fn:  map function (vs, i, xs)
@@ -28,3 +28,13 @@ var y = [4, 5];
 - [_.zipWith: lodash](https://lodash.com/docs/4.17.15#zipWith)
 - [itertools.zip_longest: Python](https://docs.python.org/3/library/itertools.html#itertools.zip_longest)
 - [zip: Ruby](https://apidock.com/ruby/Array/zip)
+
+[zip]: https://github.com/nodef/extra-iterable/wiki/zip
+[zipShortest]: https://github.com/nodef/extra-iterable/wiki/zipShortest
+[zipLongest]: https://github.com/nodef/extra-iterable/wiki/zipLongest
+[zipFirst]: https://github.com/nodef/extra-iterable/wiki/zipFirst
+[:running:]: https://npm.runkit.com/@extra-iterable/zip-longest
+[:vhs:]: https://asciinema.org/a/329806
+[:package:]: https://www.npmjs.com/package/@extra-iterable/zip-longest
+[:moon:]: https://www.npmjs.com/package/@extra-iterable/zip-longest.min
+[:ledger:]: https://unpkg.com/@extra-iterable/zip-longest/
