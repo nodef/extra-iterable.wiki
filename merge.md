@@ -1,11 +1,10 @@
-Lists cartesian product of iterables. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Merges values from sorted iterables. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [product], [zip].
 
 ```javascript
-iterable.product(xs, [fn], [ths]);
-// xs:  iterables
-// fn:  map function (vs, i, xs)
-// ths: this argument
+iterable.merge(xs, [fn]);
+// xs: iterables
+// fn: compare function (a, b)
 ```
 
 ```javascript
@@ -37,3 +36,8 @@ var y = [-2, -4, -8];
 
 [zip]: https://github.com/nodef/extra-iterable/wiki/zip
 [product]: https://github.com/nodef/extra-iterable/wiki/product
+[:running:]: https://npm.runkit.com/@extra-iterable/merge
+[:vhs:]: https://asciinema.org/a/329764
+[:package:]: https://www.npmjs.com/package/@extra-iterable/merge
+[:moon:]: https://www.npmjs.com/package/@extra-iterable/merge.min
+[:ledger:]: https://unpkg.com/@extra-iterable/merge/
