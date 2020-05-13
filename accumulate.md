@@ -1,7 +1,7 @@
-Reduces values to a single value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Produces accumulating values. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 ```javascript
-iterable.reduce(x, fn, [acc]);
+iterable.accumulate(x, fn, [acc]);
 // x:   an iterable
 // fn:  reduce function (acc, v, i, x)
 // acc: initial value
@@ -22,3 +22,9 @@ var x = [1, 2, 3, 4];
 
 - [Data.List.scanl: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:scanl)
 - [itertools.accumulate: Python](https://docs.python.org/3/library/itertools.html#itertools.accumulate)
+
+[:running:]: https://npm.runkit.com/@extra-iterable/accumulate
+[:vhs:]: https://asciinema.org/a/329847
+[:package:]: https://www.npmjs.com/package/@extra-iterable/accumulate
+[:moon:]: https://www.npmjs.com/package/@extra-iterable/accumulate.min
+[:ledger:]: https://unpkg.com/@extra-iterable/accumulate/
