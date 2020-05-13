@@ -24,3 +24,8 @@ iterable.maxIndex(x, (a, b) => Math.abs(a) - Math.abs(b));
 
 [compare]: https://github.com/nodef/extra-iterable/wiki/maxIndex
 [map]: https://github.com/nodef/extra-iterable/wiki/maxIndexOn
+[:running:]: https://npm.runkit.com/@extra-iterable/max-index
+[:vhs:]: https://asciinema.org/a/329741
+[:package:]: https://www.npmjs.com/package/@extra-iterable/max-index
+[:moon:]: https://www.npmjs.com/package/@extra-iterable/max-index.min
+[:ledger:]: https://unpkg.com/@extra-iterable/max-index/

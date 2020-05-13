@@ -2,7 +2,7 @@ Finds index of smallest value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger
 > Alternatives: [compare], [map].
 
 ```javascript
-iterable.minOn(x, [fn], [ths]);
+iterable.minIndexOn(x, [fn], [ths]);
 // x:   an iterable
 // fn:  map function (v, i, x)
 // ths: this argument
@@ -25,3 +25,8 @@ iterable.minIndexOn(x, v => Math.abs(v));
 
 [compare]: https://github.com/nodef/extra-iterable/wiki/minIndex
 [map]: https://github.com/nodef/extra-iterable/wiki/minIndexOn
+[:running:]: https://npm.runkit.com/@extra-iterable/min-index-on
+[:vhs:]: https://asciinema.org/a/329744
+[:package:]: https://www.npmjs.com/package/@extra-iterable/min-index-on
+[:moon:]: https://www.npmjs.com/package/@extra-iterable/min-index-on.min
+[:ledger:]: https://unpkg.com/@extra-iterable/min-index-on/

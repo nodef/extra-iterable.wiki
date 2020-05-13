@@ -1,8 +1,8 @@
-Finds largest value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Finds index of largest value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [compare], [map].
 
 ```javascript
-iterable.maxOn(x, [fn], [ths]);
+iterable.maxIndexOn(x, [fn], [ths]);
 // x:   an iterable
 // fn:  map function (v, i, x)
 // ths: this argument
@@ -25,3 +25,8 @@ iterable.maxIndexOn(x, v => Math.abs(v));
 
 [compare]: https://github.com/nodef/extra-iterable/wiki/maxIndex
 [map]: https://github.com/nodef/extra-iterable/wiki/maxIndexOn
+[:running:]: https://npm.runkit.com/@extra-iterable/max-index-on
+[:vhs:]: https://asciinema.org/a/329742
+[:package:]: https://www.npmjs.com/package/@extra-iterable/max-index-on
+[:moon:]: https://www.npmjs.com/package/@extra-iterable/max-index-on.min
+[:ledger:]: https://unpkg.com/@extra-iterable/max-index-on/
