@@ -1,0 +1,26 @@
+Finds index of largest value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+> Alternatives: [compare], [map].
+
+```javascript
+iterable.maxIndex(x, [fn]);
+// x:  an iterable
+// fn: compare function (a, b)
+```
+
+```javascript
+const iterable = require('extra-iterable');
+
+var x = [1, 2, -3, -4];
+iterable.maxIndex(x);
+// 1        ^
+
+iterable.maxIndex(x, (a, b) => Math.abs(a) - Math.abs(b));
+// 3                ^
+```
+
+### references
+
+- [Math.max: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/max)
+
+[compare]: https://github.com/nodef/extra-iterable/wiki/maxIndex
+[map]: https://github.com/nodef/extra-iterable/wiki/maxIndexOn
