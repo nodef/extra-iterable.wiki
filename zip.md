@@ -1,5 +1,5 @@
 Combines values from iterables. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Alternatives: [zip], [zipLongest].
+> Alternatives: [zip], [zipShortest], [zipLongest], [zipFirst].
 
 ```javascript
 iterable.zip(xs, [fn], [ths]);
@@ -16,7 +16,7 @@ var y = [4, 5, 6];
 [...iterable.zip([x, y])];
 // [ [ 1, 4 ], [ 2, 5 ], [ 3, 6 ] ]
 
-[...iterable.zip([x, y], ([a, b]) => a + b)];
+[...iterable.zip([x, y], 0, ([a, b]) => a + b)];
 // [ 5, 7, 9 ]
 ```
 
@@ -27,11 +27,3 @@ var y = [4, 5, 6];
 - [_.zipWith: lodash](https://lodash.com/docs/4.17.15#zipWith)
 - [zip: Python](https://www.programiz.com/python-programming/methods/built-in/zip)
 - [zip: Ruby](https://apidock.com/ruby/Array/zip)
-
-[zip]: https://github.com/nodef/extra-iterable/wiki/zip
-[zipLongest]: https://github.com/nodef/extra-iterable/wiki/zipLongest
-[:running:]: https://npm.runkit.com/@extra-iterable/zip
-[:package:]: https://www.npmjs.com/package/@extra-iterable/zip
-[:moon:]: https://www.npmjs.com/package/@extra-iterable/zip.min
-[:vhs:]: https://asciinema.org/a/328907
-[:ledger:]: https://unpkg.com/@extra-iterable/zip/
