@@ -20,7 +20,7 @@ iterable.forEach(x, v => console.log(v));
 
 ### references
 
-- [Array.prototype.forEach: MDN web docs](hhttps://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/forEach)
+- [Array.prototype.forEach: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/forEach)
 - [array_walk: PHP](https://www.php.net/manual/en/function.array-walk.php)
 
 [some]: https://github.com/nodef/extra-iterable/wiki/some
