@@ -1,12 +1,11 @@
-Searches a value from right. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Alternatives: [left], [right], [all].
+Finds last index of a value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+> Alternatives: [indexOf], [lastIndexOf].
 
 ```javascript
-iterable.searchRight(x, v, [fn]);
-// x:  an iterable
-// v:  search value
-// fn: compare function (a, b)
-// --> index of value, -1 if not found
+iterable.lastIndexOf(x, v, [i]);
+// x: an iterable
+// v: search value
+// i: start index
 ```
 
 ```javascript
@@ -25,3 +24,11 @@ iterable.lastIndexOf(x, 2, 2);
 
 - [List-Extra.elemIndex: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#elemIndex)
 - [Array.prototype.indexOf: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/indexOf)
+
+[indexOf]: https://github.com/nodef/extra-iterable/wiki/indexOf
+[lastIndexOf]: https://github.com/nodef/extra-iterable/wiki/lastIndexOf
+[:running:]: https://npm.runkit.com/@extra-iterable/last-index-of
+[:vhs:]: https://asciinema.org/a/329777
+[:package:]: https://www.npmjs.com/package/@extra-iterable/last-index-of
+[:moon:]: https://www.npmjs.com/package/@extra-iterable/last-index-of.min
+[:ledger:]: https://unpkg.com/@extra-iterable/last-index-of/
