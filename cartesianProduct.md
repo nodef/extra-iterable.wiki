@@ -44,3 +44,5 @@ var y = [10, 20, 30];
 [:package:]: https://www.npmjs.com/package/@extra-iterable/cartesian-product
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/cartesian-product.min
 [:ledger:]: https://unpkg.com/@extra-iterable/cartesian-product/
+[cartesianProduct]: https://github.com/nodef/extra-iterable/wiki/cartesianProduct
+[zip]: https://github.com/nodef/extra-iterable/wiki/zip

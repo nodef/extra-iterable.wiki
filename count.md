@@ -1,5 +1,5 @@
 Counts values which satisfy a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Alternatives: [one], [all].
+> Alternatives: [count], [countAs].
 
 ```javascript
 iterable.count(x, fn, [ths]);
@@ -25,10 +25,10 @@ iterable.count(x, v => v % 2 === 0);
 - [_.countBy: lodash](https://lodash.com/docs/4.17.15#countBy)
 - [count-iterable-values: @zeke](https://www.npmjs.com/package/count-iterable-values)
 
-[one]: https://github.com/nodef/extra-iterable/wiki/count
-[all]: https://github.com/nodef/extra-iterable/wiki/countOn
 [:running:]: https://npm.runkit.com/@extra-iterable/count
 [:package:]: https://www.npmjs.com/package/@extra-iterable/count
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/count.min
 [:vhs:]: https://asciinema.org/a/328702
 [:ledger:]: https://unpkg.com/@extra-iterable/count/
+[count]: https://github.com/nodef/extra-iterable/wiki/count
+[countAs]: https://github.com/nodef/extra-iterable/wiki/countAs

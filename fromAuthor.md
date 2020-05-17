@@ -1,4 +1,4 @@
-Over-looking the Zephyr Transit Hub. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+A computer from which he sends "om" into space. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 ```javascript
 iterable.fromAuthor;

@@ -2,7 +2,7 @@ Segregates values by similarity. [:running:] [:vhs:] [:package:] [:moon:] [:ledg
 > Alternatives: [partition], [partitionAs].
 
 ```javascript
-iterable.partitionOn(x, [fn], [ths]);
+iterable.partitionAs(x, [fn], [ths]);
 // x:   an iterable
 // fn:  map function (v, i, x)
 // ths: this argument
@@ -24,3 +24,11 @@ iterable.partitionAs(x, v => v % 3);
 ### references
 
 - [Data.List.partition: Haskell](http://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:partition)
+
+[partition]: https://github.com/nodef/extra-iterable/wiki/partition
+[partitionAs]: https://github.com/nodef/extra-iterable/wiki/partitionAs
+[:running:]: https://npm.runkit.com/@extra-iterable/partition-as
+[:vhs:]: https://asciinema.org/a/331112
+[:package:]: https://www.npmjs.com/package/@extra-iterable/partition-as
+[:moon:]: https://www.npmjs.com/package/@extra-iterable/partition-as.min
+[:ledger:]: https://unpkg.com/@extra-iterable/partition-as/

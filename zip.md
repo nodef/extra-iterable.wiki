@@ -5,7 +5,7 @@ Combines values from iterables. [:running:] [:vhs:] [:package:] [:moon:] [:ledge
 iterable.zip(xs, [fm], [ft], [vd]);
 // xs: iterables
 // fm: map function (vs, i, xs)
-// ft: till function (dones)
+// ft: till function (dones) (some)
 // vd: default value
 ```
 
@@ -44,3 +44,5 @@ var y = [4, 5];
 [:package:]: https://www.npmjs.com/package/@extra-iterable/zip
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/zip.min
 [:ledger:]: https://unpkg.com/@extra-iterable/zip/
+[cartesianProduct]: https://github.com/nodef/extra-iterable/wiki/cartesianProduct
+[zip]: https://github.com/nodef/extra-iterable/wiki/zip
