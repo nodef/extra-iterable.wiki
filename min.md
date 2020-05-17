@@ -1,5 +1,4 @@
 Finds smallest value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Alternatives: [compare], [map].
 
 ```javascript
 iterable.min(x, [fc], [fm]);
@@ -17,14 +16,15 @@ iterable.min(x);
 
 iterable.min(x, (a, b) => Math.abs(a) - Math.abs(b));
 // 1
+
+iterable.min(x, null, v => Math.abs(v));
+// 1
 ```
 
 ### references
 
 - [Math.min: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/min)
 
-[compare]: https://github.com/nodef/extra-iterable/wiki/min
-[map]: https://github.com/nodef/extra-iterable/wiki/minOn
 [:running:]: https://npm.runkit.com/@extra-iterable/min
 [:package:]: https://www.npmjs.com/package/@extra-iterable/min
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/min.min

@@ -1,5 +1,5 @@
 Lists cartesian product of iterables. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Similar: [product], [zip].
+> Similar: [cartesianProduct], [zip].
 
 ```javascript
 iterable.cartesianProduct(xs, [fn]);
@@ -39,8 +39,6 @@ var y = [10, 20, 30];
 - [cartesian: @alexindigo](https://www.npmjs.com/package/cartesian)
 
 
-[zip]: https://github.com/nodef/extra-iterable/wiki/zip
-[product]: https://github.com/nodef/extra-iterable/wiki/product
 [:running:]: https://npm.runkit.com/@extra-iterable/cartesian-product
 [:vhs:]: https://asciinema.org/a/329728
 [:package:]: https://www.npmjs.com/package/@extra-iterable/cartesian-product

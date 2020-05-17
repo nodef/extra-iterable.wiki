@@ -6,6 +6,17 @@ iterable.fromRange(v, [s], [V]);
 // s: step size
 // V: end number (excluding)
 ```
+
+```javascript
+const iterable = require('extra-iterable');
+
+[...iterable.fromRange(0, 1, 4)];
+// [ 0, 1, 2, 3 ]
+
+[...iterable.fromRange(0, 2, 8)];
+// [ 0, 2, 4, 6 ]
+```
+
 [:running:]: https://npm.runkit.com/@extra-iterable/from-range
 [:vhs:]: https://asciinema.org/a/331094
 [:package:]: https://www.npmjs.com/package/@extra-iterable/from-range

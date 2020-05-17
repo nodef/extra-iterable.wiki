@@ -1,5 +1,5 @@
 Segregates values by test result. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Alternatives: [compare], [map].
+> Alternatives: [partition], [partitionAs].
 
 ```javascript
 iterable.partition(x, fn, [ths]);
@@ -24,11 +24,3 @@ iterable.partition(x, v => v % 2 == 1);
 ### references
 
 - [Data.List.partition: Haskell](http://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:partition)
-
-[compare]: https://github.com/nodef/extra-iterable/wiki/partition
-[map]: https://github.com/nodef/extra-iterable/wiki/partitionOn
-[:running:]: https://npm.runkit.com/@extra-iterable/partition
-[:package:]: https://www.npmjs.com/package/@extra-iterable/partition
-[:moon:]: https://www.npmjs.com/package/@extra-iterable/partition.min
-[:vhs:]: https://asciinema.org/a/328767
-[:ledger:]: https://unpkg.com/@extra-iterable/partition/

@@ -17,6 +17,9 @@ iterable.maxIndex(x);
 
 iterable.maxIndex(x, (a, b) => Math.abs(a) - Math.abs(b));
 // 3                ^
+
+iterable.maxIndex(x, null, v => Math.abs(v));
+// 3                ^
 ```
 
 ### references

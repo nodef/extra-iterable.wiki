@@ -3,6 +3,11 @@ Over-looking the Zephyr Transit Hub. [:running:] [:vhs:] [:package:] [:moon:] [:
 ```javascript
 iterable.fromAuthor;
 ```
+
+```javascript
+// ?
+```
+
 [:running:]: https://npm.runkit.com/@extra-iterable/from-author
 [:vhs:]: https://asciinema.org/a/331093
 [:package:]: https://www.npmjs.com/package/@extra-iterable/from-author

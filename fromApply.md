@@ -6,6 +6,17 @@ iterable.fromApply(v, [fn], [n]);
 // fn: map function (v, i, x)
 // n:  number of values (-1 => Inf)
 ```
+
+```javascript
+const iterable = require('extra-iterable');
+
+[...iterable.fromApply(2, v => v+2, 4)];
+// [ 2, 4, 6, 8 ]
+
+[...iterable.fromApply(2, v => v*2, 4)];
+// [ 2, 4, 8, 16 ]
+```
+
 [:running:]: https://npm.runkit.com/@extra-iterable/from-apply
 [:vhs:]: https://asciinema.org/a/331092
 [:package:]: https://www.npmjs.com/package/@extra-iterable/from-apply

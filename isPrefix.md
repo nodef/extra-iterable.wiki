@@ -21,6 +21,9 @@ iterable.isPrefix(x, [-1, -2]);
 
 iterable.isPrefix(x, [-1, -2], (a, b) => Math.abs(a) - Math.abs(b));
 // true
+
+iterable.isPrefix(x, [-1, -2], null, v => Math.abs(v));
+// true
 ```
 
 ### references

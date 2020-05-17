@@ -18,6 +18,9 @@ iterable.isValue(x, 3);
 
 iterable.isValue(x, 3, (a, b) => Math.abs(a) - Math.abs(b));
 // true
+
+iterable.isValue(x, 3, null, v => Math.abs(v));
+// true
 ```
 
 [compare]: https://github.com/nodef/extra-iterable/wiki/isValue

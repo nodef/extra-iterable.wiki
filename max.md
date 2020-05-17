@@ -17,6 +17,9 @@ iterable.max(x);
 
 iterable.max(x, (a, b) => Math.abs(a) - Math.abs(b));
 // -4
+
+iterable.max(x, null, v => Math.abs(v));
+// -4
 ```
 
 ### references

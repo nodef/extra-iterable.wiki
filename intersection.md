@@ -8,6 +8,7 @@ iterable.intersection(x, y, [fc], [fm]);
 // fc: compare function (a, b)
 // fm: map function (v, i, x)
 ```
+> :stopwatch: Compare function => O(n²).
 
 ```javascript
 const iterable = require('extra-iterable');
@@ -17,6 +18,9 @@ var x = [1, 2, 3, 4];
 // [ 2, 3 ]
 
 [...iterable.intersection(x, [-2, -3, -5], (a, b) => Math.abs(a) - Math.abs(b))];
+// [ 2, 3 ]
+
+[...iterable.intersection(x, [-2, -3, -5], null, v => Math.abs(v))];
 // [ 2, 3 ]
 ```
 

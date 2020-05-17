@@ -21,6 +21,9 @@ iterable.isSuffix(x, [-3, -4]);
 
 iterable.isSuffix(x, [-3, -4], (a, b) => Math.abs(a) - Math.abs(b));
 // true
+
+iterable.isSuffix(x, [-3, -4], null, v => Math.abs(v));
+// true
 ```
 
 ### references

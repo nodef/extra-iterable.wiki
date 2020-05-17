@@ -18,6 +18,9 @@ iterable.range(x);
 
 iterable.range(x, (a, b) => Math.abs(a) - Math.abs(b));
 // [ 1, -4 ]
+
+iterable.range(x, null, v => Math.abs(v));
+// [ 1, -4 ]
 ```
 
 ### references

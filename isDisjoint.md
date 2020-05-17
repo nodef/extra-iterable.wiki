@@ -8,6 +8,7 @@ iterable.isDisjoint(x, y, [fc], [fm]);
 // fc: compare function (a, b)
 // fm: map function (v, i, x)
 ```
+> :stopwatch: Compare function => O(n²).
 
 ```javascript
 const iterable = require('extra-iterable');
@@ -20,6 +21,9 @@ iterable.isDisjoint(x, [-2, -5]);
 // true
 
 iterable.isDisjoint(x, [-2, -5], (a, b) => Math.abs(a) - Math.abs(b));
+// false
+
+iterable.isDisjoint(x, [-2, -5], null, v => Math.abs(v));
 // false
 ```
 

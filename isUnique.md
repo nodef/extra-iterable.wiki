@@ -7,6 +7,7 @@ iterable.isUnique(x, [fc], [fm]);
 // fc: compare function (a, b)
 // fm: map function (v, i, x)
 ```
+> :stopwatch: Compare function => O(n²).
 
 ```javascript
 const iterable = require('extra-iterable');
@@ -16,6 +17,9 @@ iterable.isUnique(x);
 // true
 
 iterable.isUnique(x, (a, b) => Math.abs(a) - Math.abs(b));
+// false
+
+iterable.isUnique(x, null, v => Math.abs(v));
 // false
 ```
 

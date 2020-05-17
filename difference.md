@@ -8,6 +8,7 @@ iterable.difference(x, y, [fc], [fm]);
 // fc: compare function (a, b)
 // fm: map function (v, i, x)
 ```
+> :stopwatch: Compare function => O(n²).
 
 ```javascript
 const iterable = require('extra-iterable');
@@ -22,6 +23,9 @@ var y = [-2, -4];
 // [ 1, 2, 3, 4, 5 ]
 
 [...iterable.difference(x, y, (a, b) => Math.abs(a) - Math.abs(b))];
+// [ 1, 3, 5 ]
+
+[...iterable.difference(x, y, null, v => Math.abs(v))];
 // [ 1, 3, 5 ]
 ```
 

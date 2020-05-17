@@ -1,5 +1,4 @@
 Removes duplicate values. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Alternatives: [compare], [map].
 
 ```javascript
 iterable.unique(x, [fc], [fm]);
@@ -7,6 +6,7 @@ iterable.unique(x, [fc], [fm]);
 // fc: compare function (a, b)
 // fm: map function (v, i, x)
 ```
+> :stopwatch: Compare function => O(n²).
 
 ```javascript
 const iterable = require('extra-iterable');
@@ -17,6 +17,10 @@ var x = [1, 2, 3, 4, 2, 3];
 
 var x = [1, 2, 3, 4, -2, -3];
 [...iterable.unique(x, (a, b) => Math.abs(a) - Math.abs(b))];
+// [ 1, 2, 3, 4 ]
+
+var x = [1, 2, 3, 4, -2, -3];
+[...iterable.unique(x, null, v => Math.abs(v))];
 // [ 1, 2, 3, 4 ]
 ```
 
@@ -32,5 +36,5 @@ var x = [1, 2, 3, 4, -2, -3];
 [:running:]: https://npm.runkit.com/@extra-iterable/unique
 [:package:]: https://www.npmjs.com/package/@extra-iterable/unique
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/unique.min
-[:vhs:]: https://asciinema.org/a/328791
 [:ledger:]: https://unpkg.com/@extra-iterable/unique/
+[:vhs:]: https://asciinema.org/a/331101
