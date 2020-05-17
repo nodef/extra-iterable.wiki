@@ -37,3 +37,4 @@ var y = [10, 20, 30];
 [:package:]: https://www.npmjs.com/package/@extra-iterable/intermix
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/intermix.min
 [:ledger:]: https://unpkg.com/@extra-iterable/intermix/
+[:vhs:]: https://asciinema.org/a/331167

@@ -31,3 +31,4 @@ var x = [1, 2, 3, 4];
 [:package:]: https://www.npmjs.com/package/@extra-iterable/shift
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/shift.min
 [:ledger:]: https://unpkg.com/@extra-iterable/shift/
+[:vhs:]: https://asciinema.org/a/331214

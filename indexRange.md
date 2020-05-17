@@ -34,3 +34,4 @@ iterable.indexRange(x, 1, -10);
 [:package:]: https://www.npmjs.com/package/@extra-iterable/index-range
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/index-range.min
 [:ledger:]: https://unpkg.com/@extra-iterable/index-range/
+[:vhs:]: https://asciinema.org/a/331164

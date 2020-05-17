@@ -30,3 +30,4 @@ iterable.some(x, v => v < 0);
 [:package:]: https://www.npmjs.com/package/@extra-iterable/some
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/some.min
 [:ledger:]: https://unpkg.com/@extra-iterable/some/
+[:vhs:]: https://asciinema.org/a/331217

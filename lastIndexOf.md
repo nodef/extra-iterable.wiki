@@ -31,3 +31,4 @@ iterable.lastIndexOf(x, 2, 2);
 [:package:]: https://www.npmjs.com/package/@extra-iterable/last-index-of
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/last-index-of.min
 [:ledger:]: https://unpkg.com/@extra-iterable/last-index-of/
+[:vhs:]: https://asciinema.org/a/331189

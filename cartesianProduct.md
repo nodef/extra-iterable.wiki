@@ -45,3 +45,4 @@ var y = [10, 20, 30];
 [:ledger:]: https://unpkg.com/@extra-iterable/cartesian-product/
 [cartesianProduct]: https://github.com/nodef/extra-iterable/wiki/cartesianProduct
 [zip]: https://github.com/nodef/extra-iterable/wiki/zip
+[:vhs:]: https://asciinema.org/a/331128

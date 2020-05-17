@@ -28,3 +28,4 @@ iterable.isList(1);
 [:package:]: https://www.npmjs.com/package/@extra-iterable/is-list
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/is-list.min
 [:ledger:]: https://unpkg.com/@extra-iterable/is-list/
+[:vhs:]: https://asciinema.org/a/331177

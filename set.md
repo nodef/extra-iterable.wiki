@@ -29,3 +29,4 @@ var x = [2, 4, 6, 8];
 [:package:]: https://www.npmjs.com/package/@extra-iterable/set
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/set.min
 [:ledger:]: https://unpkg.com/@extra-iterable/set/
+[:vhs:]: https://asciinema.org/a/331213

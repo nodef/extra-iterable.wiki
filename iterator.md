@@ -27,3 +27,4 @@ iterable.iterator(new Set([1, 2]));
 [:package:]: https://www.npmjs.com/package/@extra-iterable/iterator
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/iterator.min
 [:ledger:]: https://unpkg.com/@extra-iterable/iterator/
+[:vhs:]: https://asciinema.org/a/331185

@@ -31,3 +31,4 @@ iterable.findIndex(x, v => v % 2 == 1);
 [:package:]: https://www.npmjs.com/package/@extra-iterable/find-index
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/find-index.min
 [:ledger:]: https://unpkg.com/@extra-iterable/find-index/
+[:vhs:]: https://asciinema.org/a/331147

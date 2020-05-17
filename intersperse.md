@@ -30,3 +30,4 @@ var x = [1, 2, 3, 4];
 [:package:]: https://www.npmjs.com/package/@extra-iterable/intersperse
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/intersperse.min
 [:ledger:]: https://unpkg.com/@extra-iterable/intersperse/
+[:vhs:]: https://asciinema.org/a/331170

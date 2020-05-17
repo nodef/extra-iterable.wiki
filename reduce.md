@@ -28,3 +28,4 @@ iterable.reduce(x, (acc, v) => acc+v, 100);
 [:package:]: https://www.npmjs.com/package/@extra-iterable/reduce
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/reduce.min
 [:ledger:]: https://unpkg.com/@extra-iterable/reduce/
+[:vhs:]: https://asciinema.org/a/331205

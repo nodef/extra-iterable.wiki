@@ -29,3 +29,4 @@ iterable.min(x, null, v => Math.abs(v));
 [:package:]: https://www.npmjs.com/package/@extra-iterable/min
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/min.min
 [:ledger:]: https://unpkg.com/@extra-iterable/min/
+[:vhs:]: https://asciinema.org/a/331198

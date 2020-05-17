@@ -27,3 +27,4 @@ var x = [1, 2, 3, 4];
 [:package:]: https://www.npmjs.com/package/@extra-iterable/accumulate
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/accumulate.min
 [:ledger:]: https://unpkg.com/@extra-iterable/accumulate/
+[:vhs:]: https://asciinema.org/a/331127

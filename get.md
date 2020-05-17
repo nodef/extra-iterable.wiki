@@ -28,3 +28,4 @@ iterable.get(x, 3);
 [:package:]: https://www.npmjs.com/package/@extra-iterable/get
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/get.min
 [:ledger:]: https://unpkg.com/@extra-iterable/get/
+[:vhs:]: https://asciinema.org/a/331157

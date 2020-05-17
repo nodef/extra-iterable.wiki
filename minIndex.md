@@ -29,3 +29,4 @@ iterable.minIndex(x, null, v => Math.abs(v));
 [:package:]: https://www.npmjs.com/package/@extra-iterable/min-index
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/min-index.min
 [:ledger:]: https://unpkg.com/@extra-iterable/min-index/
+[:vhs:]: https://asciinema.org/a/331199

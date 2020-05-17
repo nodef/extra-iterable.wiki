@@ -36,3 +36,4 @@ var x = [1, 2, 3, 4, -2, -3];
 [:package:]: https://www.npmjs.com/package/@extra-iterable/unique
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/unique.min
 [:ledger:]: https://unpkg.com/@extra-iterable/unique/
+[:vhs:]: https://asciinema.org/a/331225

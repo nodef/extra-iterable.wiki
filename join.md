@@ -25,3 +25,4 @@ iterable.join(x, ' : ');
 [:package:]: https://www.npmjs.com/package/@extra-iterable/join
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/join.min
 [:ledger:]: https://unpkg.com/@extra-iterable/join/
+[:vhs:]: https://asciinema.org/a/331186

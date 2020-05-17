@@ -32,3 +32,4 @@ iterable.index(x, -10);
 [:package:]: https://www.npmjs.com/package/@extra-iterable/index
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/index.min
 [:ledger:]: https://unpkg.com/@extra-iterable/index/
+[:vhs:]: https://asciinema.org/a/331162

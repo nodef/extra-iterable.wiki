@@ -21,3 +21,4 @@ const iterable = require('extra-iterable');
 [:package:]: https://www.npmjs.com/package/@extra-iterable/from-range
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/from-range.min
 [:ledger:]: https://unpkg.com/@extra-iterable/from-range/
+[:vhs:]: https://asciinema.org/a/331156

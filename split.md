@@ -30,3 +30,4 @@ var x = [2, 4, 5, 6, 8];
 [:package:]: https://www.npmjs.com/package/@extra-iterable/split
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/split.min
 [:ledger:]: https://unpkg.com/@extra-iterable/split/
+[:vhs:]: https://asciinema.org/a/331219

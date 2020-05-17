@@ -26,3 +26,4 @@ var x = [1, 2];
 [:package:]: https://www.npmjs.com/package/@extra-iterable/repeat
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/repeat.min
 [:ledger:]: https://unpkg.com/@extra-iterable/repeat/
+[:vhs:]: https://asciinema.org/a/331206

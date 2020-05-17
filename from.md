@@ -26,3 +26,4 @@ var xi = x[Symbol.iterator]();
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/from.min
 [isIterator]: https://github.com/nodef/extra-iterable/wiki/isIterator
 [:ledger:]: https://unpkg.com/@extra-iterable/from/
+[:vhs:]: https://asciinema.org/a/331153

@@ -18,3 +18,4 @@ var x = [1, 2, 3];
 [:package:]: https://www.npmjs.com/package/@extra-iterable/interpolate
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/interpolate.min
 [:ledger:]: https://unpkg.com/@extra-iterable/interpolate/
+[:vhs:]: https://asciinema.org/a/331168

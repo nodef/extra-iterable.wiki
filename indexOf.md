@@ -31,3 +31,4 @@ iterable.indexOf(x, 2, 2);
 [:package:]: https://www.npmjs.com/package/@extra-iterable/index-of
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/index-of.min
 [:ledger:]: https://unpkg.com/@extra-iterable/index-of/
+[:vhs:]: https://asciinema.org/a/331163

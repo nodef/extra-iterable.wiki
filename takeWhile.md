@@ -32,3 +32,4 @@ var x = [1, 2, 3, 4, 5];
 [:package:]: https://www.npmjs.com/package/@extra-iterable/take-while
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/take-while.min
 [:ledger:]: https://unpkg.com/@extra-iterable/take-while/
+[:vhs:]: https://asciinema.org/a/331223

@@ -35,3 +35,4 @@ var x = [1, 2, 3, 4];
 [:package:]: https://www.npmjs.com/package/@extra-iterable/intersection
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/intersection.min
 [:ledger:]: https://unpkg.com/@extra-iterable/intersection/
+[:vhs:]: https://asciinema.org/a/331169

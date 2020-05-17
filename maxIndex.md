@@ -32,3 +32,4 @@ iterable.maxIndex(x, null, v => Math.abs(v));
 [:package:]: https://www.npmjs.com/package/@extra-iterable/max-index
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/max-index.min
 [:ledger:]: https://unpkg.com/@extra-iterable/max-index/
+[:vhs:]: https://asciinema.org/a/331195

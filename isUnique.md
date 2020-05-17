@@ -36,3 +36,4 @@ iterable.isUnique(x, null, v => Math.abs(v));
 [:package:]: https://www.npmjs.com/package/@extra-iterable/is-unique
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/is-unique.min
 [:ledger:]: https://unpkg.com/@extra-iterable/is-unique/
+[:vhs:]: https://asciinema.org/a/331183

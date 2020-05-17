@@ -31,3 +31,4 @@ iterable.pop(x);
 [:package:]: https://www.npmjs.com/package/@extra-iterable/pop
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/pop.min
 [:ledger:]: https://unpkg.com/@extra-iterable/pop/
+[:vhs:]: https://asciinema.org/a/331202

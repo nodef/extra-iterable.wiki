@@ -28,3 +28,4 @@ var x = [1, 2, 3, 4, 5];
 [:package:]: https://www.npmjs.com/package/@extra-iterable/filter
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/filter.min
 [:ledger:]: https://unpkg.com/@extra-iterable/filter/
+[:vhs:]: https://asciinema.org/a/331145

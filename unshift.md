@@ -33,3 +33,4 @@ var x = [3, 4];
 [:package:]: https://www.npmjs.com/package/@extra-iterable/unshift
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/unshift.min
 [:ledger:]: https://unpkg.com/@extra-iterable/unshift/
+[:vhs:]: https://asciinema.org/a/331226

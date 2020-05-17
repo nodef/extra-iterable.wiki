@@ -34,3 +34,4 @@ iterable.isEqual(x, [11, 12], null, v => v % 10);
 [:package:]: https://www.npmjs.com/package/@extra-iterable/is-equal
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/is-equal.min
 [:ledger:]: https://unpkg.com/@extra-iterable/is-equal/
+[:vhs:]: https://asciinema.org/a/331174

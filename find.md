@@ -31,3 +31,4 @@ iterable.find(x, v => v % 2 == 1);
 [:package:]: https://www.npmjs.com/package/@extra-iterable/find
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/find.min
 [:ledger:]: https://unpkg.com/@extra-iterable/find/
+[:vhs:]: https://asciinema.org/a/331146

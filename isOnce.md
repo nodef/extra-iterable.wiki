@@ -28,3 +28,4 @@ iterable.isOnce(x.values());
 [:package:]: https://www.npmjs.com/package/@extra-iterable/is-once
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/is-once.min
 [:ledger:]: https://unpkg.com/@extra-iterable/is-once/
+[:vhs:]: https://asciinema.org/a/331179

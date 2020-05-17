@@ -29,3 +29,4 @@ iterable.includes(x, -3);
 [:package:]: https://www.npmjs.com/package/@extra-iterable/includes
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/includes.min
 [:ledger:]: https://unpkg.com/@extra-iterable/includes/
+[:vhs:]: https://asciinema.org/a/331161

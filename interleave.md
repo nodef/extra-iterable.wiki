@@ -31,3 +31,4 @@ var y = [10, 20];
 [:package:]: https://www.npmjs.com/package/@extra-iterable/interleave
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/interleave.min
 [:ledger:]: https://unpkg.com/@extra-iterable/interleave/
+[:vhs:]: https://asciinema.org/a/331166

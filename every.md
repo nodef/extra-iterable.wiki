@@ -30,3 +30,4 @@ iterable.every(x, v => v > -10);
 [:package:]: https://www.npmjs.com/package/@extra-iterable/every
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/every.min
 [:ledger:]: https://unpkg.com/@extra-iterable/every/
+[:vhs:]: https://asciinema.org/a/331143
