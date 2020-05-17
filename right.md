@@ -31,5 +31,4 @@ var x = [1, 2, 3];
 [:running:]: https://npm.runkit.com/@extra-iterable/right
 [:package:]: https://www.npmjs.com/package/@extra-iterable/right
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/right.min
-[:vhs:]: https://asciinema.org/a/328775
 [:ledger:]: https://unpkg.com/@extra-iterable/right/

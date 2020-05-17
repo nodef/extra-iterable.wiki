@@ -26,5 +26,4 @@ iterable.iterator(new Set([1, 2]));
 [:running:]: https://npm.runkit.com/@extra-iterable/iterator
 [:package:]: https://www.npmjs.com/package/@extra-iterable/iterator
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/iterator.min
-[:vhs:]: https://asciinema.org/a/328753
 [:ledger:]: https://unpkg.com/@extra-iterable/iterator/

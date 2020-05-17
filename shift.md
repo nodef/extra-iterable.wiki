@@ -30,5 +30,4 @@ var x = [1, 2, 3, 4];
 [:running:]: https://npm.runkit.com/@extra-iterable/shift
 [:package:]: https://www.npmjs.com/package/@extra-iterable/shift
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/shift.min
-[:vhs:]: https://asciinema.org/a/328780
 [:ledger:]: https://unpkg.com/@extra-iterable/shift/

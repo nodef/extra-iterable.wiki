@@ -37,5 +37,4 @@ iterable.isDisjoint(x, [-2, -5], null, v => Math.abs(v));
 [:running:]: https://npm.runkit.com/@extra-iterable/is-disjoint
 [:package:]: https://www.npmjs.com/package/@extra-iterable/is-disjoint
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/is-disjoint.min
-[:vhs:]: https://asciinema.org/a/328733
 [:ledger:]: https://unpkg.com/@extra-iterable/is-disjoint/

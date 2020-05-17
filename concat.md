@@ -24,5 +24,4 @@ var y = [3, 4];
 [:running:]: https://npm.runkit.com/@extra-iterable/concat
 [:package:]: https://www.npmjs.com/package/@extra-iterable/concat
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/concat.min
-[:vhs:]: https://asciinema.org/a/328699
 [:ledger:]: https://unpkg.com/@extra-iterable/concat/

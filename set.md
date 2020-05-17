@@ -28,5 +28,4 @@ var x = [2, 4, 6, 8];
 [:running:]: https://npm.runkit.com/@extra-iterable/set
 [:package:]: https://www.npmjs.com/package/@extra-iterable/set
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/set.min
-[:vhs:]: https://asciinema.org/a/328779
 [:ledger:]: https://unpkg.com/@extra-iterable/set/

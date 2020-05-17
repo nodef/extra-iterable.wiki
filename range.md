@@ -32,5 +32,4 @@ iterable.range(x, null, v => Math.abs(v));
 [:running:]: https://npm.runkit.com/@extra-iterable/range
 [:package:]: https://www.npmjs.com/package/@extra-iterable/range
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/range.min
-[:vhs:]: https://asciinema.org/a/328771
 [:ledger:]: https://unpkg.com/@extra-iterable/range/

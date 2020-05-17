@@ -37,5 +37,4 @@ iterable.searchRight(x, 2, null, v => Math.abs(v));
 [:running:]: https://npm.runkit.com/@extra-iterable/search-right
 [:package:]: https://www.npmjs.com/package/@extra-iterable/search-right
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/search-right.min
-[:vhs:]: https://asciinema.org/a/328778
 [:ledger:]: https://unpkg.com/@extra-iterable/search-right/

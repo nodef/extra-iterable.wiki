@@ -28,7 +28,6 @@ var y = [10, 20];
 [interleave]: https://github.com/nodef/extra-iterable/wiki/interleave
 [intersperse]: https://github.com/nodef/extra-iterable/wiki/intersperse
 [:running:]: https://npm.runkit.com/@extra-iterable/interleave
-[:vhs:]: https://asciinema.org/a/328806
 [:package:]: https://www.npmjs.com/package/@extra-iterable/interleave
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/interleave.min
 [:ledger:]: https://unpkg.com/@extra-iterable/interleave/

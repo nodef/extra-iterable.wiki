@@ -27,5 +27,4 @@ iterable.isOnce(x.values());
 [:running:]: https://npm.runkit.com/@extra-iterable/is-once
 [:package:]: https://www.npmjs.com/package/@extra-iterable/is-once
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/is-once.min
-[:vhs:]: https://asciinema.org/a/328742
 [:ledger:]: https://unpkg.com/@extra-iterable/is-once/

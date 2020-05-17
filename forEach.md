@@ -28,5 +28,4 @@ iterable.forEach(x, v => console.log(v));
 [:running:]: https://npm.runkit.com/@extra-iterable/for-each
 [:package:]: https://www.npmjs.com/package/@extra-iterable/for-each
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/for-each.min
-[:vhs:]: https://asciinema.org/a/328719
 [:ledger:]: https://unpkg.com/@extra-iterable/for-each/

@@ -40,7 +40,6 @@ var y = [10, 20, 30];
 
 
 [:running:]: https://npm.runkit.com/@extra-iterable/cartesian-product
-[:vhs:]: https://asciinema.org/a/329728
 [:package:]: https://www.npmjs.com/package/@extra-iterable/cartesian-product
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/cartesian-product.min
 [:ledger:]: https://unpkg.com/@extra-iterable/cartesian-product/

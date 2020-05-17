@@ -28,5 +28,4 @@ iterable.isValue(x, 3, null, v => Math.abs(v));
 [:running:]: https://npm.runkit.com/@extra-iterable/is-value
 [:package:]: https://www.npmjs.com/package/@extra-iterable/is-value
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/is-value.min
-[:vhs:]: https://asciinema.org/a/328751
 [:ledger:]: https://unpkg.com/@extra-iterable/is-value/

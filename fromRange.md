@@ -18,7 +18,6 @@ const iterable = require('extra-iterable');
 ```
 
 [:running:]: https://npm.runkit.com/@extra-iterable/from-range
-[:vhs:]: https://asciinema.org/a/331094
 [:package:]: https://www.npmjs.com/package/@extra-iterable/from-range
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/from-range.min
 [:ledger:]: https://unpkg.com/@extra-iterable/from-range/

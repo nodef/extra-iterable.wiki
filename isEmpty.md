@@ -27,7 +27,6 @@ iterable.isEmpty(x);
 [isEmpty]: https://github.com/nodef/extra-iterable/wiki/isEmpty
 [size]: https://github.com/nodef/extra-iterable/wiki/size
 [:running:]: https://npm.runkit.com/@extra-iterable/is-empty
-[:vhs:]: https://asciinema.org/a/329840
 [:package:]: https://www.npmjs.com/package/@extra-iterable/is-empty
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/is-empty.min
 [:ledger:]: https://unpkg.com/@extra-iterable/is-empty/

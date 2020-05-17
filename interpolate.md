@@ -15,7 +15,6 @@ var x = [1, 2, 3];
 ```
 
 [:running:]: https://npm.runkit.com/@extra-iterable/interpolate
-[:vhs:]: https://asciinema.org/a/331096
 [:package:]: https://www.npmjs.com/package/@extra-iterable/interpolate
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/interpolate.min
 [:ledger:]: https://unpkg.com/@extra-iterable/interpolate/

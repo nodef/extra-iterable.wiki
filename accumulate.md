@@ -24,7 +24,6 @@ var x = [1, 2, 3, 4];
 - [itertools.accumulate: Python](https://docs.python.org/3/library/itertools.html#itertools.accumulate)
 
 [:running:]: https://npm.runkit.com/@extra-iterable/accumulate
-[:vhs:]: https://asciinema.org/a/329847
 [:package:]: https://www.npmjs.com/package/@extra-iterable/accumulate
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/accumulate.min
 [:ledger:]: https://unpkg.com/@extra-iterable/accumulate/

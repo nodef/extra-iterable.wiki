@@ -29,7 +29,6 @@ var x = [1, 2, 3, 4, 5];
 [takeWhile]: https://github.com/nodef/extra-iterable/wiki/takeWhile
 [drop]: https://github.com/nodef/extra-iterable/wiki/drop
 [:running:]: https://npm.runkit.com/@extra-iterable/take-while
-[:vhs:]: https://asciinema.org/a/329842
 [:package:]: https://www.npmjs.com/package/@extra-iterable/take-while
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/take-while.min
 [:ledger:]: https://unpkg.com/@extra-iterable/take-while/

@@ -38,5 +38,4 @@ iterable.isSuffix(x, [-3, -4], null, v => Math.abs(v));
 [:running:]: https://npm.runkit.com/@extra-iterable/is-suffix
 [:package:]: https://www.npmjs.com/package/@extra-iterable/is-suffix
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/is-suffix.min
-[:vhs:]: https://asciinema.org/a/328747
 [:ledger:]: https://unpkg.com/@extra-iterable/is-suffix/

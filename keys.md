@@ -24,5 +24,4 @@ var x = [1, 2, 3];
 [:running:]: https://npm.runkit.com/@extra-iterable/keys
 [:package:]: https://www.npmjs.com/package/@extra-iterable/keys
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/keys.min
-[:vhs:]: https://asciinema.org/a/328755
 [:ledger:]: https://unpkg.com/@extra-iterable/keys/

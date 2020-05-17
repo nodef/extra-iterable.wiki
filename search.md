@@ -38,5 +38,4 @@ iterable.search(x, 2, null, v => Math.abs(v));
 [:running:]: https://npm.runkit.com/@extra-iterable/search
 [:package:]: https://www.npmjs.com/package/@extra-iterable/search
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/search.min
-[:vhs:]: https://asciinema.org/a/328776
 [:ledger:]: https://unpkg.com/@extra-iterable/search/

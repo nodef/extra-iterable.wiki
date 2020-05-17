@@ -29,5 +29,4 @@ iterable.some(x, v => v < 0);
 [:running:]: https://npm.runkit.com/@extra-iterable/some
 [:package:]: https://www.npmjs.com/package/@extra-iterable/some
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/some.min
-[:vhs:]: https://asciinema.org/a/328783
 [:ledger:]: https://unpkg.com/@extra-iterable/some/

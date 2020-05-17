@@ -27,5 +27,4 @@ iterable.reduce(x, (acc, v) => acc+v, 100);
 [:running:]: https://npm.runkit.com/@extra-iterable/reduce
 [:package:]: https://www.npmjs.com/package/@extra-iterable/reduce
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/reduce.min
-[:vhs:]: https://asciinema.org/a/328773
 [:ledger:]: https://unpkg.com/@extra-iterable/reduce/

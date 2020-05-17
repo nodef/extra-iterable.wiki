@@ -24,5 +24,4 @@ iterable.join(x, ' : ');
 [:running:]: https://npm.runkit.com/@extra-iterable/join
 [:package:]: https://www.npmjs.com/package/@extra-iterable/join
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/join.min
-[:vhs:]: https://asciinema.org/a/328754
 [:ledger:]: https://unpkg.com/@extra-iterable/join/

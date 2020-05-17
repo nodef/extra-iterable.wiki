@@ -27,5 +27,4 @@ var y = iterable.many(x);
 [:running:]: https://npm.runkit.com/@extra-iterable/many
 [:package:]: https://www.npmjs.com/package/@extra-iterable/many
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/many.min
-[:vhs:]: https://asciinema.org/a/328759
 [:ledger:]: https://unpkg.com/@extra-iterable/many/

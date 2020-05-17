@@ -30,5 +30,4 @@ var x = [1, 2, 3, 4, 5];
 [:running:]: https://npm.runkit.com/@extra-iterable/splice
 [:package:]: https://www.npmjs.com/package/@extra-iterable/splice
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/splice.min
-[:vhs:]: https://asciinema.org/a/328784
 [:ledger:]: https://unpkg.com/@extra-iterable/splice/

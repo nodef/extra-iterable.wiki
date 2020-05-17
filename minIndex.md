@@ -26,7 +26,6 @@ iterable.minIndex(x, null, v => Math.abs(v));
 - [Math.min: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/min)
 
 [:running:]: https://npm.runkit.com/@extra-iterable/min-index
-[:vhs:]: https://asciinema.org/a/329743
 [:package:]: https://www.npmjs.com/package/@extra-iterable/min-index
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/min-index.min
 [:ledger:]: https://unpkg.com/@extra-iterable/min-index/

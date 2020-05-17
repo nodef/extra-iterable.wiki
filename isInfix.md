@@ -36,5 +36,4 @@ iterable.isInfix(x, [-2, -3], null, v => Math.abs(v));
 [:running:]: https://npm.runkit.com/@extra-iterable/is-infix
 [:package:]: https://www.npmjs.com/package/@extra-iterable/is-infix
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/is-infix.min
-[:vhs:]: https://asciinema.org/a/328736
 [:ledger:]: https://unpkg.com/@extra-iterable/is-infix/

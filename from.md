@@ -25,5 +25,4 @@ var xi = x[Symbol.iterator]();
 [:package:]: https://www.npmjs.com/package/@extra-iterable/from
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/from.min
 [isIterator]: https://github.com/nodef/extra-iterable/wiki/isIterator
-[:vhs:]: https://asciinema.org/a/328720
 [:ledger:]: https://unpkg.com/@extra-iterable/from/

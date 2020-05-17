@@ -28,7 +28,6 @@ iterable.partition(x, v => v % 2 == 1);
 [partition]: https://github.com/nodef/extra-iterable/wiki/partition
 [partitionAs]: https://github.com/nodef/extra-iterable/wiki/partitionAs
 [:running:]: https://npm.runkit.com/@extra-iterable/partition
-[:vhs:]: https://asciinema.org/a/331111
 [:package:]: https://www.npmjs.com/package/@extra-iterable/partition
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/partition.min
 [:ledger:]: https://unpkg.com/@extra-iterable/partition/

@@ -34,7 +34,6 @@ var y = [10, 20, 30];
 - [Data.List.intercalate: Haskell](http://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:intercalate)
 
 [:running:]: https://npm.runkit.com/@extra-iterable/intermix
-[:vhs:]: https://asciinema.org/a/331095
 [:package:]: https://www.npmjs.com/package/@extra-iterable/intermix
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/intermix.min
 [:ledger:]: https://unpkg.com/@extra-iterable/intermix/

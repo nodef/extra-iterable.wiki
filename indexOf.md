@@ -28,7 +28,6 @@ iterable.indexOf(x, 2, 2);
 [indexOf]: https://github.com/nodef/extra-iterable/wiki/indexOf
 [lastIndexOf]: https://github.com/nodef/extra-iterable/wiki/lastIndexOf
 [:running:]: https://npm.runkit.com/@extra-iterable/index-of
-[:vhs:]: https://asciinema.org/a/329776
 [:package:]: https://www.npmjs.com/package/@extra-iterable/index-of
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/index-of.min
 [:ledger:]: https://unpkg.com/@extra-iterable/index-of/

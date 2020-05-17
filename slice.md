@@ -29,4 +29,3 @@ var x = [1, 2, 3, 4, 5];
 [:package:]: https://www.npmjs.com/package/@extra-iterable/slice
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/slice.min
 [:ledger:]: https://unpkg.com/@extra-iterable/slice/
-[:vhs:]: https://asciinema.org/a/329587

@@ -28,5 +28,4 @@ iterable.includes(x, -3);
 [:running:]: https://npm.runkit.com/@extra-iterable/includes
 [:package:]: https://www.npmjs.com/package/@extra-iterable/includes
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/includes.min
-[:vhs:]: https://asciinema.org/a/328726
 [:ledger:]: https://unpkg.com/@extra-iterable/includes/

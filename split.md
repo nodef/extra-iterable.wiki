@@ -29,5 +29,4 @@ var x = [2, 4, 5, 6, 8];
 [:running:]: https://npm.runkit.com/@extra-iterable/split
 [:package:]: https://www.npmjs.com/package/@extra-iterable/split
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/split.min
-[:vhs:]: https://asciinema.org/a/328785
 [:ledger:]: https://unpkg.com/@extra-iterable/split/
