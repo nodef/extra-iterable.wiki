@@ -1,5 +1,5 @@
 Gets zero-based index. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Similar: [index], [indexRange], [length].
+> Similar: [index], [indexRange], [size], [isEmpty].
 
 ```javascript
 iterable.index(x, [i]);
@@ -27,7 +27,6 @@ iterable.index(x, -10);
 
 [index]: https://github.com/nodef/extra-iterable/wiki/index
 [indexRange]: https://github.com/nodef/extra-iterable/wiki/indexRange
-[length]: https://github.com/nodef/extra-iterable/wiki/length
 [:running:]: https://npm.runkit.com/@extra-iterable/index
 [:package:]: https://www.npmjs.com/package/@extra-iterable/index
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/index.min

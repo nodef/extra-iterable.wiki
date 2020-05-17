@@ -1,5 +1,6 @@
 Finds index of largest value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Alternatives: [compare], [map].
+> Alternatives: [max], [maxIndex].<br>
+> Similar: [min], [max], [range].
 
 ```javascript
 iterable.maxIndex(x, [fc], [fm]);
@@ -26,8 +27,6 @@ iterable.maxIndex(x, null, v => Math.abs(v));
 
 - [Math.max: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/max)
 
-[compare]: https://github.com/nodef/extra-iterable/wiki/maxIndex
-[map]: https://github.com/nodef/extra-iterable/wiki/maxIndexOn
 [:running:]: https://npm.runkit.com/@extra-iterable/max-index
 [:package:]: https://www.npmjs.com/package/@extra-iterable/max-index
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/max-index.min

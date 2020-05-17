@@ -1,5 +1,5 @@
 Gets index range of part of iterable. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Similar: [index], [indexRange], [length].
+> Similar: [index], [indexRange], [size], [isEmpty].
 
 ```javascript
 iterable.indexRange(x, [i], [I]);
@@ -29,7 +29,6 @@ iterable.indexRange(x, 1, -10);
 
 [index]: https://github.com/nodef/extra-iterable/wiki/index
 [indexRange]: https://github.com/nodef/extra-iterable/wiki/indexRange
-[length]: https://github.com/nodef/extra-iterable/wiki/length
 [:running:]: https://npm.runkit.com/@extra-iterable/index-range
 [:package:]: https://www.npmjs.com/package/@extra-iterable/index-range
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/index-range.min

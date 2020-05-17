@@ -1,5 +1,5 @@
 Checks is iterable is empty. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Similar: [isEmpty], [size].
+> Similar: [index], [indexRange], [size], [isEmpty].
 
 ```javascript
 iterable.isEmpty(x);

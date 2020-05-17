@@ -1,4 +1,6 @@
 Finds index of smallest value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+> Alternatives: [max], [maxIndex].<br>
+> Similar: [min], [max], [range].
 
 ```javascript
 iterable.minIndex(x, [fc], [fm]);

@@ -1,5 +1,5 @@
 Merges values from iterables. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Similar: [interleave], [intersperse].
+> Similar: [interleave], [intermix], [intersperse], [interpolate].
 
 ```javascript
 iterable.interleave(xs);

@@ -1,5 +1,6 @@
 Finds smallest and largest values. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Alternatives: [compare], [map].
+> Alternatives: [max], [maxIndex].<br>
+> Similar: [min], [max], [range].
 
 ```javascript
 iterable.range(x, [fc], [fm]);
@@ -27,8 +28,6 @@ iterable.range(x, null, v => Math.abs(v));
 
 - [range: MATLAB](https://www.mathworks.com/help/stats/range.html)
 
-[compare]: https://github.com/nodef/extra-iterable/wiki/range
-[map]: https://github.com/nodef/extra-iterable/wiki/rangeOn
 [:running:]: https://npm.runkit.com/@extra-iterable/range
 [:package:]: https://www.npmjs.com/package/@extra-iterable/range
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/range.min

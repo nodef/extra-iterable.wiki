@@ -1,5 +1,5 @@
 Counts the number of values. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Similar: [index], [indexRange], [size].
+> Similar: [index], [indexRange], [size], [isEmpty].
 
 ```javascript
 iterable.size(x, [i], [I]);
@@ -29,7 +29,6 @@ iterable.size(x, 1, 3);
 
 [index]: https://github.com/nodef/extra-iterable/wiki/index
 [indexRange]: https://github.com/nodef/extra-iterable/wiki/indexRange
-[length]: https://github.com/nodef/extra-iterable/wiki/length
 [size]: https://github.com/nodef/iterable/wiki/size
 [:running:]: https://npm.runkit.com/@extra-iterable/size
 [:package:]: https://www.npmjs.com/package/@extra-iterable/size
