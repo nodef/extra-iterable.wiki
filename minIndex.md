@@ -2,9 +2,10 @@ Finds index of smallest value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger
 > Alternatives: [compare], [map].
 
 ```javascript
-iterable.minIndex(x, [fn]);
+iterable.minIndex(x, [fc], [fm]);
 // x:  an iterable
-// fn: compare function (a, b)
+// fc: compare function (a, b)
+// fm: map function (v, i, x)
 ```
 
 ```javascript

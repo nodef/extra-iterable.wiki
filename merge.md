@@ -2,9 +2,10 @@ Merges values from sorted iterables. [:running:] [:vhs:] [:package:] [:moon:] [:
 > Similar: [product], [zip].
 
 ```javascript
-iterable.merge(xs, [fn]);
+iterable.merge(xs, [fc], [fm]);
 // xs: iterables
-// fn: compare function (a, b)
+// fc: compare function (a, b)
+// fm: map function (v, i, x)
 ```
 
 ```javascript

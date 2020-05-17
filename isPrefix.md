@@ -2,10 +2,11 @@ Checks if iterable starts with a prefix. [:running:] [:vhs:] [:package:] [:moon:
 > Alternatives: [compare], [map].
 
 ```javascript
-iterable.isPrefix(x, y, [fn]);
+iterable.isPrefix(x, y, [fc], [fm]);
 // x:  an iterable
 // y:  prefix?
-// fn: compare function (a, b)
+// fc: compare function (a, b)
+// fm: map function (v, i, x)
 ```
 
 ```javascript

@@ -1,8 +1,9 @@
 Gives values that cycle through an iterable. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 ```javascript
-iterable.cycle(x, [n]);
+iterable.cycle(x, [i], [n]);
 // x: an iterable
+// i: start index (0)
 // n: number of values (-1 => Inf)
 ```
 
@@ -29,3 +30,4 @@ var x = [1, 2, 3];
 [:package:]: https://www.npmjs.com/package/@extra-iterable/cycle
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/cycle.min
 [:ledger:]: https://unpkg.com/@extra-iterable/cycle/
+[:vhs:]: https://asciinema.org/a/331091

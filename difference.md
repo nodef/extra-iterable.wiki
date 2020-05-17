@@ -2,10 +2,11 @@ Gives values of an iterable not present in another. [:running:] [:vhs:] [:packag
 > Alternatives: [compare], [map].
 
 ```javascript
-iterable.difference(x, y, [fn]);
+iterable.difference(x, y, [fc], [fm]);
 // x:  an iterable
 // y:  another iterable
-// fn: compare function (a, b)
+// fc: compare function (a, b)
+// fm: map function (v, i, x)
 ```
 
 ```javascript

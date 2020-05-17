@@ -2,10 +2,11 @@ Checks if iterables have no value in common. [:running:] [:vhs:] [:package:] [:m
 > Alternatives: [compare], [map].
 
 ```javascript
-iterable.isDisjoint(x, y, [fn]);
+iterable.isDisjoint(x, y, [fc], [fm]);
 // x:  an iterable
 // y:  another iterable
-// fn: compare function (a, b)
+// fc: compare function (a, b)
+// fm: map function (v, i, x)
 ```
 
 ```javascript

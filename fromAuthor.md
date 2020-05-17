@@ -1,0 +1,10 @@
+Over-looking the Zephyr Transit Hub. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
+```javascript
+iterable.fromAuthor;
+```
+[:running:]: https://npm.runkit.com/@extra-iterable/from-author
+[:vhs:]: https://asciinema.org/a/331093
+[:package:]: https://www.npmjs.com/package/@extra-iterable/from-author
+[:moon:]: https://www.npmjs.com/package/@extra-iterable/from-author.min
+[:ledger:]: https://unpkg.com/@extra-iterable/from-author/

@@ -2,7 +2,7 @@ Checks if any value satisfies a test. [:running:] [:vhs:] [:package:] [:moon:] [
 > Similar: [some], [every].
 
 ```javascript
-iterable.some(x, fn, [ths]);
+iterable.some(x, [fn], [ths]);
 // x:   an iterable
 // fn:  test function (v, i ,x)
 // ths: this argument

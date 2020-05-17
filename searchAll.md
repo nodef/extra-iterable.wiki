@@ -2,10 +2,11 @@ Searches a value throughout. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [left], [right], [all].
 
 ```javascript
-iterable.searchAll(x, v, [fn]);
+iterable.searchAll(x, v, [fc], [fm]);
 // x:  an iterable
 // v:  search value
-// fn: compare function (a, b)
+// fc: compare function (a, b)
+// fm: map function (v, i, x)
 // --> indices of value
 ```
 

@@ -2,10 +2,11 @@ Checks if iterable has a value. [:running:] [:vhs:] [:package:] [:moon:] [:ledge
 > Alternatives: [compare], [map].
 
 ```javascript
-iterable.isValue(x, v, [fn]);
+iterable.isValue(x, v, [fc], [fm]);
 // x:  an iterable
 // v:  value?
-// fn: compare function (a, b)
+// fc: compare function (a, b)
+// fm: map function (v, i, x)
 ```
 
 ```javascript

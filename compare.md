@@ -1,10 +1,11 @@
 Compares two iterables. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 ```javascript
-iterable.compare(x, y, [fn]);
+iterable.compare(x, y, [fc], [fm]);
 // x:  an iterable
 // y:  another iterable
-// fn: compare function (a, b)
+// fc: compare function (a, b)
+// fm: map function (v, i, x)
 // --> x<y: -1, x=y: 0, x>y: 1
 ```
 

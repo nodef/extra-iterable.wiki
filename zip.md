@@ -1,12 +1,11 @@
 Combines values from iterables. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 ```javascript
-iterable.zip(xs, [vd], [fn], [ths], [ftill]);
-// xs:    iterables
-// vd:    default value
-// fn:    map function (vs, i, xs)
-// ths:   this argument
-// ftill: till function (os)
+iterable.zip(xs, [fm], [ft], [vd]);
+// xs: iterables
+// fm: map function (vs, i, xs)
+// ft: till function (dones)
+// vd: default value
 ```
 
 ```javascript

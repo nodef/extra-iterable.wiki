@@ -2,9 +2,10 @@ Finds smallest value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [compare], [map].
 
 ```javascript
-iterable.min(x, [fn]);
+iterable.min(x, [fc], [fm]);
 // x:  an iterable
-// fn: compare function (a, b)
+// fc: compare function (a, b)
+// fm: map function (v, i, x)
 ```
 
 ```javascript

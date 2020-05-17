@@ -2,10 +2,11 @@ Checks if iterable contains an infix. [:running:] [:vhs:] [:package:] [:moon:] [
 > Alternatives: [compare], [map].
 
 ```javascript
-iterable.isInfix(x, y, [fn]);
+iterable.isInfix(x, y, fc, [fm]);
 // x:  an iterable
 // y:  infix?
-// fn: compare function (a, b)
+// fc: compare function (a, b)
+// fm: map function (v, i, x)
 ```
 
 ```javascript

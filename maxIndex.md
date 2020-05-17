@@ -2,9 +2,10 @@ Finds index of largest value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:
 > Alternatives: [compare], [map].
 
 ```javascript
-iterable.maxIndex(x, [fn]);
+iterable.maxIndex(x, [fc], [fm]);
 // x:  an iterable
-// fn: compare function (a, b)
+// fc: compare function (a, b)
+// fm: map function (v, i, x)
 ```
 
 ```javascript

@@ -2,10 +2,11 @@ Checks if iterable has a subsequence. [:running:] [:vhs:] [:package:] [:moon:] [
 > Alternatives: [compare], [map].
 
 ```javascript
-iterable.isSubsequence(x, y, [fn]);
+iterable.isSubsequence(x, y, [fc], [fm]);
 // x:  an iterable
 // y:  subsequence?
-// fn: compare function (a, b)
+// fc: compare function (a, b)
+// fm: map function (v, i, x)
 ```
 
 ```javascript

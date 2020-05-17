@@ -2,10 +2,11 @@ Gives values present in any iterable. [:running:] [:vhs:] [:package:] [:moon:] [
 > Alternatives: [compare], [map].
 
 ```javascript
-iterable.union(x, y, [fn]);
+iterable.union(x, y, [fc], [fm]);
 // x:  an iterable
 // y:  another iterable
-// fn: compare function (a, b)
+// fc: compare function (a, b)
+// fm: map function (v, i, x)
 ```
 
 ```javascript

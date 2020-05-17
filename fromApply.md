@@ -1,0 +1,13 @@
+Generates iterable from function application. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
+```javascript
+iterable.fromApply(v, [fn], [n]);
+// v:  start value
+// fn: map function (v, i, x)
+// n:  number of values (-1 => Inf)
+```
+[:running:]: https://npm.runkit.com/@extra-iterable/from-apply
+[:vhs:]: https://asciinema.org/a/331092
+[:package:]: https://www.npmjs.com/package/@extra-iterable/from-apply
+[:moon:]: https://www.npmjs.com/package/@extra-iterable/from-apply.min
+[:ledger:]: https://unpkg.com/@extra-iterable/from-apply/

@@ -2,9 +2,10 @@ Checks if there are no duplicate values. [:running:] [:vhs:] [:package:] [:moon:
 > Alternatives: [compare], [map].
 
 ```javascript
-iterable.isUnique(x, [fn]);
+iterable.isUnique(x, [fc], [fm]);
 // x:  an iterable
-// fn: compare function (a, b)
+// fc: compare function (a, b)
+// fm: map function (v, i, x)
 ```
 
 ```javascript

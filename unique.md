@@ -2,9 +2,10 @@ Removes duplicate values. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [compare], [map].
 
 ```javascript
-iterable.unique(x, [fn]);
+iterable.unique(x, [fc], [fm]);
 // x:  an iterable
-// fn: compare function (a, b)
+// fc: compare function (a, b)
+// fm: map function (v, i, x)
 ```
 
 ```javascript

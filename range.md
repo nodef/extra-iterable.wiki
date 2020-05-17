@@ -2,9 +2,10 @@ Finds smallest and largest values. [:running:] [:vhs:] [:package:] [:moon:] [:le
 > Alternatives: [compare], [map].
 
 ```javascript
-iterable.range(x, [fn]);
+iterable.range(x, [fc], [fm]);
 // x:  an iterable
-// fn: compare function (a, b)
+// fc: compare function (a, b)
+// fm: map function (v, i, x)
 // --> [min, max]
 ```
 

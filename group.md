@@ -2,9 +2,10 @@ Keeps similar values together and in order. [:running:] [:vhs:] [:package:] [:mo
 > Alternatives: [compare], [map].
 
 ```javascript
-iterable.group(x, [fn]);
+iterable.group(x, [fc], [fm]);
 // x:  an iterable
-// fn: compare function (a, b)
+// fc: compare function (a, b)
+// fm: map function (v, i, x)
 ```
 
 ```javascript

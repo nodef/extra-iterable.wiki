@@ -1,12 +1,9 @@
-Places values of an iterable between another. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Merges values from iterables. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [interleave], [intersperse].
 
 ```javascript
-iterable.interleave(x, y, [m], [n]);
-// x: an iterable
-// y: another iterable
-// m: number of values from x (1)
-// n: number of values from y (1)
+iterable.interleave(xs);
+// xs: iterables
 ```
 
 ```javascript

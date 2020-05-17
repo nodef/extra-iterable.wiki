@@ -2,10 +2,11 @@ Searches a value from right. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [left], [right], [all].
 
 ```javascript
-iterable.searchRight(x, v, [fn]);
+iterable.searchRight(x, v, [fc], [fm]);
 // x:  an iterable
 // v:  search value
-// fn: compare function (a, b)
+// fc: compare function (a, b)
+// fm: map function (v, i, x)
 // --> index of value, -1 if not found
 ```
 
