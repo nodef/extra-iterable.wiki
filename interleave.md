@@ -32,3 +32,5 @@ var y = [10, 20];
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/interleave.min
 [:ledger:]: https://unpkg.com/@extra-iterable/interleave/
 [:vhs:]: https://asciinema.org/a/331166
+[intermix]: https://github.com/nodef/extra-iterable/wiki/intermix
+[interpolate]: https://github.com/nodef/extra-iterable/wiki/interpolate

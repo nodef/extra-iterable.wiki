@@ -31,3 +31,5 @@ iterable.isEmpty(x);
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/is-empty.min
 [:ledger:]: https://unpkg.com/@extra-iterable/is-empty/
 [:vhs:]: https://asciinema.org/a/331173
+[index]: https://github.com/nodef/extra-iterable/wiki/index
+[indexRange]: https://github.com/nodef/extra-iterable/wiki/indexRange

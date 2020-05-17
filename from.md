@@ -20,11 +20,13 @@ var xi = x[Symbol.iterator]();
 
 - [Symbol.iterator: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Symbol/iterator)
 
-[from]: https://github.com/nodef/extra-iterable/wiki/from
-[iterator]: https://github.com/nodef/extra-iterable/wiki/iterator
 [:running:]: https://npm.runkit.com/@extra-iterable/from
 [:package:]: https://www.npmjs.com/package/@extra-iterable/from
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/from.min
-[isIterator]: https://github.com/nodef/extra-iterable/wiki/isIterator
 [:ledger:]: https://unpkg.com/@extra-iterable/from/
 [:vhs:]: https://asciinema.org/a/331153
+[from]: https://github.com/nodef/extra-iterable/wiki/from
+[iterator]: https://github.com/nodef/extra-iterable/wiki/iterator
+[isIterator]: https://github.com/nodef/extra-iterable/wiki/isIterator
+[fromRange]: https://github.com/nodef/extra-iterable/wiki/fromRange
+[fromApply]: https://github.com/nodef/extra-iterable/wiki/fromApply
