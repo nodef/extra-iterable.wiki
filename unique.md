@@ -19,7 +19,6 @@ var x = [1, 2, 3, 4, -2, -3];
 [...iterable.unique(x, (a, b) => Math.abs(a) - Math.abs(b))];
 // [ 1, 2, 3, 4 ]
 
-var x = [1, 2, 3, 4, -2, -3];
 [...iterable.unique(x, null, v => Math.abs(v))];
 // [ 1, 2, 3, 4 ]
 ```

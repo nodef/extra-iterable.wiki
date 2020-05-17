@@ -10,12 +10,15 @@ iterable.chunk(x, [s], [n]);
 ```javascript
 const iterable = require('extra-iterable');
 
-var x = [1, 2, 3, 4, 5];
-[...iterable.chunk(x, 2)];
-// [ [ 1, 2 ], [ 3, 4 ], [ 5 ] ]
-
+var x = [1, 2, 3, 4, 5, 6, 7, 8];
 [...iterable.chunk(x, 3)];
-// [ [ 1, 2, 3 ], [ 4, 5 ] ]
+// [ [ 1, 2, 3 ], [ 4, 5, 6 ], [ 7, 8 ] ]
+
+[...iterable.chunk(x, 3, 2)];
+// [ [ 1, 2 ], [ 4, 5 ], [ 7, 8 ] ]
+
+[...iterable.chunk(x, 3, 4)];
+// [ [ 1, 2, 3, 4 ], [ 4, 5, 6, 7 ], [ 7, 8 ] ]
 ```
 
 ### references

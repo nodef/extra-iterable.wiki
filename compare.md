@@ -27,6 +27,9 @@ iterable.compare(x, y);
 
 iterable.compare(x, y, (a, b) => Math.abs(a) - Math.abs(b));
 // 0
+
+iterable.compare(x, y, null, v => Math.abs(v));
+// 0
 ```
 
 ### references

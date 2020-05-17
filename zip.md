@@ -20,7 +20,7 @@ var y = [4, 5];
 [...iterable.zip([x, y], ([a, b]) => a + b)];
 // [ 5, 7 ]
 
-[...iterable.zip([x, y]), null, iterable.some];
+[...iterable.zip([x, y], null, iterable.some)];
 // [ [ 1, 4 ], [ 2, 5 ] ] (shortest)
 
 [...iterable.zip([x, y], null, iterable.every, 0)];
