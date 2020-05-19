@@ -33,3 +33,6 @@ iterable.lastIndexOf(x, 2, 2);
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/last-index-of.min
 [:ledger:]: https://unpkg.com/@extra-iterable/last-index-of/
 [:vhs:]: https://asciinema.org/a/331189
+[search]: https://github.com/nodef/extra-iterable/wiki/search
+[isValue]: https://github.com/nodef/extra-iterable/wiki/isValue
+[includes]: https://github.com/nodef/extra-iterable/wiki/includes

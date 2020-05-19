@@ -27,3 +27,7 @@ iterable.includes(x, -3);
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/includes.min
 [:ledger:]: https://unpkg.com/@extra-iterable/includes/
 [:vhs:]: https://asciinema.org/a/331161
+[search]: https://github.com/nodef/extra-iterable/wiki/search
+[indexOf]: https://github.com/nodef/extra-iterable/wiki/indexOf
+[isValue]: https://github.com/nodef/extra-iterable/wiki/isValue
+[includes]: https://github.com/nodef/extra-iterable/wiki/includes

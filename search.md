@@ -37,3 +37,6 @@ iterable.search(x, 2, null, v => Math.abs(v));
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/search.min
 [:ledger:]: https://unpkg.com/@extra-iterable/search/
 [:vhs:]: https://asciinema.org/a/331210
+[search]: https://github.com/nodef/extra-iterable/wiki/search
+[searchRight]: https://github.com/nodef/extra-iterable/wiki/searchRight
+[searchAll]: https://github.com/nodef/extra-iterable/wiki/searchAll

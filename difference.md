@@ -40,3 +40,9 @@ var y = [-2, -4];
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/difference.min
 [:ledger:]: https://unpkg.com/@extra-iterable/difference/
 [:vhs:]: https://asciinema.org/a/331139
+[union]: https://github.com/nodef/extra-iterable/wiki/union
+[intersection]: https://github.com/nodef/extra-iterable/wiki/intersection
+[difference]: https://github.com/nodef/extra-iterable/wiki/difference
+[unique]: https://github.com/nodef/extra-iterable/wiki/unique
+[isUnique]: https://github.com/nodef/extra-iterable/wiki/isUnique
+[isDisjoint]: https://github.com/nodef/extra-iterable/wiki/isDisjoint

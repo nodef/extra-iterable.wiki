@@ -28,3 +28,6 @@ iterable.get(x, 3);
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/get.min
 [:ledger:]: https://unpkg.com/@extra-iterable/get/
 [:vhs:]: https://asciinema.org/a/331157
+[get]: https://github.com/nodef/extra-iterable/wiki/get
+[getAll]: https://github.com/nodef/extra-iterable/wiki/getAll
+[set]: https://github.com/nodef/extra-iterable/wiki/set

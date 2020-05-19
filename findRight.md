@@ -31,3 +31,6 @@ iterable.findRight(x, v => v % 2 == 1);
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/find-right.min
 [:ledger:]: https://unpkg.com/@extra-iterable/find-right/
 [:vhs:]: https://asciinema.org/a/331149
+[find]: https://github.com/nodef/extra-iterable/wiki/find
+[findRight]: https://github.com/nodef/extra-iterable/wiki/findRight
+[findIndex]: https://github.com/nodef/extra-iterable/wiki/findIndex

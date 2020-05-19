@@ -46,3 +46,5 @@ var y = [-2, -4, -8];
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/merge.min
 [:ledger:]: https://unpkg.com/@extra-iterable/merge/
 [:vhs:]: https://asciinema.org/a/331196
+[sort]: https://github.com/nodef/extra-iterable/wiki/sort
+[merge]: https://github.com/nodef/extra-iterable/wiki/merge

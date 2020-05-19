@@ -28,3 +28,5 @@ var x = [1, 2];
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/repeat.min
 [:ledger:]: https://unpkg.com/@extra-iterable/repeat/
 [:vhs:]: https://asciinema.org/a/331206
+[repeat]: https://github.com/nodef/extra-iterable/wiki/repeat
+[cycle]: https://github.com/nodef/extra-iterable/wiki/cycle

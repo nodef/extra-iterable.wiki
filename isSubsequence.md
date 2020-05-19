@@ -36,3 +36,7 @@ iterable.isSubsequence(x, [-2, -4], null, v => Math.abs(v));
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/is-subsequence.min
 [:ledger:]: https://unpkg.com/@extra-iterable/is-subsequence/
 [:vhs:]: https://asciinema.org/a/331181
+[isPrefix]: https://github.com/nodef/extra-iterable/wiki/isPrefix
+[isInfix]: https://github.com/nodef/extra-iterable/wiki/isInfix
+[isSuffix]: https://github.com/nodef/extra-iterable/wiki/isSuffix
+[isSubsequence]: https://github.com/nodef/extra-iterable/wiki/isSubsequence

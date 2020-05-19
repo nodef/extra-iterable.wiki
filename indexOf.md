@@ -31,3 +31,8 @@ iterable.indexOf(x, 2, 2);
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/index-of.min
 [:ledger:]: https://unpkg.com/@extra-iterable/index-of/
 [:vhs:]: https://asciinema.org/a/331163
+[indexOf]: https://github.com/nodef/extra-iterable/wiki/indexOf
+[lastIndexOf]: https://github.com/nodef/extra-iterable/wiki/lastIndexOf
+[search]: https://github.com/nodef/extra-iterable/wiki/search
+[isValue]: https://github.com/nodef/extra-iterable/wiki/isValue
+[includes]: https://github.com/nodef/extra-iterable/wiki/includes

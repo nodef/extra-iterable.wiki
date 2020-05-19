@@ -29,3 +29,6 @@ var x = [1, 2, 3, 4, 5];
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/drop.min
 [:ledger:]: https://unpkg.com/@extra-iterable/drop/
 [:vhs:]: https://asciinema.org/a/331140
+[drop]: https://github.com/nodef/extra-iterable/wiki/drop
+[dropWhile]: https://github.com/nodef/extra-iterable/wiki/dropWhile
+[take]: https://github.com/nodef/extra-iterable/wiki/take

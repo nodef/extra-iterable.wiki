@@ -38,3 +38,5 @@ var y = [10, 20, 30];
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/copy.min
 [:ledger:]: https://unpkg.com/@extra-iterable/copy/
 [:vhs:]: https://asciinema.org/a/331132
+[copy]: https://github.com/nodef/extra-iterable/wiki/copy
+[copyWithin]: https://github.com/nodef/extra-iterable/wiki/copyWithin

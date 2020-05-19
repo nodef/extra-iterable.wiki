@@ -36,3 +36,4 @@ iterable.minIndex(x, null, v => Math.abs(v));
 [maxIndex]: https://github.com/nodef/extra-iterable/wiki/maxIndex
 [min]: https://github.com/nodef/extra-iterable/wiki/min
 [range]: https://github.com/nodef/extra-iterable/wiki/range
+[minIndex]: https://github.com/nodef/extra-iterable/wiki/minIndex

@@ -38,3 +38,7 @@ iterable.isPrefix(x, [-1, -2], null, v => Math.abs(v));
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/is-prefix.min
 [:ledger:]: https://unpkg.com/@extra-iterable/is-prefix/
 [:vhs:]: https://asciinema.org/a/331180
+[isPrefix]: https://github.com/nodef/extra-iterable/wiki/isPrefix
+[isInfix]: https://github.com/nodef/extra-iterable/wiki/isInfix
+[isSuffix]: https://github.com/nodef/extra-iterable/wiki/isSuffix
+[isSubsequence]: https://github.com/nodef/extra-iterable/wiki/isSubsequence

@@ -36,3 +36,9 @@ var x = [1, 2, 3, 4, -2, -3];
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/unique.min
 [:ledger:]: https://unpkg.com/@extra-iterable/unique/
 [:vhs:]: https://asciinema.org/a/331225
+[union]: https://github.com/nodef/extra-iterable/wiki/union
+[intersection]: https://github.com/nodef/extra-iterable/wiki/intersection
+[difference]: https://github.com/nodef/extra-iterable/wiki/difference
+[unique]: https://github.com/nodef/extra-iterable/wiki/unique
+[isUnique]: https://github.com/nodef/extra-iterable/wiki/isUnique
+[isDisjoint]: https://github.com/nodef/extra-iterable/wiki/isDisjoint

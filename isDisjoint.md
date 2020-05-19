@@ -37,3 +37,9 @@ iterable.isDisjoint(x, [-2, -5], null, v => Math.abs(v));
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/is-disjoint.min
 [:ledger:]: https://unpkg.com/@extra-iterable/is-disjoint/
 [:vhs:]: https://asciinema.org/a/331172
+[union]: https://github.com/nodef/extra-iterable/wiki/union
+[intersection]: https://github.com/nodef/extra-iterable/wiki/intersection
+[difference]: https://github.com/nodef/extra-iterable/wiki/difference
+[unique]: https://github.com/nodef/extra-iterable/wiki/unique
+[isUnique]: https://github.com/nodef/extra-iterable/wiki/isUnique
+[isDisjoint]: https://github.com/nodef/extra-iterable/wiki/isDisjoint

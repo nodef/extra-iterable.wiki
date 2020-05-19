@@ -30,3 +30,6 @@ var x = [1, 2, 3, 4, 5];
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/find-indices.min
 [:ledger:]: https://unpkg.com/@extra-iterable/find-indices/
 [:vhs:]: https://asciinema.org/a/331148
+[findIndex]: https://github.com/nodef/extra-iterable/wiki/findIndex
+[findIndices]: https://github.com/nodef/extra-iterable/wiki/findIndices
+[find]: https://github.com/nodef/extra-iterable/wiki/find
