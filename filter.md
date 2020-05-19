@@ -29,8 +29,8 @@ var x = [1, 2, 3, 4, 5];
 [:package:]: https://www.npmjs.com/package/@extra-iterable/filter
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/filter.min
 [:ledger:]: https://unpkg.com/@extra-iterable/filter/
-[:vhs:]: https://asciinema.org/a/331145
 [map]: https://github.com/nodef/extra-iterable/wiki/map
 [filter]: https://github.com/nodef/extra-iterable/wiki/filter
 [reduce]: https://github.com/nodef/extra-iterable/wiki/reduce
 [accumulate]: https://github.com/nodef/extra-iterable/wiki/accumulate
+[:vhs:]: https://asciinema.org/a/331930

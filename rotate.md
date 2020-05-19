@@ -29,4 +29,4 @@ var x = [1, 2, 3, 4];
 [:package:]: https://www.npmjs.com/package/@extra-iterable/rotate
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/rotate.min
 [:ledger:]: https://unpkg.com/@extra-iterable/rotate/
-[:vhs:]: https://asciinema.org/a/331209
+[:vhs:]: https://asciinema.org/a/331994

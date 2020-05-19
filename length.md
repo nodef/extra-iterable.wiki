@@ -35,5 +35,5 @@ iterable.length(x, 1, 3);
 [:package:]: https://www.npmjs.com/package/@extra-iterable/length
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/length.min
 [:ledger:]: https://unpkg.com/@extra-iterable/length/
-[:vhs:]: https://asciinema.org/a/331191
 [isEmpty]: https://github.com/nodef/extra-iterable/wiki/isEmpty
+[:vhs:]: https://asciinema.org/a/331976

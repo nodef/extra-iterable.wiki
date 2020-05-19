@@ -30,6 +30,6 @@ var x = [[1, 2], [3, [4, [5]]]];
 [:package:]: https://www.npmjs.com/package/@extra-iterable/flat
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/flat.min
 [:ledger:]: https://unpkg.com/@extra-iterable/flat/
-[:vhs:]: https://asciinema.org/a/331150
 [flat]: https://github.com/nodef/extra-iterable/wiki/flat
 [flatMap]: https://github.com/nodef/extra-iterable/wiki/flatMap
+[:vhs:]: https://asciinema.org/a/331935

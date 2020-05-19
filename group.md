@@ -32,6 +32,6 @@ var x = [1, 2, 2, -2, -2, 4];
 [:package:]: https://www.npmjs.com/package/@extra-iterable/group
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/group.min
 [:ledger:]: https://unpkg.com/@extra-iterable/group/
-[:vhs:]: https://asciinema.org/a/331159
 [group]: https://github.com/nodef/extra-iterable/wiki/group
 [partition]: https://github.com/nodef/extra-iterable/wiki/partition
+[:vhs:]: https://asciinema.org/a/331944

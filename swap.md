@@ -28,4 +28,4 @@ var x = [1, 2, 3, 4];
 [:package:]: https://www.npmjs.com/package/@extra-iterable/swap
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/swap.min
 [:ledger:]: https://unpkg.com/@extra-iterable/swap/
-[:vhs:]: https://asciinema.org/a/331220
+[:vhs:]: https://asciinema.org/a/332005

@@ -28,4 +28,4 @@ iterable.isMany(x.values());
 [:package:]: https://www.npmjs.com/package/@extra-iterable/is-many
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/is-many.min
 [:ledger:]: https://unpkg.com/@extra-iterable/is-many/
-[:vhs:]: https://asciinema.org/a/331178
+[:vhs:]: https://asciinema.org/a/331963

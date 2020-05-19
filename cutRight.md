@@ -30,7 +30,7 @@ var x = [1, 2, 3, 4, 5];
 [:package:]: https://www.npmjs.com/package/@extra-iterable/cut-right
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/cut-right.min
 [:ledger:]: https://unpkg.com/@extra-iterable/cut-right/
-[:vhs:]: https://asciinema.org/a/331137
 [cut]: https://github.com/nodef/extra-iterable/wiki/cut
 [cutRight]: https://github.com/nodef/extra-iterable/wiki/cutRight
 [split]: https://github.com/nodef/extra-iterable/wiki/split
+[:vhs:]: https://asciinema.org/a/331922

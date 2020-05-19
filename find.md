@@ -29,7 +29,7 @@ iterable.find(x, v => v % 2 == 1);
 [:package:]: https://www.npmjs.com/package/@extra-iterable/find
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/find.min
 [:ledger:]: https://unpkg.com/@extra-iterable/find/
-[:vhs:]: https://asciinema.org/a/331146
 [find]: https://github.com/nodef/extra-iterable/wiki/find
 [findRight]: https://github.com/nodef/extra-iterable/wiki/findRight
 [findIndex]: https://github.com/nodef/extra-iterable/wiki/findIndex
+[:vhs:]: https://asciinema.org/a/331931

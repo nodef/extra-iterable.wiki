@@ -32,4 +32,4 @@ iterable.is(1);
 [:package:]: https://www.npmjs.com/package/@extra-iterable/is
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/is.min
 [:ledger:]: https://unpkg.com/@extra-iterable/is/
-[:vhs:]: https://asciinema.org/a/331171
+[:vhs:]: https://asciinema.org/a/331956

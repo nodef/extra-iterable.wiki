@@ -32,5 +32,5 @@ iterable.partition(x, v => v % 2 == 1);
 [:package:]: https://www.npmjs.com/package/@extra-iterable/partition
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/partition.min
 [:ledger:]: https://unpkg.com/@extra-iterable/partition/
-[:vhs:]: https://asciinema.org/a/331200
 [group]: https://github.com/nodef/extra-iterable/wiki/group
+[:vhs:]: https://asciinema.org/a/331985

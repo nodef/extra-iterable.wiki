@@ -28,4 +28,4 @@ iterable.head([]);
 [:package:]: https://www.npmjs.com/package/@extra-iterable/head
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/head.min
 [:ledger:]: https://unpkg.com/@extra-iterable/head/
-[:vhs:]: https://asciinema.org/a/331160
+[:vhs:]: https://asciinema.org/a/331945

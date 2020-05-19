@@ -23,4 +23,4 @@ var x = [1, 2, 3, 4];
 [:package:]: https://www.npmjs.com/package/@extra-iterable/reverse
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/reverse.min
 [:ledger:]: https://unpkg.com/@extra-iterable/reverse/
-[:vhs:]: https://asciinema.org/a/331207
+[:vhs:]: https://asciinema.org/a/331992

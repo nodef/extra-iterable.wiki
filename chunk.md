@@ -38,4 +38,4 @@ var x = [1, 2, 3, 4, 5, 6, 7, 8];
 [:package:]: https://www.npmjs.com/package/@extra-iterable/chunk
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/chunk.min
 [:ledger:]: https://unpkg.com/@extra-iterable/chunk/
-[:vhs:]: https://asciinema.org/a/331129
+[:vhs:]: https://asciinema.org/a/331914

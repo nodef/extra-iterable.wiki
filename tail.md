@@ -31,4 +31,4 @@ var x = [1];
 [:package:]: https://www.npmjs.com/package/@extra-iterable/tail
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/tail.min
 [:ledger:]: https://unpkg.com/@extra-iterable/tail/
-[:vhs:]: https://asciinema.org/a/331221
+[:vhs:]: https://asciinema.org/a/332006

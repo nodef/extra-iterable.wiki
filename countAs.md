@@ -34,4 +34,4 @@ iterable.countAs(x, v => v % 2);
 [:ledger:]: https://unpkg.com/@extra-iterable/count-as/
 [count]: https://github.com/nodef/extra-iterable/wiki/count
 [countAs]: https://github.com/nodef/extra-iterable/wiki/countAs
-[:vhs:]: https://asciinema.org/a/331135
+[:vhs:]: https://asciinema.org/a/331920

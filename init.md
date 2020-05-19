@@ -28,4 +28,4 @@ const iterable = require('extra-iterable');
 [:package:]: https://www.npmjs.com/package/@extra-iterable/init
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/init.min
 [:ledger:]: https://unpkg.com/@extra-iterable/init/
-[:vhs:]: https://asciinema.org/a/331165
+[:vhs:]: https://asciinema.org/a/331950

@@ -19,8 +19,8 @@ var x = [1, 2, 3];
 [:package:]: https://www.npmjs.com/package/@extra-iterable/interpolate
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/interpolate.min
 [:ledger:]: https://unpkg.com/@extra-iterable/interpolate/
-[:vhs:]: https://asciinema.org/a/331168
 [interleave]: https://github.com/nodef/extra-iterable/wiki/interleave
 [intermix]: https://github.com/nodef/extra-iterable/wiki/intermix
 [intersperse]: https://github.com/nodef/extra-iterable/wiki/intersperse
 [interpolate]: https://github.com/nodef/extra-iterable/wiki/interpolate
+[:vhs:]: https://asciinema.org/a/331953

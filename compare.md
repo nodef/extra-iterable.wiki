@@ -43,6 +43,6 @@ iterable.compare(x, y, null, v => Math.abs(v));
 [:package:]: https://www.npmjs.com/package/@extra-iterable/compare
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/compare.min
 [:ledger:]: https://unpkg.com/@extra-iterable/compare/
-[:vhs:]: https://asciinema.org/a/331130
 [compare]: https://github.com/nodef/extra-iterable/wiki/compare
 [isEqual]: https://github.com/nodef/extra-iterable/wiki/isEqual
+[:vhs:]: https://asciinema.org/a/331915

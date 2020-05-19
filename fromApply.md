@@ -26,7 +26,7 @@ const iterable = require('extra-iterable');
 [:package:]: https://www.npmjs.com/package/@extra-iterable/from-apply
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/from-apply.min
 [:ledger:]: https://unpkg.com/@extra-iterable/from-apply/
-[:vhs:]: https://asciinema.org/a/331154
 [from]: https://github.com/nodef/extra-iterable/wiki/from
 [fromRange]: https://github.com/nodef/extra-iterable/wiki/fromRange
 [fromApply]: https://github.com/nodef/extra-iterable/wiki/fromApply
+[:vhs:]: https://asciinema.org/a/331939

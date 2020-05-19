@@ -35,7 +35,7 @@ var x = [1, 2, 3, -2, 5];
 [:package:]: https://www.npmjs.com/package/@extra-iterable/search-all
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/search-all.min
 [:ledger:]: https://unpkg.com/@extra-iterable/search-all/
-[:vhs:]: https://asciinema.org/a/331211
 [search]: https://github.com/nodef/extra-iterable/wiki/search
 [searchRight]: https://github.com/nodef/extra-iterable/wiki/searchRight
 [searchAll]: https://github.com/nodef/extra-iterable/wiki/searchAll
+[:vhs:]: https://asciinema.org/a/331996

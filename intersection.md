@@ -35,10 +35,10 @@ var y = [-2, -3, -5];
 [:package:]: https://www.npmjs.com/package/@extra-iterable/intersection
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/intersection.min
 [:ledger:]: https://unpkg.com/@extra-iterable/intersection/
-[:vhs:]: https://asciinema.org/a/331169
 [union]: https://github.com/nodef/extra-iterable/wiki/union
 [intersection]: https://github.com/nodef/extra-iterable/wiki/intersection
 [difference]: https://github.com/nodef/extra-iterable/wiki/difference
 [unique]: https://github.com/nodef/extra-iterable/wiki/unique
 [isUnique]: https://github.com/nodef/extra-iterable/wiki/isUnique
 [isDisjoint]: https://github.com/nodef/extra-iterable/wiki/isDisjoint
+[:vhs:]: https://asciinema.org/a/331954

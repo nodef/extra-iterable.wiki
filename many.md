@@ -28,4 +28,4 @@ var y = iterable.many(x);
 [:package:]: https://www.npmjs.com/package/@extra-iterable/many
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/many.min
 [:ledger:]: https://unpkg.com/@extra-iterable/many/
-[:vhs:]: https://asciinema.org/a/331192
+[:vhs:]: https://asciinema.org/a/331977

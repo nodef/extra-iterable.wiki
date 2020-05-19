@@ -28,4 +28,4 @@ iterable.last([]);
 [:package:]: https://www.npmjs.com/package/@extra-iterable/last
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/last.min
 [:ledger:]: https://unpkg.com/@extra-iterable/last/
-[:vhs:]: https://asciinema.org/a/331188
+[:vhs:]: https://asciinema.org/a/331973

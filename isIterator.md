@@ -36,4 +36,4 @@ iterable.isIterator(x.values());
 [:package:]: https://www.npmjs.com/package/@extra-iterable/is-iterator
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/is-iterator.min
 [:ledger:]: https://unpkg.com/@extra-iterable/is-iterator/
-[:vhs:]: https://asciinema.org/a/331176
+[:vhs:]: https://asciinema.org/a/331961

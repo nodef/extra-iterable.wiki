@@ -4,7 +4,7 @@ Converts iterator to iterable. [:running:] [:vhs:] [:package:] [:moon:] [:ledger
 
 ```javascript
 iterable.from(x);
-// x: an iterator
+// x: an iterable/iterator
 ```
 
 ```javascript
@@ -24,9 +24,9 @@ var xi = x[Symbol.iterator]();
 [:package:]: https://www.npmjs.com/package/@extra-iterable/from
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/from.min
 [:ledger:]: https://unpkg.com/@extra-iterable/from/
-[:vhs:]: https://asciinema.org/a/331153
 [from]: https://github.com/nodef/extra-iterable/wiki/from
 [iterator]: https://github.com/nodef/extra-iterable/wiki/iterator
 [isIterator]: https://github.com/nodef/extra-iterable/wiki/isIterator
 [fromRange]: https://github.com/nodef/extra-iterable/wiki/fromRange
 [fromApply]: https://github.com/nodef/extra-iterable/wiki/fromApply
+[:vhs:]: https://asciinema.org/a/331938

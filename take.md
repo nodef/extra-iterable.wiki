@@ -31,4 +31,4 @@ var x = [1, 2, 3, 4, 5];
 [:package:]: https://www.npmjs.com/package/@extra-iterable/take
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/take.min
 [:ledger:]: https://unpkg.com/@extra-iterable/take/
-[:vhs:]: https://asciinema.org/a/331222
+[:vhs:]: https://asciinema.org/a/332007
