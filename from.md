@@ -1,5 +1,5 @@
 Converts iterator to iterable. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Alternatives: [from], [fromRange], [fromApply].
+> Alternatives: [from], [fromRange], [fromApply].<br>
 > Similar: [isIterator], [iterator], [from].
 
 ```javascript
