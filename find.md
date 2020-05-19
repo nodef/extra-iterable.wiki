@@ -13,10 +13,10 @@ const iterable = require('extra-iterable');
 
 var x = [1, 2, 3, 4, 5];
 iterable.find(x, v => v % 2 == 0);
-// 2              ^
+// 2        ^
 
 iterable.find(x, v => v % 2 == 1);
-// 1                 ^
+// 1     ^
 ```
 
 ### references
