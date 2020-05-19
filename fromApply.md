@@ -11,12 +11,16 @@ iterable.fromApply(v, [fn], [n]);
 ```javascript
 const iterable = require('extra-iterable');
 
-[...iterable.fromApply(2, v => v+2, 4)];
+[...iterable.fromApply(v => v+2, 2, 4)];
 // [ 2, 4, 6, 8 ]
 
-[...iterable.fromApply(2, v => v*2, 4)];
+[...iterable.fromApply(v => v*2, 2, 4)];
 // [ 2, 4, 8, 16 ]
 ```
+
+### references
+
+- [Data.List.iterate: Haskell](https://hackage.haskell.org/package/base-4.14.0.0/docs/Data-List.html#v:iterate)
 
 [:running:]: https://npm.runkit.com/@extra-iterable/from-apply
 [:package:]: https://www.npmjs.com/package/@extra-iterable/from-apply
