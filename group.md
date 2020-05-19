@@ -1,5 +1,4 @@
 Keeps similar values together and in order. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Alternatives: [compare], [map].
 
 ```javascript
 iterable.group(x, [fc], [fm]);
@@ -28,8 +27,6 @@ var x = [1, 2, 2, -2, -2, 4];
 - [List-Extra.group: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#group)
 - [List-Extra.groupWhile: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#groupWhile)
 
-[compare]: https://github.com/nodef/extra-iterable/wiki/group
-[map]: https://github.com/nodef/extra-iterable/wiki/groupOn
 [:running:]: https://npm.runkit.com/@extra-iterable/group
 [:package:]: https://www.npmjs.com/package/@extra-iterable/group
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/group.min

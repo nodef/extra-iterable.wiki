@@ -1,5 +1,4 @@
 Checks if iterable contains an infix. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Alternatives: [compare], [map].
 
 ```javascript
 iterable.isInfix(x, y, fc, [fm]);
@@ -31,8 +30,6 @@ iterable.isInfix(x, [-2, -3], null, v => Math.abs(v));
 - [Data.List.isInfixOf: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:isInfixOf)
 - [List-Extra.isInfixOf: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#isInfixOf)
 
-[compare]: https://github.com/nodef/extra-iterable/wiki/isInfix
-[map]: https://github.com/nodef/extra-iterable/wiki/isInfixOn
 [:running:]: https://npm.runkit.com/@extra-iterable/is-infix
 [:package:]: https://www.npmjs.com/package/@extra-iterable/is-infix
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/is-infix.min

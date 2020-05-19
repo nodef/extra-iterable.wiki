@@ -1,5 +1,4 @@
 Gives values present in both iterables. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Alternatives: [compare], [map].
 
 ```javascript
 iterable.intersection(x, y, [fc], [fm]);
@@ -14,13 +13,15 @@ iterable.intersection(x, y, [fc], [fm]);
 const iterable = require('extra-iterable');
 
 var x = [1, 2, 3, 4];
-[...iterable.intersection(x, [2, 3, 5])];
+var y = [2, 3, 5];
+[...iterable.intersection(x, y)];
 // [ 2, 3 ]
 
-[...iterable.intersection(x, [-2, -3, -5], (a, b) => Math.abs(a) - Math.abs(b))];
+var y = [-2, -3, -5];
+[...iterable.intersection(x, y, (a, b) => Math.abs(a) - Math.abs(b))];
 // [ 2, 3 ]
 
-[...iterable.intersection(x, [-2, -3, -5], null, v => Math.abs(v))];
+[...iterable.intersection(x, y, null, v => Math.abs(v))];
 // [ 2, 3 ]
 ```
 
@@ -29,8 +30,6 @@ var x = [1, 2, 3, 4];
 - [Data.Set.intersection: Haskell](http://hackage.haskell.org/package/containers-0.6.2.1/docs/Data-Set.html#v:intersection)
 - [Set.intersection: Python](https://www.programiz.com/python-programming/methods/set/intersection)
 
-[compare]: https://github.com/nodef/extra-iterable/wiki/intersection
-[map]: https://github.com/nodef/extra-iterable/wiki/intersectionOn
 [:running:]: https://npm.runkit.com/@extra-iterable/intersection
 [:package:]: https://www.npmjs.com/package/@extra-iterable/intersection
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/intersection.min

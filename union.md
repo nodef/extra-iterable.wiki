@@ -1,5 +1,4 @@
 Gives values present in any iterable. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Alternatives: [compare], [map].
 
 ```javascript
 iterable.union(x, y, [fc], [fm]);
@@ -32,8 +31,6 @@ var y = [-2, -3, -5];
 - [_.union: lodash](https://lodash.com/docs/4.17.15#union)
 - [Set.union: Python](https://www.programiz.com/python-programming/methods/set/union)
 
-[compare]: https://github.com/nodef/extra-iterable/wiki/union
-[map]: https://github.com/nodef/extra-iterable/wiki/unionOn
 [:running:]: https://npm.runkit.com/@extra-iterable/union
 [:package:]: https://www.npmjs.com/package/@extra-iterable/union
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/union.min

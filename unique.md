@@ -30,8 +30,6 @@ var x = [1, 2, 3, 4, -2, -3];
 - [List-Extra.uniqueBy: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#uniqueBy)
 - [_.uniq: lodash](https://lodash.com/docs/4.17.15#uniq)
 
-[compare]: https://github.com/nodef/extra-iterable/wiki/unique
-[map]: https://github.com/nodef/extra-iterable/wiki/uniqueOn
 [:running:]: https://npm.runkit.com/@extra-iterable/unique
 [:package:]: https://www.npmjs.com/package/@extra-iterable/unique
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/unique.min

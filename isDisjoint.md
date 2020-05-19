@@ -1,5 +1,4 @@
 Checks if iterables have no value in common. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Alternatives: [compare], [map].
 
 ```javascript
 iterable.isDisjoint(x, y, [fc], [fm]);
@@ -32,8 +31,6 @@ iterable.isDisjoint(x, [-2, -5], null, v => Math.abs(v));
 - [Data.Set.disjoint: Haskell](http://hackage.haskell.org/package/containers-0.6.2.1/docs/Data-Set.html#v:disjoint)
 - [Set.isdisjoint: Python](https://www.programiz.com/python-programming/methods/set/isdisjoint)
 
-[compare]: https://github.com/nodef/extra-iterable/wiki/isDisjoint
-[map]: https://github.com/nodef/extra-iterable/wiki/isDisjointOn
 [:running:]: https://npm.runkit.com/@extra-iterable/is-disjoint
 [:package:]: https://www.npmjs.com/package/@extra-iterable/is-disjoint
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/is-disjoint.min

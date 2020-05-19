@@ -38,7 +38,6 @@ var y = [10, 20, 30];
 - [cartesian-product: @izaakschroeder](https://www.npmjs.com/package/cartesian-product)
 - [cartesian: @alexindigo](https://www.npmjs.com/package/cartesian)
 
-
 [:running:]: https://npm.runkit.com/@extra-iterable/cartesian-product
 [:package:]: https://www.npmjs.com/package/@extra-iterable/cartesian-product
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/cartesian-product.min

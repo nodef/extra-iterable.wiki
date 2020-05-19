@@ -1,5 +1,4 @@
 Checks if iterable has a value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Alternatives: [compare], [map].
 
 ```javascript
 iterable.isValue(x, v, [fc], [fm]);
@@ -23,8 +22,6 @@ iterable.isValue(x, 3, null, v => Math.abs(v));
 // true
 ```
 
-[compare]: https://github.com/nodef/extra-iterable/wiki/isValue
-[map]: https://github.com/nodef/extra-iterable/wiki/isValueOn
 [:running:]: https://npm.runkit.com/@extra-iterable/is-value
 [:package:]: https://www.npmjs.com/package/@extra-iterable/is-value
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/is-value.min

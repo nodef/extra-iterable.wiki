@@ -1,5 +1,4 @@
 Checks if iterable ends with a suffix. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Alternatives: [compare], [map].
 
 ```javascript
 iterable.isSuffix(x, y, fc, [fm]);
@@ -33,8 +32,6 @@ iterable.isSuffix(x, [-3, -4], null, v => Math.abs(v));
 - [String.prototype.endsWith: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/endsWith)
 - [ends-with: @jonschlinkert](https://www.npmjs.com/package/ends-with)
 
-[compare]: https://github.com/nodef/extra-iterable/wiki/isSuffix
-[map]: https://github.com/nodef/extra-iterable/wiki/isSuffixOn
 [:running:]: https://npm.runkit.com/@extra-iterable/is-suffix
 [:package:]: https://www.npmjs.com/package/@extra-iterable/is-suffix
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/is-suffix.min

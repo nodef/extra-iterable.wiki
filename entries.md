@@ -9,9 +9,9 @@ iterable.entries(x);
 ```javascript
 const iterable = require('extra-iterable');
 
-var x = [1, 2, 3];
+var x = ['A', 'B', 'C'];
 [...iterable.entries(x)];
-// [ [ 0, 1 ], [ 1, 2 ], [ 2, 3 ] ]
+// [ [ 0, 'A' ], [ 1, 'B' ], [ 2, 'C' ] ]
 ```
 
 ### references
