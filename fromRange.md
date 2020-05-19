@@ -11,10 +11,10 @@ iterable.fromRange(v, [s], [V]);
 ```javascript
 const iterable = require('extra-iterable');
 
-[...iterable.fromRange(0, 1, 4)];
+[...iterable.fromRange(0, 4)];
 // [ 0, 1, 2, 3 ]
 
-[...iterable.fromRange(0, 2, 8)];
+[...iterable.fromRange(0, 8, 2)];
 // [ 0, 2, 4, 6 ]
 ```
 
