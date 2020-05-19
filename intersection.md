@@ -1,4 +1,5 @@
 Gives values present in both iterables. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+> Similar: [union], [intersection], [difference], [unique], [isUnique], [isDisjoint].
 
 ```javascript
 iterable.intersection(x, y, [fc], [fm]);

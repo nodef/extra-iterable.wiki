@@ -1,5 +1,5 @@
 Finds index of smallest value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Alternatives: [max], [maxIndex].<br>
+> Alternatives: [min], [minIndex].<br>
 > Similar: [min], [max], [range].
 
 ```javascript

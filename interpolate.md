@@ -1,5 +1,5 @@
 Estimates new values between existing ones. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Similar: [interleave], [intermix], [intersperse], [interpolate].
+> Similar: [interleave], [intermix], [interpolate], [intersperse].
 
 ```javascript
 iterable.interpolate(x, fn);

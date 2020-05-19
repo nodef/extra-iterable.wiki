@@ -1,5 +1,5 @@
 Copies part of iterable to another. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Similar: [within], [another].
+> Similar: [copy], [copyWithin].
 
 ```javascript
 iterable.copy(x, y, [j], [i], [I]);
@@ -33,8 +33,6 @@ var y = [10, 20, 30];
 - [Array.prototype.copyWithin: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/copyWithin)
 - [Collections.copy: Java](https://docs.oracle.com/javase/7/docs/api/java/util/Collections.html#copy(java.util.List,%20java.util.List))
 
-[within]: https://github.com/nodef/extra-iterable/wiki/copyWithin
-[another]: https://github.com/nodef/extra-iterable/wiki/copy
 [:running:]: https://npm.runkit.com/@extra-iterable/copy
 [:package:]: https://www.npmjs.com/package/@extra-iterable/copy
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/copy.min

@@ -1,4 +1,5 @@
 Keeps the values which pass a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+> Similar: [map], [filter], [reduce], [accumulate].
 
 ```javascript
 iterable.filter(x, fn, [ths]);

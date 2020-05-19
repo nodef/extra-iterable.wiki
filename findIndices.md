@@ -1,5 +1,6 @@
 Finds indices of values passing a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Alternatives: [left], [all].
+> Alternatives: [findIndex], [findIndices].<br>
+> Similar: [find], [findIndex].
 
 ```javascript
 iterable.findIndices(x, fn, [ths]);
@@ -24,8 +25,6 @@ var x = [1, 2, 3, 4, 5];
 - [Data.List.findIndices: Haskell](http://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:findIndices)
 - [List-Extra.findIndices: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#findIndices)
 
-[left]: https://github.com/nodef/extra-iterable/wiki/findIndex
-[all]: https://github.com/nodef/extra-iterable/wiki/findIndices
 [:running:]: https://npm.runkit.com/@extra-iterable/find-indices
 [:package:]: https://www.npmjs.com/package/@extra-iterable/find-indices
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/find-indices.min

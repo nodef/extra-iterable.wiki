@@ -1,5 +1,5 @@
 Checks if iterable has a value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Similar: [keys], [values], [entries].
+> Similar: [search], [indexOf], [isValue], [includes].
 
 ```javascript
 iterable.includes(x, v);
@@ -22,9 +22,6 @@ iterable.includes(x, -3);
 
 - [Array.prototype.includes: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/includes)
 
-[keys]: https://github.com/nodef/extra-iterable/wiki/keys
-[values]: https://github.com/nodef/extra-iterable/wiki/values
-[entries]: https://github.com/nodef/extra-iterable/wiki/entries
 [:running:]: https://npm.runkit.com/@extra-iterable/includes
 [:package:]: https://www.npmjs.com/package/@extra-iterable/includes
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/includes.min

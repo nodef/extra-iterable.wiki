@@ -1,5 +1,6 @@
 Gets values at indices. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Alternatives: [one], [all].
+> Alternatives: [get], [getAll].<br>
+> Similar: [get], [set].
 
 ```javascript
 iterable.getAll(x, is);
@@ -22,8 +23,6 @@ var x = [2, 4, 6, 8];
 
 - [iterableList.get: Java](https://docs.oracle.com/javase/7/docs/api/java/util/iterableList.html#get(int))
 
-[one]: https://github.com/nodef/extra-iterable/wiki/get
-[all]: https://github.com/nodef/extra-iterable/wiki/getAll
 [:running:]: https://npm.runkit.com/@extra-iterable/get-all
 [:package:]: https://www.npmjs.com/package/@extra-iterable/get-all
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/get-all.min

@@ -1,5 +1,5 @@
 Searches a value throughout. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Alternatives: [left], [right], [all].
+> Alternatives: [search], [searchRight], [searchAll].
 
 ```javascript
 iterable.searchAll(x, v, [fc], [fm]);
@@ -31,9 +31,6 @@ var x = [1, 2, 3, -2, 5];
 - [iterable-binsearch: @krisselden](https://www.npmjs.com/package/iterable-binsearch)
 - [binarysearch: @soldair](https://www.npmjs.com/package/binarysearch)
 
-[left]: https://github.com/nodef/extra-iterable/wiki/search
-[right]: https://github.com/nodef/extra-iterable/wiki/searchRight
-[all]: https://github.com/nodef/extra-iterable/wiki/searchAll
 [:running:]: https://npm.runkit.com/@extra-iterable/search-all
 [:package:]: https://www.npmjs.com/package/@extra-iterable/search-all
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/search-all.min

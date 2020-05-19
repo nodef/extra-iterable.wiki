@@ -1,4 +1,5 @@
 Repeats an iterable given times. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+> Similar: [repeat], [cycle].
 
 ```javascript
 iterable.repeat(x, [n]);

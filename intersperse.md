@@ -1,5 +1,5 @@
 Places a separator between every value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Similar: [interleave], [intermix], [intersperse], [interpolate].
+> Similar: [interleave], [intermix], [interpolate], [intersperse].
 
 ```javascript
 iterable.intersperse(x, v);

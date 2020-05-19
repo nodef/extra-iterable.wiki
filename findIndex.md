@@ -1,5 +1,6 @@
 Finds index of first value passing a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Alternatives: [left], [all].
+> Alternatives: [findIndex], [findIndices].<br>
+> Similar: [find], [findIndex].
 
 ```javascript
 iterable.findIndex(x, fn, [ths]);
@@ -25,8 +26,6 @@ iterable.findIndex(x, v => v % 2 == 1);
 - [Data.List.findIndex: Haskell](http://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:findIndex)
 - [List-Extra.findIndex: elm](hhttps://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#findIndex)
 
-[left]: https://github.com/nodef/extra-iterable/wiki/findIndex
-[all]: https://github.com/nodef/extra-iterable/wiki/findIndices
 [:running:]: https://npm.runkit.com/@extra-iterable/find-index
 [:package:]: https://www.npmjs.com/package/@extra-iterable/find-index
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/find-index.min

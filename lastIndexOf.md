@@ -1,5 +1,6 @@
 Finds last index of a value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Alternatives: [indexOf], [lastIndexOf].
+> Alternatives: [indexOf], [lastIndexOf].<br>
+> Similar: [search], [indexOf], [isValue], [includes].
 
 ```javascript
 iterable.lastIndexOf(x, v, [i]);

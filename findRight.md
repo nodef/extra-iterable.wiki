@@ -1,5 +1,6 @@
 Finds last value passing a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Alternatives: [left], [right], [all].
+> Alternatives: [find], [findRight].<br>
+> Similar: [find], [findIndex].
 
 ```javascript
 iterable.findRight(x, fn, [ths]);
@@ -25,9 +26,6 @@ iterable.findRight(x, v => v % 2 == 1);
 - [List-Extra.find: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#find)
 
 
-[left]: https://github.com/nodef/extra-iterable/wiki/find
-[right]: https://github.com/nodef/extra-iterable/wiki/findRight
-[all]: https://github.com/nodef/extra-iterable/wiki/filter
 [:running:]: https://npm.runkit.com/@extra-iterable/find-right
 [:package:]: https://www.npmjs.com/package/@extra-iterable/find-right
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/find-right.min

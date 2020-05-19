@@ -1,5 +1,6 @@
 Breaks iterable at given indices. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Alternatives: [left], [right].
+> Alternatives: [cut], [cutRight].<br>
+> Similar: [cut], [split].
 
 ```javascript
 iterable.cut(x, is);
@@ -23,8 +24,6 @@ var x = [1, 2, 3, 4, 5];
 - [Data.List.splitAt: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:splitAt)
 - [numpy.split: Python](https://docs.scipy.org/doc/numpy/reference/generated/numpy.split.html)
 
-[left]: https://github.com/nodef/extra-iterable/wiki/cut
-[right]: https://github.com/nodef/extra-iterable/wiki/cutRight
 [:running:]: https://npm.runkit.com/@extra-iterable/cut
 [:package:]: https://www.npmjs.com/package/@extra-iterable/cut
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/cut.min

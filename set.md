@@ -1,4 +1,5 @@
 Sets value at index. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+> Similar: [get], [set].
 
 ```javascript
 iterable.set(x, i, v);
@@ -23,8 +24,6 @@ var x = [2, 4, 6, 8];
 - [List-Extra.updateAt: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#updateAt)
 - [List.set: Java](https://docs.oracle.com/javase/7/docs/api/java/util/List.html#set(int,%20E))
 
-[default]: https://github.com/nodef/extra-iterable/wiki/set
-[update]: https://github.com/nodef/extra-iterable/wiki/set$
 [:running:]: https://npm.runkit.com/@extra-iterable/set
 [:package:]: https://www.npmjs.com/package/@extra-iterable/set
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/set.min

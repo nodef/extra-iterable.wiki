@@ -1,4 +1,5 @@
 Checks if iterables have no value in common. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+> Similar: [union], [intersection], [difference], [unique], [isUnique], [isDisjoint].
 
 ```javascript
 iterable.isDisjoint(x, y, [fc], [fm]);

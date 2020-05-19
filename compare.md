@@ -1,4 +1,5 @@
 Compares two iterables. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+> Similar: [compare], [isEqual].
 
 ```javascript
 iterable.compare(x, y, [fc], [fm]);

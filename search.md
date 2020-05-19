@@ -1,5 +1,5 @@
 Searches a value from left. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Alternatives: [left], [right], [all].
+> Alternatives: [search], [searchRight], [searchAll].
 
 ```javascript
 iterable.search(x, v, [fc], [fm]);
@@ -32,9 +32,6 @@ iterable.search(x, 2, null, v => Math.abs(v));
 - [iterable-binsearch: @krisselden](https://www.npmjs.com/package/iterable-binsearch)
 - [binarysearch: @soldair](https://www.npmjs.com/package/binarysearch)
 
-[left]: https://github.com/nodef/extra-iterable/wiki/search
-[right]: https://github.com/nodef/extra-iterable/wiki/searchRight
-[all]: https://github.com/nodef/extra-iterable/wiki/searchAll
 [:running:]: https://npm.runkit.com/@extra-iterable/search
 [:package:]: https://www.npmjs.com/package/@extra-iterable/search
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/search.min

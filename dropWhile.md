@@ -1,5 +1,5 @@
 Drops values till a test passes. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Alternatives: [take], [takeWhile].<br>
+> Alternatives: [drop], [dropWhile].<br>
 > Similar: [take], [drop].
 
 ```javascript
@@ -25,9 +25,6 @@ var x = [1, 2, 3, 4, 5];
 - [Data.List.dropWhile: Haskell](https://hackage.haskell.org/package/base-4.14.0.0/docs/Data-List.html#v:dropWhile)
 - [Array.prototype.slice: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/slice)
 
-[take]: https://github.com/nodef/extra-iterable/wiki/take
-[takeWhile]: https://github.com/nodef/extra-iterable/wiki/takeWhile
-[drop]: https://github.com/nodef/extra-iterable/wiki/drop
 [:running:]: https://npm.runkit.com/@extra-iterable/drop-while
 [:package:]: https://www.npmjs.com/package/@extra-iterable/drop-while
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/drop-while.min

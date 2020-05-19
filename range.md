@@ -1,5 +1,4 @@
 Finds smallest and largest values. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Alternatives: [max], [maxIndex].<br>
 > Similar: [min], [max], [range].
 
 ```javascript
@@ -33,7 +32,3 @@ iterable.range(x, null, v => Math.abs(v));
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/range.min
 [:ledger:]: https://unpkg.com/@extra-iterable/range/
 [:vhs:]: https://asciinema.org/a/331204
-[max]: https://github.com/nodef/extra-iterable/wiki/max
-[maxIndex]: https://github.com/nodef/extra-iterable/wiki/maxIndex
-[min]: https://github.com/nodef/extra-iterable/wiki/min
-[range]: https://github.com/nodef/extra-iterable/wiki/range

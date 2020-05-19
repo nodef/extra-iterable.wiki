@@ -1,5 +1,6 @@
 Segregates values by test result. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Alternatives: [partition], [partitionAs].
+> Alternatives: [partition], [partitionAs].<br>
+> Similar: [group], [partition].
 
 ```javascript
 iterable.partition(x, fn, [ths]);

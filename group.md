@@ -1,4 +1,5 @@
 Keeps similar values together and in order. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+> Similar: [group], [partition].
 
 ```javascript
 iterable.group(x, [fc], [fm]);

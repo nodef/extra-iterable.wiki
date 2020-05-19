@@ -1,5 +1,5 @@
 Merges values from sorted iterables. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Similar: [product], [zip].
+> Similar: [sort], [merge].
 
 ```javascript
 iterable.merge(xs, [fc], [fm]);
@@ -41,8 +41,6 @@ var y = [-2, -4, -8];
 - [merge-sorted: @mvayngrib](https://www.npmjs.com/package/merge-sorted)
 - [merge-k-sorted-arrays: @jedwards1211](https://www.npmjs.com/package/merge-k-sorted-arrays)
 
-[zip]: https://github.com/nodef/extra-iterable/wiki/zip
-[product]: https://github.com/nodef/extra-iterable/wiki/product
 [:running:]: https://npm.runkit.com/@extra-iterable/merge
 [:package:]: https://www.npmjs.com/package/@extra-iterable/merge
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/merge.min

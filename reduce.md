@@ -1,4 +1,5 @@
 Reduces values to a single value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+> Similar: [map], [filter], [reduce], [accumulate].
 
 ```javascript
 iterable.reduce(x, fn, [acc]);

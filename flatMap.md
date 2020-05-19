@@ -1,4 +1,5 @@
 Flattens nested iterable, based on map function. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+> Alternatives: [flat], [flatMap].
 
 ```javascript
 iterable.flatMap(x, [fn], [ths]);

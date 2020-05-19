@@ -1,5 +1,5 @@
 Places values of an iterable between another. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Similar: [interleave], [intermix], [intersperse], [interpolate].
+> Similar: [interleave], [intermix], [interpolate], [intersperse].
 
 ```javascript
 iterable.intermix(x, y, [s], [t], [m], [n]);

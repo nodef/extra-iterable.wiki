@@ -1,4 +1,5 @@
 Breaks iterable considering test as separator. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+> Similar: [cut], [split].
 
 ```javascript
 iterable.split(x, fn, [ths]);
