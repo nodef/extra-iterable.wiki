@@ -16,3 +16,4 @@ iterable.END;
 [:package:]: https://www.npmjs.com/package/@extra-iterable/end
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/end.min
 [:ledger:]: https://unpkg.com/@extra-iterable/end/
+[:vhs:]: https://asciinema.org/a/331905

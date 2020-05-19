@@ -2,13 +2,13 @@ Places values of an iterable between another. [:running:] [:vhs:] [:package:] [:
 > Similar: [interleave], [intermix], [interpolate], [intersperse].
 
 ```javascript
-iterable.intermix(x, y, [s], [t], [m], [n]);
+iterable.intermix(x, y, [m], [n], [s], [t]);
 // x: an iterable
 // y: another iterable
-// s: step size for x (1)
-// t: step size for y (1)
-// m: number of values from x (s)
-// n: number of values from y (t)
+// m: number of values from x (1)
+// n: number of values from y (1)
+// s: step size for x (m)
+// t: step size for y (n)
 ```
 
 ```javascript

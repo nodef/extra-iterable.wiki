@@ -1,10 +1,10 @@
 Breaks iterable into chunks of given size. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 ```javascript
-iterable.chunk(x, [s], [n]);
+iterable.chunk(x, [n], [s]);
 // x: an iterable
-// s: chunk step (1)
-// n: chunk size (s)
+// n: chunk size (1)
+// s: chunk step (n)
 ```
 
 ```javascript

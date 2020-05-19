@@ -2,9 +2,9 @@ Generates iterable from function application. [:running:] [:vhs:] [:package:] [:
 > Alternatives: [from], [fromRange], [fromApply].
 
 ```javascript
-iterable.fromApply(v, [fn], [n]);
-// v:  start value
+iterable.fromApply([fn], v, [n]);
 // fn: map function (v, i, x)
+// v:  start value
 // n:  number of values (-1 => Inf)
 ```
 

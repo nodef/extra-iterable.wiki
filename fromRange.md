@@ -2,10 +2,10 @@ Generates iterable from given number range. [:running:] [:vhs:] [:package:] [:mo
 > Alternatives: [from], [fromRange], [fromApply].
 
 ```javascript
-iterable.fromRange(v, [s], [V]);
-// v: start number
-// s: step size
-// V: end number (excluding)
+iterable.fromRange([v], [V], [s]);
+// v: start number (0)
+// V: stop number, excluding (end)
+// s: step size (1)
 ```
 
 ```javascript
