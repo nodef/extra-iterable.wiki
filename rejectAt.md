@@ -32,3 +32,8 @@ var x = [2, 4, 6, 8];
 [:package:]: https://www.npmjs.com/package/@extra-iterable/reject-at
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/reject-at.min
 [:ledger:]: https://unpkg.com/@extra-iterable/reject-at/
+[map]: https://github.com/nodef/extra-iterable/wiki/map
+[filter]: https://github.com/nodef/extra-iterable/wiki/filter
+[reject]: https://github.com/nodef/extra-iterable/wiki/reject
+[reduce]: https://github.com/nodef/extra-iterable/wiki/reduce
+[accumulate]: https://github.com/nodef/extra-iterable/wiki/accumulate

@@ -34,3 +34,5 @@ var x = [2, 4, 5, 6, 8];
 [cut]: https://github.com/nodef/extra-iterable/wiki/cut
 [split]: https://github.com/nodef/extra-iterable/wiki/split
 [:vhs:]: https://asciinema.org/a/332004
+[splitAt]: https://github.com/nodef/extra-iterable/wiki/splitAt
+[group]: https://github.com/nodef/extra-iterable/wiki/group

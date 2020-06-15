@@ -31,3 +31,6 @@ var x = [1, 2, 3, 4, 5];
 [:package:]: https://www.npmjs.com/package/@extra-iterable/remove
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/remove.min
 [:ledger:]: https://unpkg.com/@extra-iterable/remove/
+[get]: https://github.com/nodef/extra-iterable/wiki/get
+[set]: https://github.com/nodef/extra-iterable/wiki/set
+[remove]: https://github.com/nodef/extra-iterable/wiki/remove

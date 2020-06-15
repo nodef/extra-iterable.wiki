@@ -38,3 +38,9 @@ iterable.searchRight(x, 2, null, v => Math.abs(v));
 [:package:]: https://www.npmjs.com/package/@extra-iterable/scan-until-right
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/scan-until-right.min
 [:ledger:]: https://unpkg.com/@extra-iterable/scan-until-right/
+[scanWhile]: https://github.com/nodef/extra-iterable/wiki/scanWhile
+[scanWhileRight]: https://github.com/nodef/extra-iterable/wiki/scanWhileRight
+[scanUntil]: https://github.com/nodef/extra-iterable/wiki/scanUntil
+[scanUntilRight]: https://github.com/nodef/extra-iterable/wiki/scanUntilRight
+[scan]: https://github.com/nodef/extra-iterable/wiki/scan
+[find]: https://github.com/nodef/extra-iterable/wiki/find

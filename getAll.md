@@ -31,3 +31,4 @@ var x = [2, 4, 6, 8];
 [getAll]: https://github.com/nodef/extra-iterable/wiki/getAll
 [set]: https://github.com/nodef/extra-iterable/wiki/set
 [:vhs:]: https://asciinema.org/a/331943
+[remove]: https://github.com/nodef/extra-iterable/wiki/remove

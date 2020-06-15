@@ -42,3 +42,4 @@ iterable.isPrefix(x, [-1, -2], null, v => Math.abs(v));
 [isSuffix]: https://github.com/nodef/extra-iterable/wiki/isSuffix
 [isSubsequence]: https://github.com/nodef/extra-iterable/wiki/isSubsequence
 [:vhs:]: https://asciinema.org/a/331965
+[isValue]: https://github.com/nodef/extra-iterable/wiki/isValue

@@ -40,3 +40,8 @@ var x = [1, 2, 3, -2, 5];
 [:package:]: https://www.npmjs.com/package/@extra-iterable/search-value-all
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/search-value-all.min
 [:ledger:]: https://unpkg.com/@extra-iterable/search-value-all/
+[searchValue]: https://github.com/nodef/extra-iterable/wiki/searchValue
+[searchValueRight]: https://github.com/nodef/extra-iterable/wiki/searchValueRight
+[searchValueAll]: https://github.com/nodef/extra-iterable/wiki/searchValueAll
+[scan]: https://github.com/nodef/extra-iterable/wiki/scan
+[find]: https://github.com/nodef/extra-iterable/wiki/find

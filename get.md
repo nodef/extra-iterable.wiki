@@ -31,3 +31,4 @@ iterable.get(x, 3);
 [getAll]: https://github.com/nodef/extra-iterable/wiki/getAll
 [set]: https://github.com/nodef/extra-iterable/wiki/set
 [:vhs:]: https://asciinema.org/a/331942
+[remove]: https://github.com/nodef/extra-iterable/wiki/remove

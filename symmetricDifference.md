@@ -46,3 +46,4 @@ var y = [-2, -4];
 [:package:]: https://www.npmjs.com/package/@extra-iterable/symmetric-difference
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/symmetric-difference.min
 [:ledger:]: https://unpkg.com/@extra-iterable/symmetric-difference/
+[symmetricDifference]: https://github.com/nodef/extra-iterable/wiki/symmetricDifference

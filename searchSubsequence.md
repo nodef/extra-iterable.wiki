@@ -42,3 +42,6 @@ iterable.isSubsequence(x, [-2, -4], null, v => Math.abs(v));
 [:package:]: https://www.npmjs.com/package/@extra-iterable/search-subsequence
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/search-subsequence.min
 [:ledger:]: https://unpkg.com/@extra-iterable/search-subsequence/
+[search]: https://github.com/nodef/extra-iterable/wiki/search
+[scan]: https://github.com/nodef/extra-iterable/wiki/scan
+[find]: https://github.com/nodef/extra-iterable/wiki/find

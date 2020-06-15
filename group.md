@@ -35,3 +35,5 @@ var x = [1, 2, 2, -2, -2, 4];
 [group]: https://github.com/nodef/extra-iterable/wiki/group
 [partition]: https://github.com/nodef/extra-iterable/wiki/partition
 [:vhs:]: https://asciinema.org/a/331944
+[cut]: https://github.com/nodef/extra-iterable/wiki/cut
+[split]: https://github.com/nodef/extra-iterable/wiki/split

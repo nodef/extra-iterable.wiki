@@ -34,3 +34,4 @@ iterable.reduce(x, (acc, v) => acc+v, 100);
 [reduce]: https://github.com/nodef/extra-iterable/wiki/reduce
 [accumulate]: https://github.com/nodef/extra-iterable/wiki/accumulate
 [:vhs:]: https://asciinema.org/a/331990
+[reject]: https://github.com/nodef/extra-iterable/wiki/reject

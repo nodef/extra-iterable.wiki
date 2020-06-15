@@ -41,3 +41,4 @@ var y = [10, 20, 30];
 [copy]: https://github.com/nodef/extra-iterable/wiki/copy
 [copyWithin]: https://github.com/nodef/extra-iterable/wiki/copyWithin
 [:vhs:]: https://asciinema.org/a/331917
+[fill]: https://github.com/nodef/extra-iterable/wiki/fill

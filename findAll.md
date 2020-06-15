@@ -34,3 +34,8 @@ var x = [1, 2, 3, 4, 5];
 [:package:]: https://www.npmjs.com/package/@extra-iterable/find-all
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/find-all.min
 [:ledger:]: https://unpkg.com/@extra-iterable/find-all/
+[find]: https://github.com/nodef/extra-iterable/wiki/find
+[findRight]: https://github.com/nodef/extra-iterable/wiki/findRight
+[findAll]: https://github.com/nodef/extra-iterable/wiki/findAll
+[search]: https://github.com/nodef/extra-iterable/wiki/search
+[scan]: https://github.com/nodef/extra-iterable/wiki/scan

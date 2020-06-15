@@ -32,3 +32,5 @@ var x = [1, 2, 3, 4, 5];
 [:package:]: https://www.npmjs.com/package/@extra-iterable/drop-right
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/drop-right.min
 [:ledger:]: https://unpkg.com/@extra-iterable/drop-right/
+[dropRight]: https://github.com/nodef/extra-iterable/wiki/dropRight
+[dropWhileRight]: https://github.com/nodef/extra-iterable/wiki/dropWhileRight

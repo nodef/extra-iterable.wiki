@@ -31,3 +31,7 @@ var x = [1, 2, 3, 4];
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/rotate.min
 [:ledger:]: https://unpkg.com/@extra-iterable/rotate/
 [:vhs:]: https://asciinema.org/a/331994
+[repeat]: https://github.com/nodef/extra-iterable/wiki/repeat
+[cycle]: https://github.com/nodef/extra-iterable/wiki/cycle
+[rotate]: https://github.com/nodef/extra-iterable/wiki/rotate
+[reverse]: https://github.com/nodef/extra-iterable/wiki/reverse

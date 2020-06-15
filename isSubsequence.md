@@ -40,3 +40,4 @@ iterable.isSubsequence(x, [-2, -4], null, v => Math.abs(v));
 [isSuffix]: https://github.com/nodef/extra-iterable/wiki/isSuffix
 [isSubsequence]: https://github.com/nodef/extra-iterable/wiki/isSubsequence
 [:vhs:]: https://asciinema.org/a/331966
+[isValue]: https://github.com/nodef/extra-iterable/wiki/isValue

@@ -40,3 +40,8 @@ iterable.searchRight(x, 2, null, v => Math.abs(v));
 [:package:]: https://www.npmjs.com/package/@extra-iterable/search-value-right
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/search-value-right.min
 [:ledger:]: https://unpkg.com/@extra-iterable/search-value-right/
+[searchValue]: https://github.com/nodef/extra-iterable/wiki/searchValue
+[searchValueRight]: https://github.com/nodef/extra-iterable/wiki/searchValueRight
+[searchValueAll]: https://github.com/nodef/extra-iterable/wiki/searchValueAll
+[scan]: https://github.com/nodef/extra-iterable/wiki/scan
+[find]: https://github.com/nodef/extra-iterable/wiki/find

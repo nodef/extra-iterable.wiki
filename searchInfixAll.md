@@ -39,3 +39,9 @@ iterable.isInfix(x, [-2, -3], null, v => Math.abs(v));
 [:package:]: https://www.npmjs.com/package/@extra-iterable/search-infix-all
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/search-infix-all.min
 [:ledger:]: https://unpkg.com/@extra-iterable/search-infix-all/
+[searchInfix]: https://github.com/nodef/extra-iterable/wiki/searchInfix
+[searchInfixRight]: https://github.com/nodef/extra-iterable/wiki/searchInfixRight
+[searchInfixAll]: https://github.com/nodef/extra-iterable/wiki/searchInfixAll
+[search]: https://github.com/nodef/extra-iterable/wiki/search
+[scan]: https://github.com/nodef/extra-iterable/wiki/scan
+[find]: https://github.com/nodef/extra-iterable/wiki/find

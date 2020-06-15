@@ -33,3 +33,5 @@ var x = [1, 2, 3, 4];
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/fill.min
 [:ledger:]: https://unpkg.com/@extra-iterable/fill/
 [:vhs:]: https://asciinema.org/a/331929
+[copy]: https://github.com/nodef/extra-iterable/wiki/copy
+[fill]: https://github.com/nodef/extra-iterable/wiki/fill

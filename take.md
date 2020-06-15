@@ -32,3 +32,5 @@ var x = [1, 2, 3, 4, 5];
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/take.min
 [:ledger:]: https://unpkg.com/@extra-iterable/take/
 [:vhs:]: https://asciinema.org/a/332007
+[takeRight]: https://github.com/nodef/extra-iterable/wiki/takeRight
+[takeWhileRight]: https://github.com/nodef/extra-iterable/wiki/takeWhileRight

@@ -33,3 +33,4 @@ var x = [1, 2, 3, 4, 5];
 [:package:]: https://www.npmjs.com/package/@extra-iterable/reject
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/reject.min
 [:ledger:]: https://unpkg.com/@extra-iterable/reject/
+[reject]: https://github.com/nodef/extra-iterable/wiki/reject

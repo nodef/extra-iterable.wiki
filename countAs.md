@@ -35,3 +35,4 @@ iterable.countAs(x, v => v % 2);
 [count]: https://github.com/nodef/extra-iterable/wiki/count
 [countAs]: https://github.com/nodef/extra-iterable/wiki/countAs
 [:vhs:]: https://asciinema.org/a/331920
+[partition]: https://github.com/nodef/extra-iterable/wiki/partition

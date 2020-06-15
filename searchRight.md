@@ -33,3 +33,7 @@ iterable.findIndex(x, v => v % 2 == 1);
 [:package:]: https://www.npmjs.com/package/@extra-iterable/search-right
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/search-right.min
 [:ledger:]: https://unpkg.com/@extra-iterable/search-right/
+[search]: https://github.com/nodef/extra-iterable/wiki/search
+[searchRight]: https://github.com/nodef/extra-iterable/wiki/searchRight
+[searchAll]: https://github.com/nodef/extra-iterable/wiki/searchAll
+[scan]: https://github.com/nodef/extra-iterable/wiki/scan

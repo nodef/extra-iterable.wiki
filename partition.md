@@ -33,3 +33,4 @@ iterable.partition(x, v => v % 2 == 1);
 [:ledger:]: https://unpkg.com/@extra-iterable/partition/
 [group]: https://github.com/nodef/extra-iterable/wiki/group
 [:vhs:]: https://asciinema.org/a/331985
+[count]: https://github.com/nodef/extra-iterable/wiki/count

@@ -33,3 +33,4 @@ iterable.partitionAs(x, v => v % 3);
 [:ledger:]: https://unpkg.com/@extra-iterable/partition-as/
 [group]: https://github.com/nodef/extra-iterable/wiki/group
 [:vhs:]: https://asciinema.org/a/331986
+[count]: https://github.com/nodef/extra-iterable/wiki/count

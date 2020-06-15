@@ -36,3 +36,4 @@ var x = [1, 2, 3, 4, 5];
 [copy]: https://github.com/nodef/extra-iterable/wiki/copy
 [copyWithin]: https://github.com/nodef/extra-iterable/wiki/copyWithin
 [:vhs:]: https://asciinema.org/a/331918
+[fill]: https://github.com/nodef/extra-iterable/wiki/fill
