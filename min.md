@@ -13,13 +13,13 @@ const iterable = require('extra-iterable');
 
 var x = [1, 2, -3, -4];
 iterable.min(x);
-// -4
+// [ 3, -4 ]
 
 iterable.min(x, (a, b) => Math.abs(a) - Math.abs(b));
-// 1
+// [ 0, 1 ]
 
 iterable.min(x, null, v => Math.abs(v));
-// 1
+// [ 0, 1 ]
 ```
 
 ### references

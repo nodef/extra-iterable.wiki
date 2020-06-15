@@ -12,10 +12,10 @@ iterable.cutAt(x, is);
 const iterable = require('extra-iterable');
 
 var x = [1, 2, 3, 4, 5];
-[...iterable.cut(x, [1, 3])];
+[...iterable.cutAt(x, [1, 3])];
 // [ [ 1 ], [ 2, 3 ], [ 4, 5 ] ]
 
-[...iterable.cut(x, [0, 4])];
+[...iterable.cutAt(x, [0, 4])];
 // [ [], [ 1, 2, 3, 4 ], [ 5 ] ]
 ```
 

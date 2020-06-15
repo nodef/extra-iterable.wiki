@@ -12,11 +12,11 @@ iterable.dropRight(x, [n]);
 const iterable = require('extra-iterable');
 
 var x = [1, 2, 3, 4, 5];
-[...iterable.drop(x, 2)];
-// [ 3, 4, 5 ]
+[...iterable.dropRight(x, 2)];
+// [ 1, 2, 3 ]
 
-[...iterable.drop(x, 3)];
-// [ 4, 5 ]
+[...iterable.dropRight(x, 3)];
+// [ 1, 2 ]
 ```
 
 ### references

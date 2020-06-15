@@ -11,11 +11,11 @@ iterable.reject(x, fn);
 const iterable = require('extra-iterable');
 
 var x = [1, 2, 3, 4, 5];
-[...iterable.filter(x, v => v % 2 === 1)];
-// [ 1, 3, 5 ]
-
-[...iterable.filter(x, v => v % 2 === 0)];
+[...iterable.reject(x, v => v % 2 === 1)];
 // [ 2, 4 ]
+
+[...iterable.reject(x, v => v % 2 === 0)];
+// [ 1, 3, 5 ]
 ```
 
 ### references

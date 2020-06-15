@@ -13,8 +13,8 @@ const iterable = require('extra-iterable');
 iterable.head([1, 2, 3]);
 // 1
 
-iterable.head([]);
-// undefined
+iterable.head([], -1);
+// -1
 ```
 
 ### references

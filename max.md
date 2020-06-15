@@ -13,13 +13,13 @@ const iterable = require('extra-iterable');
 
 var x = [1, 2, -3, -4];
 iterable.max(x);
-// 2
+// [ 1, 2 ]
 
 iterable.max(x, (a, b) => Math.abs(a) - Math.abs(b));
-// -4
+// [ 3, -4 ]
 
 iterable.max(x, null, v => Math.abs(v));
-// -4
+// [ 3, -4 ]
 ```
 
 ### references

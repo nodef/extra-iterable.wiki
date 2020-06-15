@@ -12,11 +12,11 @@ iterable.takeRight(x, [n]);
 const iterable = require('extra-iterable');
 
 var x = [1, 2, 3, 4, 5];
-[...iterable.take(x, 2)];
-// [ 1, 2 ]
+[...iterable.takeRight(x, 2)];
+// [ 4, 5 ]
 
-[...iterable.take(x, 3)];
-// [ 1, 2, 3 ]
+[...iterable.takeRight(x, 3)];
+// [ 3, 4, 5 ]
 ```
 
 ### references

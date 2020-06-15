@@ -12,11 +12,11 @@ iterable.dropWhileRight(x, fn);
 const iterable = require('extra-iterable');
 
 var x = [1, 2, 3, 4, 5];
-[...iterable.dropWhile(x, v => v < 3)];
-// [ 3, 4, 5 ]
+[...iterable.dropWhileRight(x, v => v >= 3)];
+// [ 1, 2 ]
 
-[...iterable.dropWhile(x, v => v < 4)];
-// [ 4, 5 ]
+[...iterable.dropWhileRight(x, v => v >= 4)];
+// [ 1, 2, 3 ]
 ```
 
 ### references

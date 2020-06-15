@@ -14,13 +14,13 @@ const iterable = require('extra-iterable');
 
 var x = [1, 2, -3, -4];
 iterable.range(x);
-// [ -4, 2 ]
+// [ [ 3, -4 ], [ 1, 2 ] ]
 
 iterable.range(x, (a, b) => Math.abs(a) - Math.abs(b));
-// [ 1, -4 ]
+// [ [ 0, 1 ], [ 3, -4 ] ]
 
 iterable.range(x, null, v => Math.abs(v));
-// [ 1, -4 ]
+// [ [ 0, 1 ], [ 3, -4 ] ]
 ```
 
 ### references

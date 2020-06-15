@@ -12,11 +12,11 @@ iterable.takeWhileRight(x, fn);
 const iterable = require('extra-iterable');
 
 var x = [1, 2, 3, 4, 5];
-[...iterable.takeWhile(x, v => v < 3)];
-// [ 1, 2 ]
+[...iterable.takeWhileRight(x, v => v >= 3)];
+// [ 3, 4, 5 ]
 
-[...iterable.takeWhile(x, v => v < 4)];
-// [ 1, 2, 3 ]
+[...iterable.takeWhileRight(x, v => v >= 4)];
+// [ 4, 5 ]
 ```
 
 ### references

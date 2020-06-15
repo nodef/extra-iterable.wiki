@@ -13,20 +13,23 @@ iterable.symmetricDifference(x, y, [fc], [fm]);
 ```javascript
 const iterable = require('extra-iterable');
 
-var x = [1, 2, 3, 4, 5];
-var y = [2, 4];
-[...iterable.difference(x, y)];
-// [ 1, 3, 5 ]
+var x = [1, 2, 3, 4];
+var y = [3, 4, 5];
+[...iterable.symmetricDifference(x, y)];
+// [ 1, 2, 5 ]
 
-var y = [-2, -4];
-[...iterable.difference(x, y)];
-// [ 1, 2, 3, 4, 5 ]
+var y = [-3, -4, -5];
+[...iterable.symmetricDifference(x, y)];
+// [
+//    1,  2,  3, 4,
+//   -3, -4, -5
+// ]
 
-[...iterable.difference(x, y, (a, b) => Math.abs(a) - Math.abs(b))];
-// [ 1, 3, 5 ]
+[...iterable.symmetricDifference(x, y, (a, b) => Math.abs(a) - Math.abs(b))];
+// [ 1, 2, -5 ]
 
-[...iterable.difference(x, y, null, v => Math.abs(v))];
-// [ 1, 3, 5 ]
+[...iterable.symmetricDifference(x, y, null, v => Math.abs(v))];
+// [ 1, 2, -5 ]
 ```
 
 ### references

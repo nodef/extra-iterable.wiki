@@ -15,17 +15,19 @@ iterable.searchInfixRight(x, y, fc, [fm]);
 const iterable = require('extra-iterable');
 
 var x = [1, 2, 3, 4];
-iterable.isInfix(x, [2, 3]);
-// true
+var y = [2, 3];
+iterable.searchInfixRight(x, y);
+// 1
 
-iterable.isInfix(x, [-2, -3]);
-// false
+var y = [-2, -3];
+iterable.searchInfixRight(x, y);
+// -1
 
-iterable.isInfix(x, [-2, -3], (a, b) => Math.abs(a) - Math.abs(b));
-// true
+iterable.searchInfixRight(x, y, (a, b) => Math.abs(a) - Math.abs(b));
+// 1
 
-iterable.isInfix(x, [-2, -3], null, v => Math.abs(v));
-// true
+iterable.searchInfixRight(x, y, null, v => Math.abs(v));
+// 1
 ```
 
 ### references

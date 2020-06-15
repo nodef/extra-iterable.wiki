@@ -12,16 +12,15 @@ iterable.scanUntilRight(x, fn);
 ```javascript
 const iterable = require('extra-iterable');
 
-var x = [1, 2, 3, 2, 5];
-iterable.searchRight(x, 2);
-// 3              ^
+var x = [1, 1, 2, 2, 3, 3, 4, 4];
+iterable.scanUntilRight(x, v => v % 3 === 0);
+// 6                       ^
 
-var x = [1, 2, 3, -2, 5];
-iterable.searchRight(x, 2, (a, b) => Math.abs(a) - Math.abs(b));
-// 3               ^
+iterable.scanUntilRight(x, v => v % 2 === 0);
+// 8                            ^
 
-iterable.searchRight(x, 2, null, v => Math.abs(v));
-// 3               ^
+iterable.scanUntilRight(x, v => v % 6 === 0);
+// 0    ^
 ```
 
 ### references

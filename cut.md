@@ -12,11 +12,11 @@ iterable.cut(x, fn);
 const iterable = require('extra-iterable');
 
 var x = [1, 2, 3, 4, 5];
-[...iterable.cut(x, [1, 3])];
+[...iterable.cut(x, v => v % 2 === 0)];
 // [ [ 1 ], [ 2, 3 ], [ 4, 5 ] ]
 
-[...iterable.cut(x, [0, 4])];
-// [ [], [ 1, 2, 3, 4 ], [ 5 ] ]
+[...iterable.cut(x, v => v % 2 === 1)];
+// [ [], [ 1, 2 ], [ 3, 4 ], [ 5 ] ]
 ```
 
 ### references

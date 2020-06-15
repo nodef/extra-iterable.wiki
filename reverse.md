@@ -11,7 +11,7 @@ const iterable = require('extra-iterable');
 
 var x = [1, 2, 3, 4];
 [...iterable.reverse(x)];
-// [4, 3, 2, 1]
+// [ 4, 3, 2, 1 ]
 ```
 
 ### references

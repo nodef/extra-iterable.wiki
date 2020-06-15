@@ -14,10 +14,10 @@ iterable.search(x, fn);
 const iterable = require('extra-iterable');
 
 var x = [1, 2, 3, 4, 5];
-iterable.findIndex(x, v => v % 2 == 0);
+iterable.search(x, v => v % 2 == 0);
 // 1        ^
 
-iterable.findIndex(x, v => v % 2 == 1);
+iterable.search(x, v => v % 2 == 1);
 // 0     ^
 ```
 

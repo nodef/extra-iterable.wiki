@@ -15,15 +15,15 @@ iterable.searchValue(x, v, [fc], [fm]);
 const iterable = require('extra-iterable');
 
 var x = [1, 2, 3, 2, 5];
-iterable.search(x, 2);
+iterable.searchValue(x, 2);
 // 1        ^
 
 var x = [1, -2, 3, 2, 5];
-iterable.search(x, 2, (a, b) => Math.abs(a) - Math.abs(b));
+iterable.searchValue(x, 2, (a, b) => Math.abs(a) - Math.abs(b));
 // 1         ^
 
 var x = [1, -2, 3, 2, 5];
-iterable.search(x, 2, null, v => Math.abs(v));
+iterable.searchValue(x, 2, null, v => Math.abs(v));
 // 1         ^
 ```
 

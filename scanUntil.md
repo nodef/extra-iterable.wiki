@@ -12,17 +12,15 @@ iterable.scanUntil(x, fn);
 ```javascript
 const iterable = require('extra-iterable');
 
-var x = [1, 2, 3, 2, 5];
-iterable.search(x, 2);
-// 1        ^
+var x = [1, 1, 2, 2, 3, 3, 4, 4];
+iterable.scanUntil(x, v => v % 2 === 0);
+// 2           ^
 
-var x = [1, -2, 3, 2, 5];
-iterable.search(x, 2, (a, b) => Math.abs(a) - Math.abs(b));
-// 1         ^
+iterable.scanUntil(x, v => v % 3 === 0);
+// 4                 ^
 
-var x = [1, -2, 3, 2, 5];
-iterable.search(x, 2, null, v => Math.abs(v));
-// 1         ^
+iterable.scanUntil(x, v => v % 6 === 0);
+// 8                            ^
 ```
 
 ### references

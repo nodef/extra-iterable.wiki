@@ -14,18 +14,20 @@ iterable.searchInfixAll(x, y, fc, [fm]);
 ```javascript
 const iterable = require('extra-iterable');
 
-var x = [1, 2, 3, 4];
-iterable.isInfix(x, [2, 3]);
-// true
+var x = [1, 2, 3, 4, -2, -3];
+var y = [2, 3];
+[...iterable.searchInfixAll(x, y)];
+// [ 1 ]
 
-iterable.isInfix(x, [-2, -3]);
-// false
+var y = [-2, -3];
+[...iterable.searchInfixAll(x, y)];
+// [ 4 ]
 
-iterable.isInfix(x, [-2, -3], (a, b) => Math.abs(a) - Math.abs(b));
-// true
+[...iterable.searchInfixAll(x, y, (a, b) => Math.abs(a) - Math.abs(b))];
+// [ 1, 4 ]
 
-iterable.isInfix(x, [-2, -3], null, v => Math.abs(v));
-// true
+[...iterable.searchInfixAll(x, y, null, v => Math.abs(v))];
+// [ 1, 4 ]
 ```
 
 ### references

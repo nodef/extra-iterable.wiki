@@ -13,11 +13,11 @@ iterable.rejectAt(x, is);
 const iterable = require('extra-iterable');
 
 var x = [2, 4, 6, 8];
-[...iterable.getAll(x, [1, 2])];
-// [ 4, 6 ]
+[...iterable.rejectAt(x, [1, 2])];
+// [ 2, 8 ]
 
-[...iterable.getAll(x, [1, 3])];
-// [ 4, 8 ]
+[...iterable.rejectAt(x, [1, 3])];
+// [ 2, 6 ]
 ```
 
 ### references
