@@ -1,0 +1,36 @@
+Breaks iterable considering test as separator. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+> Similar: [cut], [split].
+
+```javascript
+iterable.split(x, fn, [ths]);
+// x:   an iterable
+// fn:  test function (v, i, x)
+// ths: this argument
+```
+
+```javascript
+const iterable = require('extra-iterable');
+
+var x = [1, 2, 2, 3, 5, 4, 4, 7];
+[...iterable.split(x, v => v % 2 === 0)];
+// [ [ 1 ], [ 3, 5 ], [ 7 ] ]
+
+var x = [2, 4, 5, 6, 8];
+[...iterable.split(x, v => v % 2 === 0)];
+// [ [ 5 ] ]
+```
+
+### references
+
+- [String.prototype.split: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/split)
+- [String.split: Java](https://docs.oracle.com/javase/7/docs/api/java/lang/String.html#split(java.lang.String))
+- [String.Split: C#](https://docs.microsoft.com/en-us/dotnet/api/system.string.split?view=netcore-3.1)
+- [explode: PHP](https://www.php.net/manual/en/function.explode.php)
+
+[:running:]: https://npm.runkit.com/@extra-iterable/split
+[:package:]: https://www.npmjs.com/package/@extra-iterable/split
+[:moon:]: https://www.npmjs.com/package/@extra-iterable/split.min
+[:ledger:]: https://unpkg.com/@extra-iterable/split/
+[cut]: https://github.com/nodef/extra-iterable/wiki/cut
+[split]: https://github.com/nodef/extra-iterable/wiki/split
+[:vhs:]: https://asciinema.org/a/332004
