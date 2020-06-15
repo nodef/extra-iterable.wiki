@@ -6,6 +6,7 @@ iterable.min(x, [fc], [fm]);
 // x:  an iterable
 // fc: compare function (a, b)
 // fm: map function (v, i, x)
+// --> [index, value]
 ```
 
 ```javascript
