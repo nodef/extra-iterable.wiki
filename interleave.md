@@ -33,4 +33,4 @@ var y = [10, 20];
 [:ledger:]: https://unpkg.com/@extra-iterable/interleave/
 [intermix]: https://github.com/nodef/extra-iterable/wiki/intermix
 [interpolate]: https://github.com/nodef/extra-iterable/wiki/interpolate
-[:vhs:]: https://asciinema.org/a/331951
+[:vhs:]: https://asciinema.org/a/339763

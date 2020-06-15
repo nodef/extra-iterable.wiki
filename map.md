@@ -29,5 +29,5 @@ var x = [1, 2, 3, 4];
 [filter]: https://github.com/nodef/extra-iterable/wiki/filter
 [reduce]: https://github.com/nodef/extra-iterable/wiki/reduce
 [accumulate]: https://github.com/nodef/extra-iterable/wiki/accumulate
-[:vhs:]: https://asciinema.org/a/331978
 [reject]: https://github.com/nodef/extra-iterable/wiki/reject
+[:vhs:]: https://asciinema.org/a/339791

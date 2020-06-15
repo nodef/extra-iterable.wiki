@@ -27,10 +27,10 @@ var x = [1, 2, 3, 4, 5];
 [take]: https://github.com/nodef/extra-iterable/wiki/take
 [takeWhile]: https://github.com/nodef/extra-iterable/wiki/takeWhile
 [drop]: https://github.com/nodef/extra-iterable/wiki/drop
-[:vhs:]: https://asciinema.org/a/332007
 [:running:]: https://npm.runkit.com/@extra-iterable/take-right
 [:package:]: https://www.npmjs.com/package/@extra-iterable/take-right
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/take-right.min
 [:ledger:]: https://unpkg.com/@extra-iterable/take-right/
 [takeRight]: https://github.com/nodef/extra-iterable/wiki/takeRight
 [takeWhileRight]: https://github.com/nodef/extra-iterable/wiki/takeWhileRight
+[:vhs:]: https://asciinema.org/a/339836

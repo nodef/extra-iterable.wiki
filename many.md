@@ -57,4 +57,4 @@ for(var v of y) console.log('read', v);
 [:package:]: https://www.npmjs.com/package/@extra-iterable/many
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/many.min
 [:ledger:]: https://unpkg.com/@extra-iterable/many/
-[:vhs:]: https://asciinema.org/a/331977
+[:vhs:]: https://asciinema.org/a/339790

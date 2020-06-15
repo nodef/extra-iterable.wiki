@@ -31,4 +31,4 @@ var x = [1, 2, 3, 4, 5];
 [:package:]: https://www.npmjs.com/package/@extra-iterable/splice
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/splice.min
 [:ledger:]: https://unpkg.com/@extra-iterable/splice/
-[:vhs:]: https://asciinema.org/a/332003
+[:vhs:]: https://asciinema.org/a/339829

@@ -35,4 +35,4 @@ iterable.size(x, 1, 3);
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/size.min
 [:ledger:]: https://unpkg.com/@extra-iterable/size/
 [isEmpty]: https://github.com/nodef/extra-iterable/wiki/isEmpty
-[:vhs:]: https://asciinema.org/a/332000
+[:vhs:]: https://asciinema.org/a/339825

@@ -28,7 +28,6 @@ var x = [1, 2, 3, 4, 5];
 [findIndex]: https://github.com/nodef/extra-iterable/wiki/findIndex
 [findIndices]: https://github.com/nodef/extra-iterable/wiki/findIndices
 [find]: https://github.com/nodef/extra-iterable/wiki/find
-[:vhs:]: https://asciinema.org/a/331933
 [:running:]: https://npm.runkit.com/@extra-iterable/search-all
 [:package:]: https://www.npmjs.com/package/@extra-iterable/search-all
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/search-all.min
@@ -37,3 +36,4 @@ var x = [1, 2, 3, 4, 5];
 [searchRight]: https://github.com/nodef/extra-iterable/wiki/searchRight
 [searchAll]: https://github.com/nodef/extra-iterable/wiki/searchAll
 [scan]: https://github.com/nodef/extra-iterable/wiki/scan
+[:vhs:]: https://asciinema.org/a/339814

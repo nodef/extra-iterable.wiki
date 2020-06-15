@@ -35,4 +35,4 @@ iterable.indexOf(x, 2, 2);
 [search]: https://github.com/nodef/extra-iterable/wiki/search
 [isValue]: https://github.com/nodef/extra-iterable/wiki/isValue
 [includes]: https://github.com/nodef/extra-iterable/wiki/includes
-[:vhs:]: https://asciinema.org/a/331948
+[:vhs:]: https://asciinema.org/a/339760

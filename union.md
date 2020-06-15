@@ -48,5 +48,5 @@ var y = [-3, -4, -5];
 [unique]: https://github.com/nodef/extra-iterable/wiki/unique
 [isUnique]: https://github.com/nodef/extra-iterable/wiki/isUnique
 [isDisjoint]: https://github.com/nodef/extra-iterable/wiki/isDisjoint
-[:vhs:]: https://asciinema.org/a/332009
 [symmetricDifference]: https://github.com/nodef/extra-iterable/wiki/symmetricDifference
+[:vhs:]: https://asciinema.org/a/339839

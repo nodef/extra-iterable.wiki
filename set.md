@@ -30,5 +30,5 @@ var x = [2, 4, 6, 8];
 [:ledger:]: https://unpkg.com/@extra-iterable/set/
 [get]: https://github.com/nodef/extra-iterable/wiki/get
 [set]: https://github.com/nodef/extra-iterable/wiki/set
-[:vhs:]: https://asciinema.org/a/331998
 [remove]: https://github.com/nodef/extra-iterable/wiki/remove
+[:vhs:]: https://asciinema.org/a/339823

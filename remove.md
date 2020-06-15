@@ -20,7 +20,6 @@ var x = [1, 2, 3, 4, 5];
 - [Array.prototype.splice: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/splice)
 - [immutable-iterable-prototype: @azu](https://github.com/azu/immutable-iterable-prototype)
 
-[:vhs:]: https://asciinema.org/a/332003
 [:running:]: https://npm.runkit.com/@extra-iterable/remove
 [:package:]: https://www.npmjs.com/package/@extra-iterable/remove
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/remove.min
@@ -28,3 +27,4 @@ var x = [1, 2, 3, 4, 5];
 [get]: https://github.com/nodef/extra-iterable/wiki/get
 [set]: https://github.com/nodef/extra-iterable/wiki/set
 [remove]: https://github.com/nodef/extra-iterable/wiki/remove
+[:vhs:]: https://asciinema.org/a/339804

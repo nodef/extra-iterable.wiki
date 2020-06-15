@@ -29,4 +29,3 @@ var xi = x[Symbol.iterator]();
 [isIterator]: https://github.com/nodef/extra-iterable/wiki/isIterator
 [fromRange]: https://github.com/nodef/extra-iterable/wiki/fromRange
 [fromApply]: https://github.com/nodef/extra-iterable/wiki/fromApply
-[:vhs:]: https://asciinema.org/a/331938

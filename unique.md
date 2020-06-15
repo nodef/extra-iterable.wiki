@@ -44,4 +44,4 @@ var x = [1, 2, 3, 4, -2, -3];
 [unique]: https://github.com/nodef/extra-iterable/wiki/unique
 [isUnique]: https://github.com/nodef/extra-iterable/wiki/isUnique
 [isDisjoint]: https://github.com/nodef/extra-iterable/wiki/isDisjoint
-[:vhs:]: https://asciinema.org/a/332010
+[:vhs:]: https://asciinema.org/a/339840

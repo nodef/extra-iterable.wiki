@@ -39,9 +39,9 @@ iterable.isInfix(x, [-2, -3], null, v => Math.abs(v));
 [infix]: https://github.com/nodef/extra-iterable/wiki/infix
 [infixes]: https://github.com/nodef/extra-iterable/wiki/infixes
 [isInfix]: https://github.com/nodef/extra-iterable/wiki/isInfix
-[:vhs:]: https://asciinema.org/a/331960
 [searchInfix]: https://github.com/nodef/extra-iterable/wiki/searchInfix
 [isValue]: https://github.com/nodef/extra-iterable/wiki/isValue
 [isPrefix]: https://github.com/nodef/extra-iterable/wiki/isPrefix
 [isSuffix]: https://github.com/nodef/extra-iterable/wiki/isSuffix
 [isSubsequence]: https://github.com/nodef/extra-iterable/wiki/isSubsequence
+[:vhs:]: https://asciinema.org/a/339772

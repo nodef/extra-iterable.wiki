@@ -35,7 +35,6 @@ var x = [1, 2, 3, -2, 5];
 [search]: https://github.com/nodef/extra-iterable/wiki/search
 [searchRight]: https://github.com/nodef/extra-iterable/wiki/searchRight
 [searchAll]: https://github.com/nodef/extra-iterable/wiki/searchAll
-[:vhs:]: https://asciinema.org/a/331996
 [:running:]: https://npm.runkit.com/@extra-iterable/search-value-all
 [:package:]: https://www.npmjs.com/package/@extra-iterable/search-value-all
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/search-value-all.min
@@ -45,3 +44,4 @@ var x = [1, 2, 3, -2, 5];
 [searchValueAll]: https://github.com/nodef/extra-iterable/wiki/searchValueAll
 [scan]: https://github.com/nodef/extra-iterable/wiki/scan
 [find]: https://github.com/nodef/extra-iterable/wiki/find
+[:vhs:]: https://asciinema.org/a/339821

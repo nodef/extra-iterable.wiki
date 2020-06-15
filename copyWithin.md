@@ -35,5 +35,5 @@ var x = [1, 2, 3, 4, 5];
 [:ledger:]: https://unpkg.com/@extra-iterable/copy-within/
 [copy]: https://github.com/nodef/extra-iterable/wiki/copy
 [copyWithin]: https://github.com/nodef/extra-iterable/wiki/copyWithin
-[:vhs:]: https://asciinema.org/a/331918
 [fill]: https://github.com/nodef/extra-iterable/wiki/fill
+[:vhs:]: https://asciinema.org/a/339727

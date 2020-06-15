@@ -45,4 +45,4 @@ iterable.compare(x, y, null, v => Math.abs(v));
 [:ledger:]: https://unpkg.com/@extra-iterable/compare/
 [compare]: https://github.com/nodef/extra-iterable/wiki/compare
 [isEqual]: https://github.com/nodef/extra-iterable/wiki/isEqual
-[:vhs:]: https://asciinema.org/a/331915
+[:vhs:]: https://asciinema.org/a/339724

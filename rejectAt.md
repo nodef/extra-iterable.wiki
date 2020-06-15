@@ -27,7 +27,6 @@ var x = [2, 4, 6, 8];
 [get]: https://github.com/nodef/extra-iterable/wiki/get
 [getAll]: https://github.com/nodef/extra-iterable/wiki/getAll
 [set]: https://github.com/nodef/extra-iterable/wiki/set
-[:vhs:]: https://asciinema.org/a/331943
 [:running:]: https://npm.runkit.com/@extra-iterable/reject-at
 [:package:]: https://www.npmjs.com/package/@extra-iterable/reject-at
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/reject-at.min
@@ -37,3 +36,4 @@ var x = [2, 4, 6, 8];
 [reject]: https://github.com/nodef/extra-iterable/wiki/reject
 [reduce]: https://github.com/nodef/extra-iterable/wiki/reduce
 [accumulate]: https://github.com/nodef/extra-iterable/wiki/accumulate
+[:vhs:]: https://asciinema.org/a/339803

@@ -36,7 +36,6 @@ var y = [-2, -3];
 - [List-Extra.isInfixOf: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#isInfixOf)
 
 [isInfix]: https://github.com/nodef/extra-iterable/wiki/isInfix
-[:vhs:]: https://asciinema.org/a/331960
 [:running:]: https://npm.runkit.com/@extra-iterable/search-infix-all
 [:package:]: https://www.npmjs.com/package/@extra-iterable/search-infix-all
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/search-infix-all.min
@@ -47,3 +46,4 @@ var y = [-2, -3];
 [search]: https://github.com/nodef/extra-iterable/wiki/search
 [scan]: https://github.com/nodef/extra-iterable/wiki/scan
 [find]: https://github.com/nodef/extra-iterable/wiki/find
+[:vhs:]: https://asciinema.org/a/339816

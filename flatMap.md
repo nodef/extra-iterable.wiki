@@ -32,4 +32,4 @@ var x = [[1, 2], [3, [4, [5]]]];
 [:ledger:]: https://unpkg.com/@extra-iterable/flat-map/
 [flat]: https://github.com/nodef/extra-iterable/wiki/flat
 [flatMap]: https://github.com/nodef/extra-iterable/wiki/flatMap
-[:vhs:]: https://asciinema.org/a/331936
+[:vhs:]: https://asciinema.org/a/339749

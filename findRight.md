@@ -31,7 +31,7 @@ iterable.findRight(x, v => v % 2 == 1);
 [find]: https://github.com/nodef/extra-iterable/wiki/find
 [findRight]: https://github.com/nodef/extra-iterable/wiki/findRight
 [findIndex]: https://github.com/nodef/extra-iterable/wiki/findIndex
-[:vhs:]: https://asciinema.org/a/331934
 [findAll]: https://github.com/nodef/extra-iterable/wiki/findAll
 [search]: https://github.com/nodef/extra-iterable/wiki/search
 [scan]: https://github.com/nodef/extra-iterable/wiki/scan
+[:vhs:]: https://asciinema.org/a/339747

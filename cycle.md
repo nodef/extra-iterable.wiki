@@ -33,6 +33,6 @@ var x = [1, 2, 3];
 [:ledger:]: https://unpkg.com/@extra-iterable/cycle/
 [repeat]: https://github.com/nodef/extra-iterable/wiki/repeat
 [cycle]: https://github.com/nodef/extra-iterable/wiki/cycle
-[:vhs:]: https://asciinema.org/a/331923
 [rotate]: https://github.com/nodef/extra-iterable/wiki/rotate
 [reverse]: https://github.com/nodef/extra-iterable/wiki/reverse
+[:vhs:]: https://asciinema.org/a/339734

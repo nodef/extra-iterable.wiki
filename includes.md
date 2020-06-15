@@ -30,4 +30,4 @@ iterable.includes(x, -3);
 [indexOf]: https://github.com/nodef/extra-iterable/wiki/indexOf
 [isValue]: https://github.com/nodef/extra-iterable/wiki/isValue
 [includes]: https://github.com/nodef/extra-iterable/wiki/includes
-[:vhs:]: https://asciinema.org/a/331946
+[:vhs:]: https://asciinema.org/a/339758

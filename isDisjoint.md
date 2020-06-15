@@ -42,4 +42,4 @@ iterable.isDisjoint(x, [-2, -5], null, v => Math.abs(v));
 [unique]: https://github.com/nodef/extra-iterable/wiki/unique
 [isUnique]: https://github.com/nodef/extra-iterable/wiki/isUnique
 [isDisjoint]: https://github.com/nodef/extra-iterable/wiki/isDisjoint
-[:vhs:]: https://asciinema.org/a/331957
+[:vhs:]: https://asciinema.org/a/339769

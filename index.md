@@ -33,4 +33,4 @@ iterable.index(x, -10);
 [:ledger:]: https://unpkg.com/@extra-iterable/index/
 [size]: https://github.com/nodef/extra-iterable/wiki/size
 [isEmpty]: https://github.com/nodef/extra-iterable/wiki/isEmpty
-[:vhs:]: https://asciinema.org/a/331947
+[:vhs:]: https://asciinema.org/a/339759

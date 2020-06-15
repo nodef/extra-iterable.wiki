@@ -29,4 +29,4 @@ const iterable = require('extra-iterable');
 [from]: https://github.com/nodef/extra-iterable/wiki/from
 [fromRange]: https://github.com/nodef/extra-iterable/wiki/fromRange
 [fromApply]: https://github.com/nodef/extra-iterable/wiki/fromApply
-[:vhs:]: https://asciinema.org/a/331939
+[:vhs:]: https://asciinema.org/a/339751

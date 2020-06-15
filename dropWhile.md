@@ -31,6 +31,6 @@ var x = [1, 2, 3, 4, 5];
 [drop]: https://github.com/nodef/extra-iterable/wiki/drop
 [dropWhile]: https://github.com/nodef/extra-iterable/wiki/dropWhile
 [take]: https://github.com/nodef/extra-iterable/wiki/take
-[:vhs:]: https://asciinema.org/a/331926
 [dropRight]: https://github.com/nodef/extra-iterable/wiki/dropRight
 [dropWhileRight]: https://github.com/nodef/extra-iterable/wiki/dropWhileRight
+[:vhs:]: https://asciinema.org/a/339738

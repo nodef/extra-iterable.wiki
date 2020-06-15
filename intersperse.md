@@ -32,4 +32,4 @@ var x = [1, 2, 3, 4];
 [:ledger:]: https://unpkg.com/@extra-iterable/intersperse/
 [intermix]: https://github.com/nodef/extra-iterable/wiki/intermix
 [interpolate]: https://github.com/nodef/extra-iterable/wiki/interpolate
-[:vhs:]: https://asciinema.org/a/331955
+[:vhs:]: https://asciinema.org/a/339767

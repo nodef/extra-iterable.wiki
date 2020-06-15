@@ -44,9 +44,9 @@ var y = [-3, -4, -5];
 [unique]: https://github.com/nodef/extra-iterable/wiki/unique
 [isUnique]: https://github.com/nodef/extra-iterable/wiki/isUnique
 [isDisjoint]: https://github.com/nodef/extra-iterable/wiki/isDisjoint
-[:vhs:]: https://asciinema.org/a/331924
 [:running:]: https://npm.runkit.com/@extra-iterable/symmetric-difference
 [:package:]: https://www.npmjs.com/package/@extra-iterable/symmetric-difference
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/symmetric-difference.min
 [:ledger:]: https://unpkg.com/@extra-iterable/symmetric-difference/
 [symmetricDifference]: https://github.com/nodef/extra-iterable/wiki/symmetricDifference
+[:vhs:]: https://asciinema.org/a/339833

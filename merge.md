@@ -47,4 +47,4 @@ var y = [-2, -4, -8];
 [:ledger:]: https://unpkg.com/@extra-iterable/merge/
 [sort]: https://github.com/nodef/extra-iterable/wiki/sort
 [merge]: https://github.com/nodef/extra-iterable/wiki/merge
-[:vhs:]: https://asciinema.org/a/331981
+[:vhs:]: https://asciinema.org/a/339793

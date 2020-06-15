@@ -35,8 +35,8 @@ iterable.isUnique(x, null, v => Math.abs(v));
 [:package:]: https://www.npmjs.com/package/@extra-iterable/is-unique
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/is-unique.min
 [:ledger:]: https://unpkg.com/@extra-iterable/is-unique/
-[:vhs:]: https://asciinema.org/a/331968
 [unique]: https://github.com/nodef/extra-iterable/wiki/unique
 [isUnique]: https://github.com/nodef/extra-iterable/wiki/isUnique
 [isDisjoint]: https://github.com/nodef/extra-iterable/wiki/isDisjoint
 [intersection]: https://github.com/nodef/extra-iterable/wiki/intersection
+[:vhs:]: https://asciinema.org/a/339780

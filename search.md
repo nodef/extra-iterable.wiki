@@ -29,7 +29,6 @@ iterable.search(x, v => v % 2 == 1);
 [findIndex]: https://github.com/nodef/extra-iterable/wiki/findIndex
 [findIndices]: https://github.com/nodef/extra-iterable/wiki/findIndices
 [find]: https://github.com/nodef/extra-iterable/wiki/find
-[:vhs:]: https://asciinema.org/a/331932
 [:running:]: https://npm.runkit.com/@extra-iterable/search
 [:package:]: https://www.npmjs.com/package/@extra-iterable/search
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/search.min
@@ -41,3 +40,4 @@ iterable.search(x, v => v % 2 == 1);
 [searchInfix]: https://github.com/nodef/extra-iterable/wiki/searchInfix
 [searchSubsequence]: https://github.com/nodef/extra-iterable/wiki/searchSubsequence
 [scan]: https://github.com/nodef/extra-iterable/wiki/scan
+[:vhs:]: https://asciinema.org/a/339813

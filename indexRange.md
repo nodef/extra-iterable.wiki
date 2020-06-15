@@ -35,4 +35,4 @@ iterable.indexRange(x, 1, -10);
 [indexRange]: https://github.com/nodef/extra-iterable/wiki/indexRange
 [size]: https://github.com/nodef/extra-iterable/wiki/size
 [isEmpty]: https://github.com/nodef/extra-iterable/wiki/isEmpty
-[:vhs:]: https://asciinema.org/a/331949
+[:vhs:]: https://asciinema.org/a/339761

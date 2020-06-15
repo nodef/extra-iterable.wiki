@@ -36,7 +36,6 @@ iterable.searchInfixRight(x, y, null, v => Math.abs(v));
 - [List-Extra.isInfixOf: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#isInfixOf)
 
 [isInfix]: https://github.com/nodef/extra-iterable/wiki/isInfix
-[:vhs:]: https://asciinema.org/a/331960
 [searchInfix]: https://github.com/nodef/extra-iterable/wiki/searchInfix
 [searchInfixRight]: https://github.com/nodef/extra-iterable/wiki/searchInfixRight
 [searchInfixAll]: https://github.com/nodef/extra-iterable/wiki/searchInfixAll
@@ -47,3 +46,4 @@ iterable.searchInfixRight(x, y, null, v => Math.abs(v));
 [:package:]: https://www.npmjs.com/package/@extra-iterable/search-infix-right
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/search-infix-right.min
 [:ledger:]: https://unpkg.com/@extra-iterable/search-infix-right/
+[:vhs:]: https://asciinema.org/a/339817

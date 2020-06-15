@@ -32,7 +32,6 @@ iterable.scanWhile(x, v => v % 6 !== 0);
 [search]: https://github.com/nodef/extra-iterable/wiki/search
 [searchRight]: https://github.com/nodef/extra-iterable/wiki/searchRight
 [searchAll]: https://github.com/nodef/extra-iterable/wiki/searchAll
-[:vhs:]: https://asciinema.org/a/331995
 [:running:]: https://npm.runkit.com/@extra-iterable/scan-while
 [:package:]: https://www.npmjs.com/package/@extra-iterable/scan-while
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/scan-while.min
@@ -43,3 +42,4 @@ iterable.scanWhile(x, v => v % 6 !== 0);
 [scanUntilRight]: https://github.com/nodef/extra-iterable/wiki/scanUntilRight
 [scan]: https://github.com/nodef/extra-iterable/wiki/scan
 [find]: https://github.com/nodef/extra-iterable/wiki/find
+[:vhs:]: https://asciinema.org/a/339811

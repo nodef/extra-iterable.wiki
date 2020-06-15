@@ -34,4 +34,4 @@ iterable.min(x, null, v => Math.abs(v));
 [max]: https://github.com/nodef/extra-iterable/wiki/max
 [min]: https://github.com/nodef/extra-iterable/wiki/min
 [range]: https://github.com/nodef/extra-iterable/wiki/range
-[:vhs:]: https://asciinema.org/a/331983
+[:vhs:]: https://asciinema.org/a/339795

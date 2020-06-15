@@ -29,10 +29,10 @@ var x = [2, 4, 5, 6, 8];
 
 [cut]: https://github.com/nodef/extra-iterable/wiki/cut
 [split]: https://github.com/nodef/extra-iterable/wiki/split
-[:vhs:]: https://asciinema.org/a/332004
 [splitAt]: https://github.com/nodef/extra-iterable/wiki/splitAt
 [group]: https://github.com/nodef/extra-iterable/wiki/group
 [:running:]: https://npm.runkit.com/@extra-iterable/split-at
 [:package:]: https://www.npmjs.com/package/@extra-iterable/split-at
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/split-at.min
 [:ledger:]: https://unpkg.com/@extra-iterable/split-at/
+[:vhs:]: https://asciinema.org/a/339831

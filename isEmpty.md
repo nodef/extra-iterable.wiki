@@ -32,4 +32,4 @@ iterable.isEmpty(x);
 [:ledger:]: https://unpkg.com/@extra-iterable/is-empty/
 [index]: https://github.com/nodef/extra-iterable/wiki/index
 [indexRange]: https://github.com/nodef/extra-iterable/wiki/indexRange
-[:vhs:]: https://asciinema.org/a/331958
+[:vhs:]: https://asciinema.org/a/339770

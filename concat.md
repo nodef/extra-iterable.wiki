@@ -26,6 +26,6 @@ var y = [3, 4];
 [:package:]: https://www.npmjs.com/package/@extra-iterable/concat
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/concat.min
 [:ledger:]: https://unpkg.com/@extra-iterable/concat/
-[:vhs:]: https://asciinema.org/a/331916
 [concat]: https://github.com/nodef/extra-iterable/wiki/concat
 [join]: https://github.com/nodef/extra-iterable/wiki/join
+[:vhs:]: https://asciinema.org/a/339725

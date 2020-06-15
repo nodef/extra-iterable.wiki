@@ -25,4 +25,4 @@ var x = ['A', 'B', 'C'];
 [:package:]: https://www.npmjs.com/package/@extra-iterable/entries
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/entries.min
 [:ledger:]: https://unpkg.com/@extra-iterable/entries/
-[:vhs:]: https://asciinema.org/a/331927
+[:vhs:]: https://asciinema.org/a/339740

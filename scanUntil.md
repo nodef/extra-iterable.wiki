@@ -32,7 +32,6 @@ iterable.scanUntil(x, v => v % 6 === 0);
 [search]: https://github.com/nodef/extra-iterable/wiki/search
 [searchRight]: https://github.com/nodef/extra-iterable/wiki/searchRight
 [searchAll]: https://github.com/nodef/extra-iterable/wiki/searchAll
-[:vhs:]: https://asciinema.org/a/331995
 [:running:]: https://npm.runkit.com/@extra-iterable/scan-until
 [:package:]: https://www.npmjs.com/package/@extra-iterable/scan-until
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/scan-until.min
@@ -43,3 +42,4 @@ iterable.scanUntil(x, v => v % 6 === 0);
 [scanUntilRight]: https://github.com/nodef/extra-iterable/wiki/scanUntilRight
 [scan]: https://github.com/nodef/extra-iterable/wiki/scan
 [find]: https://github.com/nodef/extra-iterable/wiki/find
+[:vhs:]: https://asciinema.org/a/339809

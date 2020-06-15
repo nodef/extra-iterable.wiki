@@ -23,4 +23,4 @@ var x = [1, 2, 3];
 [intermix]: https://github.com/nodef/extra-iterable/wiki/intermix
 [intersperse]: https://github.com/nodef/extra-iterable/wiki/intersperse
 [interpolate]: https://github.com/nodef/extra-iterable/wiki/interpolate
-[:vhs:]: https://asciinema.org/a/331953
+[:vhs:]: https://asciinema.org/a/339765

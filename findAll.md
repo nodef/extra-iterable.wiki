@@ -29,7 +29,6 @@ var x = [1, 2, 3, 4, 5];
 [filter]: https://github.com/nodef/extra-iterable/wiki/filter
 [reduce]: https://github.com/nodef/extra-iterable/wiki/reduce
 [accumulate]: https://github.com/nodef/extra-iterable/wiki/accumulate
-[:vhs:]: https://asciinema.org/a/331930
 [:running:]: https://npm.runkit.com/@extra-iterable/find-all
 [:package:]: https://www.npmjs.com/package/@extra-iterable/find-all
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/find-all.min
@@ -39,3 +38,4 @@ var x = [1, 2, 3, 4, 5];
 [findAll]: https://github.com/nodef/extra-iterable/wiki/findAll
 [search]: https://github.com/nodef/extra-iterable/wiki/search
 [scan]: https://github.com/nodef/extra-iterable/wiki/scan
+[:vhs:]: https://asciinema.org/a/339746

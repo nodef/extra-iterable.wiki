@@ -28,4 +28,4 @@ iterable.forEach(x, v => console.log(v));
 [:package:]: https://www.npmjs.com/package/@extra-iterable/for-each
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/for-each.min
 [:ledger:]: https://unpkg.com/@extra-iterable/for-each/
-[:vhs:]: https://asciinema.org/a/331937
+[:vhs:]: https://asciinema.org/a/339750

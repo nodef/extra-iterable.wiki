@@ -34,4 +34,4 @@ var x = [1, 2, 3, 4, 5];
 [cutAt]: https://github.com/nodef/extra-iterable/wiki/cutAt
 [cutAtRight]: https://github.com/nodef/extra-iterable/wiki/cutAtRight
 [group]: https://github.com/nodef/extra-iterable/wiki/group
-[:vhs:]: https://asciinema.org/a/339686
+[:vhs:]: https://asciinema.org/a/339730

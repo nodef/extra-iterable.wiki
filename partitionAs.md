@@ -32,5 +32,5 @@ iterable.partitionAs(x, v => v % 3);
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/partition-as.min
 [:ledger:]: https://unpkg.com/@extra-iterable/partition-as/
 [group]: https://github.com/nodef/extra-iterable/wiki/group
-[:vhs:]: https://asciinema.org/a/331986
 [count]: https://github.com/nodef/extra-iterable/wiki/count
+[:vhs:]: https://asciinema.org/a/339797

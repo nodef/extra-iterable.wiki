@@ -12,4 +12,4 @@ iterable.fromAuthor;
 [:package:]: https://www.npmjs.com/package/@extra-iterable/from-author
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/from-author.min
 [:ledger:]: https://unpkg.com/@extra-iterable/from-author/
-[:vhs:]: https://asciinema.org/a/331940
+[:vhs:]: https://asciinema.org/a/339752

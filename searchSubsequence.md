@@ -37,7 +37,6 @@ iterable.searchSubsequence(x, [-2, -4], null, v => Math.abs(v));
 [isInfix]: https://github.com/nodef/extra-iterable/wiki/isInfix
 [isSuffix]: https://github.com/nodef/extra-iterable/wiki/isSuffix
 [isSubsequence]: https://github.com/nodef/extra-iterable/wiki/isSubsequence
-[:vhs:]: https://asciinema.org/a/331966
 [:running:]: https://npm.runkit.com/@extra-iterable/search-subsequence
 [:package:]: https://www.npmjs.com/package/@extra-iterable/search-subsequence
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/search-subsequence.min
@@ -45,3 +44,4 @@ iterable.searchSubsequence(x, [-2, -4], null, v => Math.abs(v));
 [search]: https://github.com/nodef/extra-iterable/wiki/search
 [scan]: https://github.com/nodef/extra-iterable/wiki/scan
 [find]: https://github.com/nodef/extra-iterable/wiki/find
+[:vhs:]: https://asciinema.org/a/339819
