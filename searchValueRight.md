@@ -1,5 +1,6 @@
 Searches a value, from right. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Alternatives: [search], [searchRight], [searchAll].
+> Alternatives: [searchValue], [searchValueRight], [searchValueAll].
+> Similar: [search], [scan], [find].
 
 ```javascript
 iterable.searchValueRight(x, v, [fc], [fm]);

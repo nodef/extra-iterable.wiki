@@ -1,5 +1,7 @@
 Checks if iterable contains an infix. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Similar: [infix], [infixes], [isInfix].
+> Alternatives: [searchInfix], [searchInfixRight], [searchInfixAll].<br>
+> Similar: [isInfix], [searchInfix].<br>
+> Similar: [search], [scan], [find].
 
 ```javascript
 iterable.isInfix(x, y, fc, [fm]);
@@ -35,7 +37,5 @@ iterable.isInfix(x, [-2, -3], null, v => Math.abs(v));
 [:package:]: https://www.npmjs.com/package/@extra-iterable/is-infix
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/is-infix.min
 [:ledger:]: https://unpkg.com/@extra-iterable/is-infix/
-[infix]: https://github.com/nodef/extra-iterable/wiki/infix
-[infixes]: https://github.com/nodef/extra-iterable/wiki/infixes
 [isInfix]: https://github.com/nodef/extra-iterable/wiki/isInfix
 [:vhs:]: https://asciinema.org/a/331960

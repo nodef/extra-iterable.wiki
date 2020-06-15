@@ -1,6 +1,6 @@
 Gets values at indices. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [get], [getAll].<br>
-> Similar: [get], [set].
+> Similar: [get], [set], [remove].
 
 ```javascript
 iterable.getAll(x, is);

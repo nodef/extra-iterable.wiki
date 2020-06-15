@@ -1,5 +1,6 @@
 Searches a value throughout. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Alternatives: [search], [searchRight], [searchAll].
+> Alternatives: [searchValue], [searchValueRight], [searchValueAll].
+> Similar: [search], [scan], [find].
 
 ```javascript
 iterable.searchValueAll(x, v, [fc], [fm]);

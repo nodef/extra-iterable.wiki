@@ -1,5 +1,6 @@
 Finds values passing a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Similar: [map], [filter], [reduce], [accumulate].
+> Alternatives: [find], [findRight], [findAll].<br>
+> Similar: [search], [scan], [find].
 
 ```javascript
 iterable.findAll(x, fn);

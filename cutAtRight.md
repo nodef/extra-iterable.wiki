@@ -1,6 +1,6 @@
 Breaks iterable after given indices. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Alternatives: [cut], [cutRight].<br>
-> Similar: [cut], [split].
+> Alternatives: [cut], [cutRight], [cutAt], [cutAtRight].<br>
+> Similar: [cut], [split], [group].
 
 ```javascript
 iterable.cutAtRight(x, is);

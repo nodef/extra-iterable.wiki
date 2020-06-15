@@ -1,5 +1,4 @@
 Finds largest entry. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Alternatives: [max], [maxIndex].<br>
 > Similar: [min], [max], [range].
 
 ```javascript
@@ -32,7 +31,6 @@ iterable.max(x, null, v => Math.abs(v));
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/max.min
 [:ledger:]: https://unpkg.com/@extra-iterable/max/
 [max]: https://github.com/nodef/extra-iterable/wiki/max
-[maxIndex]: https://github.com/nodef/extra-iterable/wiki/maxIndex
 [min]: https://github.com/nodef/extra-iterable/wiki/min
 [range]: https://github.com/nodef/extra-iterable/wiki/range
 [:vhs:]: https://asciinema.org/a/331979

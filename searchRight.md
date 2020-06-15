@@ -1,6 +1,6 @@
 Searches value passing a test, from right. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Alternatives: [findIndex], [findIndices].<br>
-> Similar: [find], [findIndex].
+> Alternatives: [search], [searchRight], [searchAll].<br>
+> Similar: [search], [scan], [find].
 
 ```javascript
 iterable.searchRight(x, fn);

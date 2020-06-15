@@ -1,5 +1,5 @@
 Gives values not present in another iterable. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Similar: [union], [intersection], [difference], [unique], [isUnique], [isDisjoint].
+> Similar: [union], [intersection], [difference], [symmetricDifference].
 
 ```javascript
 iterable.difference(x, y, [fc], [fm]);

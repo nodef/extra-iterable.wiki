@@ -1,4 +1,5 @@
 Appends iterables together. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+> Similar: [concat], [join].
 
 ```javascript
 iterable.concat(...xs);

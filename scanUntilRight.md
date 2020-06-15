@@ -1,5 +1,6 @@
 Scans until a test passes, from right. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Alternatives: [search], [searchRight], [searchAll].
+> Alternatives: [scanWhile], [scanWhileRight], [scanUntil], [scanUntilRight].<br>
+> Similar: [search], [scan], [find].
 
 ```javascript
 iterable.scanUntilRight(x, fn);

@@ -1,5 +1,6 @@
 Searches a subsequence. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [isPrefix], [isInfix], [isSuffix], [isSubsequence].
+> Similar: [search], [scan], [find].
 
 ```javascript
 iterable.searchSubsequence(x, y, [fc], [fm]);

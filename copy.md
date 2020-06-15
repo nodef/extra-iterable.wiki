@@ -1,5 +1,6 @@
 Copies part of iterable to another. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Similar: [copy], [copyWithin].
+> Alternatives: [copy], [copyWithin].<br>
+> Similar: [copy], [fill].
 
 ```javascript
 iterable.copy(x, y, [j], [i], [I]);

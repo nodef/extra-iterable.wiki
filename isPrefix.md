@@ -1,5 +1,5 @@
 Searches a prefix. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Similar: [isPrefix], [isInfix], [isSuffix], [isSubsequence].
+> Similar: [isValue], [isPrefix], [isInfix], [isSuffix], [isSubsequence].
 
 ```javascript
 iterable.isPrefix(x, y, [fc], [fm]);

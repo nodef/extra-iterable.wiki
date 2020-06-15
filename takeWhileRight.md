@@ -1,5 +1,5 @@
 Extracts values while a test passes, from right. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Alternatives: [take], [takeWhile].<br>
+> Alternatives: [take], [takeRight], [takeWhile], [takeWhileRight].<br>
 > Similar: [take], [drop].
 
 ```javascript

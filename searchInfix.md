@@ -1,5 +1,7 @@
 Searches an infix, from right. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Similar: [infix], [infixes], [isInfix].
+> Alternatives: [searchInfix], [searchInfixRight], [searchInfixAll].<br>
+> Similar: [isInfix], [searchInfix].<br>
+> Similar: [search], [scan], [find].
 
 ```javascript
 iterable.searchInfix(x, y, fc, [fm]);
@@ -31,8 +33,6 @@ iterable.isInfix(x, [-2, -3], null, v => Math.abs(v));
 - [Data.List.isInfixOf: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:isInfixOf)
 - [List-Extra.isInfixOf: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#isInfixOf)
 
-[infix]: https://github.com/nodef/extra-iterable/wiki/infix
-[infixes]: https://github.com/nodef/extra-iterable/wiki/infixes
 [isInfix]: https://github.com/nodef/extra-iterable/wiki/isInfix
 [:vhs:]: https://asciinema.org/a/331960
 [:running:]: https://npm.runkit.com/@extra-iterable/search-infix

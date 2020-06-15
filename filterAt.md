@@ -1,6 +1,6 @@
 Keeps the values at given indices. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Alternatives: [get], [getAll].<br>
-> Similar: [get], [set].
+> Alternatives: [filter], [filterAt].<br>
+> Similar: [map], [filter], [reject], [reduce], [accumulate].
 
 ```javascript
 iterable.filterAt(x, is);

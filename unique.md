@@ -1,5 +1,5 @@
 Removes duplicate values. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Similar: [union], [intersection], [difference], [unique], [isUnique], [isDisjoint].
+> Alterantives: [unique], [isUnique].<br>
 
 ```javascript
 iterable.unique(x, [fc], [fm]);

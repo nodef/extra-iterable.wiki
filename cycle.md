@@ -1,5 +1,5 @@
 Gives values that cycle through an iterable. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Similar: [repeat], [cycle].
+> Similar: [repeat], [cycle], [rotate], [reverse].
 
 ```javascript
 iterable.cycle(x, [i], [n]);

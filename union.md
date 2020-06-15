@@ -1,5 +1,5 @@
 Gives values present in any iterable. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Similar: [union], [intersection], [difference], [unique], [isUnique], [isDisjoint].
+> Similar: [union], [intersection], [difference], [symmetricDifference].
 
 ```javascript
 iterable.union(x, y, [fc], [fm]);

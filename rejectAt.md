@@ -1,4 +1,5 @@
 Discards the values at given indices. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+> Similar: [map], [filter], [reject], [reduce], [accumulate].
 > Alternatives: [get], [getAll].<br>
 > Similar: [get], [set].
 

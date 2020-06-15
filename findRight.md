@@ -1,6 +1,6 @@
 Finds value passing a test, from right. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Alternatives: [find], [findRight].<br>
-> Similar: [find], [findIndex].
+> Alternatives: [find], [findRight], [findAll].<br>
+> Similar: [search], [scan], [find].
 
 ```javascript
 iterable.findRight(x, fn);

@@ -1,5 +1,5 @@
 Updates values based on map function. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Similar: [map], [filter], [reduce], [accumulate].
+> Similar: [map], [filter], [reject], [reduce], [accumulate].
 
 ```javascript
 iterable.map(x, fn);

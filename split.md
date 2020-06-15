@@ -1,5 +1,6 @@
 Breaks iterable considering indices as separator. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Similar: [cut], [split].
+> Alternatives: [split], [splitAt].<br>
+> Similar: [cut], [split], [group].
 
 ```javascript
 iterable.split(x, is);

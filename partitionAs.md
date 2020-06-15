@@ -1,6 +1,6 @@
 Segregates values by similarity. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [partition], [partitionAs].<br>
-> Similar: [group], [partition].
+> Similar: [count], [partition].
 
 ```javascript
 iterable.partitionAs(x, [fn]);

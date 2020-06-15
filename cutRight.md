@@ -1,6 +1,6 @@
 Breaks iterable after test passes. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Alternatives: [cut], [cutRight].<br>
-> Similar: [cut], [split].
+> Alternatives: [cut], [cutRight], [cutAt], [cutAtRight].<br>
+> Similar: [cut], [split], [group].
 
 ```javascript
 iterable.cutRight(x, fn);

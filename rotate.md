@@ -1,4 +1,5 @@
 Rotates values in iterable. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+> Similar: [repeat], [cycle], [rotate], [reverse].
 
 ```javascript
 iterable.rotate(x, [n]);

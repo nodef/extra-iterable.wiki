@@ -1,5 +1,5 @@
 Sets value at index. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Similar: [get], [set].
+> Similar: [get], [set], [remove].
 
 ```javascript
 iterable.set(x, i, v);

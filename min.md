@@ -1,5 +1,4 @@
 Finds smallest entry. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Alternatives: [min], [minIndex].<br>
 > Similar: [min], [max], [range].
 
 ```javascript
@@ -32,8 +31,6 @@ iterable.min(x, null, v => Math.abs(v));
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/min.min
 [:ledger:]: https://unpkg.com/@extra-iterable/min/
 [max]: https://github.com/nodef/extra-iterable/wiki/max
-[maxIndex]: https://github.com/nodef/extra-iterable/wiki/maxIndex
 [min]: https://github.com/nodef/extra-iterable/wiki/min
 [range]: https://github.com/nodef/extra-iterable/wiki/range
-[minIndex]: https://github.com/nodef/extra-iterable/wiki/minIndex
 [:vhs:]: https://asciinema.org/a/331983

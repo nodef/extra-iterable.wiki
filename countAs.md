@@ -1,5 +1,6 @@
 Counts occurrences of values. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Alternatives: [count], [countAs].
+> Alternatives: [count], [countAs].<br>
+> Similar: [count], [partition].
 
 ```javascript
 iterable.countAs(x, [fn]);

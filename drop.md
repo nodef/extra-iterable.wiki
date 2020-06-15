@@ -1,5 +1,5 @@
 Drops values from iterable. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Alternatives: [drop], [dropWhile].<br>
+> Alternatives: [drop], [dropRight], [dropWhile], [dropWhileRight].<br>
 > Similar: [take], [drop].
 
 ```javascript

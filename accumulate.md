@@ -1,5 +1,5 @@
 Produces accumulating values. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Similar: [map], [filter], [reduce], [accumulate].
+> Similar: [map], [filter], [reject], [reduce], [accumulate].
 
 ```javascript
 iterable.accumulate(x, fn, [acc]);
