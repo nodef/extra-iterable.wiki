@@ -1,12 +1,11 @@
-Drops values till a test passes. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Drops values, while a test passes. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [drop], [dropWhile].<br>
 > Similar: [take], [drop].
 
 ```javascript
-iterable.dropWhile(x, fn, [ths]);
-// x:   an iterable
-// fn:  test function (v, i, x)
-// ths: this argument
+iterable.dropWhile(x, fn);
+// x:  an iterable
+// fn: test function (v, i, x)
 ```
 
 ```javascript

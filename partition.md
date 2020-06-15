@@ -3,10 +3,9 @@ Segregates values by test result. [:running:] [:vhs:] [:package:] [:moon:] [:led
 > Similar: [group], [partition].
 
 ```javascript
-iterable.partition(x, fn, [ths]);
-// x:   an iterable
-// fn:  test function (v, i, x)
-// ths: this argument
+iterable.partition(x, fn);
+// x:  an iterable
+// fn: test function (v, i, x)
 // --> [satisfies, doesnt]
 ```
 

@@ -1,11 +1,11 @@
-Breaks iterable after given indices. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Breaks iterable after test passes. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [cut], [cutRight].<br>
 > Similar: [cut], [split].
 
 ```javascript
-iterable.cutRight(x, is);
+iterable.cutRight(x, fn);
 // x:  an iterable
-// is: split indices (sorted)
+// fn: test function (v, i, x)
 ```
 
 ```javascript

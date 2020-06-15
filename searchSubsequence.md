@@ -1,12 +1,13 @@
-Checks if iterable has a subsequence. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Searches a subsequence. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [isPrefix], [isInfix], [isSuffix], [isSubsequence].
 
 ```javascript
-iterable.isSubsequence(x, y, [fc], [fm]);
+iterable.searchSubsequence(x, y, [fc], [fm]);
 // x:  an iterable
-// y:  subsequence?
+// y:  search subsequence
 // fc: compare function (a, b)
 // fm: map function (v, i, x)
+// --> start index of subsequence, -1 if not found
 ```
 
 ```javascript
@@ -31,12 +32,12 @@ iterable.isSubsequence(x, [-2, -4], null, v => Math.abs(v));
 - [Data.List.isSubsequenceOf: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:isSubsequenceOf)
 - [List-Extra.isSubsequenceOf: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#isSubsequenceOf)
 
-[:running:]: https://npm.runkit.com/@extra-iterable/is-subsequence
-[:package:]: https://www.npmjs.com/package/@extra-iterable/is-subsequence
-[:moon:]: https://www.npmjs.com/package/@extra-iterable/is-subsequence.min
-[:ledger:]: https://unpkg.com/@extra-iterable/is-subsequence/
 [isPrefix]: https://github.com/nodef/extra-iterable/wiki/isPrefix
 [isInfix]: https://github.com/nodef/extra-iterable/wiki/isInfix
 [isSuffix]: https://github.com/nodef/extra-iterable/wiki/isSuffix
 [isSubsequence]: https://github.com/nodef/extra-iterable/wiki/isSubsequence
 [:vhs:]: https://asciinema.org/a/331966
+[:running:]: https://npm.runkit.com/@extra-iterable/search-subsequence
+[:package:]: https://www.npmjs.com/package/@extra-iterable/search-subsequence
+[:moon:]: https://www.npmjs.com/package/@extra-iterable/search-subsequence.min
+[:ledger:]: https://unpkg.com/@extra-iterable/search-subsequence/

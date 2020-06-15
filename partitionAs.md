@@ -3,10 +3,9 @@ Segregates values by similarity. [:running:] [:vhs:] [:package:] [:moon:] [:ledg
 > Similar: [group], [partition].
 
 ```javascript
-iterable.partitionAs(x, [fn], [ths]);
-// x:   an iterable
-// fn:  map function (v, i, x)
-// ths: this argument
+iterable.partitionAs(x, [fn]);
+// x:  an iterable
+// fn: map function (v, i, x)
 // --> Map {key => values}
 ```
 

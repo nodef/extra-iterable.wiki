@@ -1,4 +1,4 @@
-Finds largest value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Finds largest entry. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [max], [maxIndex].<br>
 > Similar: [min], [max], [range].
 

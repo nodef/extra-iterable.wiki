@@ -1,4 +1,4 @@
-Finds smallest value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Finds smallest entry. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [min], [minIndex].<br>
 > Similar: [min], [max], [range].
 

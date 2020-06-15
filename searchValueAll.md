@@ -2,7 +2,7 @@ Searches a value throughout. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [search], [searchRight], [searchAll].
 
 ```javascript
-iterable.searchAll(x, v, [fc], [fm]);
+iterable.searchValueAll(x, v, [fc], [fm]);
 // x:  an iterable
 // v:  search value
 // fc: compare function (a, b)
@@ -31,11 +31,11 @@ var x = [1, 2, 3, -2, 5];
 - [iterable-binsearch: @krisselden](https://www.npmjs.com/package/iterable-binsearch)
 - [binarysearch: @soldair](https://www.npmjs.com/package/binarysearch)
 
-[:running:]: https://npm.runkit.com/@extra-iterable/search-all
-[:package:]: https://www.npmjs.com/package/@extra-iterable/search-all
-[:moon:]: https://www.npmjs.com/package/@extra-iterable/search-all.min
-[:ledger:]: https://unpkg.com/@extra-iterable/search-all/
 [search]: https://github.com/nodef/extra-iterable/wiki/search
 [searchRight]: https://github.com/nodef/extra-iterable/wiki/searchRight
 [searchAll]: https://github.com/nodef/extra-iterable/wiki/searchAll
 [:vhs:]: https://asciinema.org/a/331996
+[:running:]: https://npm.runkit.com/@extra-iterable/search-value-all
+[:package:]: https://www.npmjs.com/package/@extra-iterable/search-value-all
+[:moon:]: https://www.npmjs.com/package/@extra-iterable/search-value-all.min
+[:ledger:]: https://unpkg.com/@extra-iterable/search-value-all/

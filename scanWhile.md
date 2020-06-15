@@ -1,13 +1,11 @@
-Searches a value from left. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Scans from left, while a test passes. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [search], [searchRight], [searchAll].
 
 ```javascript
-iterable.search(x, v, [fc], [fm]);
+iterable.scanWhile(x, fn);
 // x:  an iterable
-// v:  search value
-// fc: compare function (a, b)
-// fm: map function (v, i, x)
-// --> index of value, -1 if not found
+// fn: test function (v, i, x)
+// --> index where test fails
 ```
 
 ```javascript
@@ -32,11 +30,11 @@ iterable.search(x, 2, null, v => Math.abs(v));
 - [iterable-binsearch: @krisselden](https://www.npmjs.com/package/iterable-binsearch)
 - [binarysearch: @soldair](https://www.npmjs.com/package/binarysearch)
 
-[:running:]: https://npm.runkit.com/@extra-iterable/search
-[:package:]: https://www.npmjs.com/package/@extra-iterable/search
-[:moon:]: https://www.npmjs.com/package/@extra-iterable/search.min
-[:ledger:]: https://unpkg.com/@extra-iterable/search/
 [search]: https://github.com/nodef/extra-iterable/wiki/search
 [searchRight]: https://github.com/nodef/extra-iterable/wiki/searchRight
 [searchAll]: https://github.com/nodef/extra-iterable/wiki/searchAll
 [:vhs:]: https://asciinema.org/a/331995
+[:running:]: https://npm.runkit.com/@extra-iterable/scan-while
+[:package:]: https://www.npmjs.com/package/@extra-iterable/scan-while
+[:moon:]: https://www.npmjs.com/package/@extra-iterable/scan-while.min
+[:ledger:]: https://unpkg.com/@extra-iterable/scan-while/

@@ -2,8 +2,9 @@ Converts a once iterable to many. [:running:] [:vhs:] [:package:] [:moon:] [:led
 > Similar: [isOnce], [isMany], [many].
 
 ```javascript
-iterable.many(x);
-// x: an iterable
+iterable.many(x, [now]);
+// x:   an iterable
+// now: consume immediately? (false)
 ```
 
 ```javascript

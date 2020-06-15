@@ -1,11 +1,11 @@
-Extracts given number of values from iterable. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Extracts values from iterable. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [take], [takeWhile].<br>
 > Similar: [take], [drop].
 
 ```javascript
 iterable.take(x, [n]);
 // x: an iterable
-// n: number of values
+// n: number of values (1)
 ```
 
 ```javascript

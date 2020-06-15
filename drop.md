@@ -1,11 +1,11 @@
-Drops given number of values from iterable. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Drops values from iterable. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [drop], [dropWhile].<br>
 > Similar: [take], [drop].
 
 ```javascript
 iterable.drop(x, [n]);
 // x: an iterable
-// n: number of values
+// n: number of values (1)
 ```
 
 ```javascript

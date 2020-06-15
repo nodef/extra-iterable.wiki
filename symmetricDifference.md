@@ -1,8 +1,8 @@
-Gives values of an iterable not present in another. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Gives values not present in both iterables. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [union], [intersection], [difference], [unique], [isUnique], [isDisjoint].
 
 ```javascript
-iterable.difference(x, y, [fc], [fm]);
+iterable.symmetricDifference(x, y, [fc], [fm]);
 // x:  an iterable
 // y:  another iterable
 // fc: compare function (a, b)
@@ -35,10 +35,6 @@ var y = [-2, -4];
 - [Data.Set.difference: Haskell](http://hackage.haskell.org/package/containers-0.6.2.1/docs/Data-Set.html#v:difference)
 - [Set.difference: Python](https://www.programiz.com/python-programming/methods/set/difference)
 
-[:running:]: https://npm.runkit.com/@extra-iterable/difference
-[:package:]: https://www.npmjs.com/package/@extra-iterable/difference
-[:moon:]: https://www.npmjs.com/package/@extra-iterable/difference.min
-[:ledger:]: https://unpkg.com/@extra-iterable/difference/
 [union]: https://github.com/nodef/extra-iterable/wiki/union
 [intersection]: https://github.com/nodef/extra-iterable/wiki/intersection
 [difference]: https://github.com/nodef/extra-iterable/wiki/difference
@@ -46,3 +42,7 @@ var y = [-2, -4];
 [isUnique]: https://github.com/nodef/extra-iterable/wiki/isUnique
 [isDisjoint]: https://github.com/nodef/extra-iterable/wiki/isDisjoint
 [:vhs:]: https://asciinema.org/a/331924
+[:running:]: https://npm.runkit.com/@extra-iterable/symmetric-difference
+[:package:]: https://www.npmjs.com/package/@extra-iterable/symmetric-difference
+[:moon:]: https://www.npmjs.com/package/@extra-iterable/symmetric-difference.min
+[:ledger:]: https://unpkg.com/@extra-iterable/symmetric-difference/

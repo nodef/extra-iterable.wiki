@@ -2,8 +2,9 @@ Gets first value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [head], [tail], [init], [last].
 
 ```javascript
-iterable.head(x);
-// x: an iterable
+iterable.head(x, [vd]);
+// x:  an iterable
+// vd: default value
 ```
 
 ```javascript

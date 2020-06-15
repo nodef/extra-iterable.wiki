@@ -1,4 +1,4 @@
-Checks if iterable starts with a prefix. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Searches a prefix. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [isPrefix], [isInfix], [isSuffix], [isSubsequence].
 
 ```javascript

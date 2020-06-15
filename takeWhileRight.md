@@ -1,12 +1,11 @@
-Extracts values till a test passes. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Extracts values while a test passes, from right. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [take], [takeWhile].<br>
 > Similar: [take], [drop].
 
 ```javascript
-iterable.takeWhile(x, fn, [ths]);
-// x:   an iterable
-// fn:  test function (v, i, x)
-// ths: this argument
+iterable.takeWhileRight(x, fn);
+// x:  an iterable
+// fn: test function (v, i, x)
 ```
 
 ```javascript
@@ -28,8 +27,8 @@ var x = [1, 2, 3, 4, 5];
 [take]: https://github.com/nodef/extra-iterable/wiki/take
 [takeWhile]: https://github.com/nodef/extra-iterable/wiki/takeWhile
 [drop]: https://github.com/nodef/extra-iterable/wiki/drop
-[:running:]: https://npm.runkit.com/@extra-iterable/take-while
-[:package:]: https://www.npmjs.com/package/@extra-iterable/take-while
-[:moon:]: https://www.npmjs.com/package/@extra-iterable/take-while.min
-[:ledger:]: https://unpkg.com/@extra-iterable/take-while/
 [:vhs:]: https://asciinema.org/a/332008
+[:running:]: https://npm.runkit.com/@extra-iterable/take-while-right
+[:package:]: https://www.npmjs.com/package/@extra-iterable/take-while-right
+[:moon:]: https://www.npmjs.com/package/@extra-iterable/take-while-right.min
+[:ledger:]: https://unpkg.com/@extra-iterable/take-while-right/

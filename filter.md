@@ -2,10 +2,9 @@ Keeps the values which pass a test. [:running:] [:vhs:] [:package:] [:moon:] [:l
 > Similar: [map], [filter], [reduce], [accumulate].
 
 ```javascript
-iterable.filter(x, fn, [ths]);
-// x:   an iterable
-// fn:  test function (v, i, x)
-// ths: this argument
+iterable.filter(x, fn);
+// x:  an iterable
+// fn: test function (v, i, x)
 ```
 
 ```javascript

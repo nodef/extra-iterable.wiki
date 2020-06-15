@@ -1,12 +1,11 @@
-Extracts values till a test passes. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Extracts values, while a test passes. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [take], [takeWhile].<br>
 > Similar: [take], [drop].
 
 ```javascript
-iterable.takeWhile(x, fn, [ths]);
-// x:   an iterable
-// fn:  test function (v, i, x)
-// ths: this argument
+iterable.takeWhile(x, fn);
+// x:  an iterable
+// fn: test function (v, i, x)
 ```
 
 ```javascript

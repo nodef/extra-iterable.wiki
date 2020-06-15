@@ -2,10 +2,9 @@ Checks if all values satisfy a test. [:running:] [:vhs:] [:package:] [:moon:] [:
 > Similar: [some], [every].
 
 ```javascript
-iterable.every(x, [fn], [ths]);
-// x:   an iterable
-// fn:  test function (v, i ,x)
-// ths: this argument
+iterable.every(x, [fn]);
+// x:  an iterable
+// fn: test function (v, i, x)
 ```
 
 ```javascript

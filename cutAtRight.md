@@ -3,7 +3,7 @@ Breaks iterable after given indices. [:running:] [:vhs:] [:package:] [:moon:] [:
 > Similar: [cut], [split].
 
 ```javascript
-iterable.cutRight(x, is);
+iterable.cutAtRight(x, is);
 // x:  an iterable
 // is: split indices (sorted)
 ```
@@ -26,11 +26,11 @@ var x = [1, 2, 3, 4, 5];
 
 [left]: https://github.com/nodef/extra-iterable/wiki/cut
 [right]: https://github.com/nodef/extra-iterable/wiki/cutRight
-[:running:]: https://npm.runkit.com/@extra-iterable/cut-right
-[:package:]: https://www.npmjs.com/package/@extra-iterable/cut-right
-[:moon:]: https://www.npmjs.com/package/@extra-iterable/cut-right.min
-[:ledger:]: https://unpkg.com/@extra-iterable/cut-right/
 [cut]: https://github.com/nodef/extra-iterable/wiki/cut
 [cutRight]: https://github.com/nodef/extra-iterable/wiki/cutRight
 [split]: https://github.com/nodef/extra-iterable/wiki/split
 [:vhs:]: https://asciinema.org/a/331922
+[:running:]: https://npm.runkit.com/@extra-iterable/cut-at-right
+[:package:]: https://www.npmjs.com/package/@extra-iterable/cut-at-right
+[:moon:]: https://www.npmjs.com/package/@extra-iterable/cut-at-right.min
+[:ledger:]: https://unpkg.com/@extra-iterable/cut-at-right/

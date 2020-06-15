@@ -1,11 +1,11 @@
-Extracts given number of values from iterable. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Extracts values of iterable, from right. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [take], [takeWhile].<br>
 > Similar: [take], [drop].
 
 ```javascript
-iterable.take(x, [n]);
+iterable.takeRight(x, [n]);
 // x: an iterable
-// n: number of values
+// n: number of values (1)
 ```
 
 ```javascript
@@ -27,8 +27,8 @@ var x = [1, 2, 3, 4, 5];
 [take]: https://github.com/nodef/extra-iterable/wiki/take
 [takeWhile]: https://github.com/nodef/extra-iterable/wiki/takeWhile
 [drop]: https://github.com/nodef/extra-iterable/wiki/drop
-[:running:]: https://npm.runkit.com/@extra-iterable/take
-[:package:]: https://www.npmjs.com/package/@extra-iterable/take
-[:moon:]: https://www.npmjs.com/package/@extra-iterable/take.min
-[:ledger:]: https://unpkg.com/@extra-iterable/take/
 [:vhs:]: https://asciinema.org/a/332007
+[:running:]: https://npm.runkit.com/@extra-iterable/take-right
+[:package:]: https://www.npmjs.com/package/@extra-iterable/take-right
+[:moon:]: https://www.npmjs.com/package/@extra-iterable/take-right.min
+[:ledger:]: https://unpkg.com/@extra-iterable/take-right/

@@ -1,8 +1,8 @@
-Searches a value from right. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Searches a value, from right. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [search], [searchRight], [searchAll].
 
 ```javascript
-iterable.searchRight(x, v, [fc], [fm]);
+iterable.searchValueRight(x, v, [fc], [fm]);
 // x:  an iterable
 // v:  search value
 // fc: compare function (a, b)
@@ -31,11 +31,11 @@ iterable.searchRight(x, 2, null, v => Math.abs(v));
 - [iterable-binsearch: @krisselden](https://www.npmjs.com/package/iterable-binsearch)
 - [binarysearch: @soldair](https://www.npmjs.com/package/binarysearch)
 
-[:running:]: https://npm.runkit.com/@extra-iterable/search-right
-[:package:]: https://www.npmjs.com/package/@extra-iterable/search-right
-[:moon:]: https://www.npmjs.com/package/@extra-iterable/search-right.min
-[:ledger:]: https://unpkg.com/@extra-iterable/search-right/
 [search]: https://github.com/nodef/extra-iterable/wiki/search
 [searchRight]: https://github.com/nodef/extra-iterable/wiki/searchRight
 [searchAll]: https://github.com/nodef/extra-iterable/wiki/searchAll
 [:vhs:]: https://asciinema.org/a/331997
+[:running:]: https://npm.runkit.com/@extra-iterable/search-value-right
+[:package:]: https://www.npmjs.com/package/@extra-iterable/search-value-right
+[:moon:]: https://www.npmjs.com/package/@extra-iterable/search-value-right.min
+[:ledger:]: https://unpkg.com/@extra-iterable/search-value-right/

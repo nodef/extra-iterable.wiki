@@ -1,11 +1,10 @@
-Keeps the values which pass a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Discards the values which pass a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [map], [filter], [reduce], [accumulate].
 
 ```javascript
-iterable.filter(x, fn, [ths]);
-// x:   an iterable
-// fn:  test function (v, i, x)
-// ths: this argument
+iterable.reject(x, fn);
+// x:  an iterable
+// fn: test function (v, i, x)
 ```
 
 ```javascript
@@ -25,12 +24,12 @@ var x = [1, 2, 3, 4, 5];
 - [Array.prototype.filter: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/filter)
 - [iterable_filter: PHP](https://www.php.net/manual/en/function.iterable-filter.php)
 
-[:running:]: https://npm.runkit.com/@extra-iterable/filter
-[:package:]: https://www.npmjs.com/package/@extra-iterable/filter
-[:moon:]: https://www.npmjs.com/package/@extra-iterable/filter.min
-[:ledger:]: https://unpkg.com/@extra-iterable/filter/
 [map]: https://github.com/nodef/extra-iterable/wiki/map
 [filter]: https://github.com/nodef/extra-iterable/wiki/filter
 [reduce]: https://github.com/nodef/extra-iterable/wiki/reduce
 [accumulate]: https://github.com/nodef/extra-iterable/wiki/accumulate
 [:vhs:]: https://asciinema.org/a/331930
+[:running:]: https://npm.runkit.com/@extra-iterable/reject
+[:package:]: https://www.npmjs.com/package/@extra-iterable/reject
+[:moon:]: https://www.npmjs.com/package/@extra-iterable/reject.min
+[:ledger:]: https://unpkg.com/@extra-iterable/reject/

@@ -2,10 +2,9 @@ Counts occurrences of values. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:
 > Alternatives: [count], [countAs].
 
 ```javascript
-iterable.countAs(x, [fn], [ths]);
-// x:   an iterable
-// fn:  map function (v, i, x)
-// ths: this argument
+iterable.countAs(x, [fn]);
+// x:  an iterable
+// fn: map function (v, i, x)
 // --> Map {value => count}
 ```
 

@@ -1,11 +1,9 @@
-Removes or replaces existing values. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Removes value at index. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 ```javascript
-iterable.splice(x, [i], [n], ...vs);
-// x:  an iterable
-// i:  remove index (0)
-// n:  number of values to remove (rest)
-// vs: values to insert
+iterable.remove(x, i);
+// x: an iterable
+// i: index
 ```
 
 ```javascript
@@ -27,8 +25,8 @@ var x = [1, 2, 3, 4, 5];
 - [Array.prototype.splice: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/splice)
 - [immutable-iterable-prototype: @azu](https://github.com/azu/immutable-iterable-prototype)
 
-[:running:]: https://npm.runkit.com/@extra-iterable/splice
-[:package:]: https://www.npmjs.com/package/@extra-iterable/splice
-[:moon:]: https://www.npmjs.com/package/@extra-iterable/splice.min
-[:ledger:]: https://unpkg.com/@extra-iterable/splice/
 [:vhs:]: https://asciinema.org/a/332003
+[:running:]: https://npm.runkit.com/@extra-iterable/remove
+[:package:]: https://www.npmjs.com/package/@extra-iterable/remove
+[:moon:]: https://www.npmjs.com/package/@extra-iterable/remove.min
+[:ledger:]: https://unpkg.com/@extra-iterable/remove/

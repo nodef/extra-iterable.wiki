@@ -2,8 +2,9 @@ Gets last value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [head], [tail], [init], [last].
 
 ```javascript
-iterable.last(x);
-// x: an iterable
+iterable.last(x, [vd]);
+// x:  an iterable
+// vd: default value
 ```
 
 ```javascript

@@ -1,4 +1,4 @@
-Finds smallest and largest values. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Finds smallest and largest entries. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [min], [max], [range].
 
 ```javascript
@@ -6,7 +6,7 @@ iterable.range(x, [fc], [fm]);
 // x:  an iterable
 // fc: compare function (a, b)
 // fm: map function (v, i, x)
-// --> [min, max]
+// --> [smallest, largest]
 ```
 
 ```javascript

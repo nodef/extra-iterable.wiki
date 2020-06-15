@@ -1,12 +1,11 @@
-Finds last value passing a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Finds value passing a test, from right. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [find], [findRight].<br>
 > Similar: [find], [findIndex].
 
 ```javascript
-iterable.findRight(x, fn, [ths]);
-// x:   an iterable
-// fn:  test function (v, i, x)
-// ths: this argument
+iterable.findRight(x, fn);
+// x:  an iterable
+// fn: test function (v, i, x)
 ```
 
 ```javascript

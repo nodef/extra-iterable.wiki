@@ -1,11 +1,11 @@
-Gets values at indices. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Keeps the values at given indices. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [get], [getAll].<br>
 > Similar: [get], [set].
 
 ```javascript
-iterable.getAll(x, is);
+iterable.filterAt(x, is);
 // x:  an iterable
-// is: indices (sorted)
+// is: indices
 ```
 
 ```javascript
@@ -23,11 +23,11 @@ var x = [2, 4, 6, 8];
 
 - [iterableList.get: Java](https://docs.oracle.com/javase/7/docs/api/java/util/iterableList.html#get(int))
 
-[:running:]: https://npm.runkit.com/@extra-iterable/get-all
-[:package:]: https://www.npmjs.com/package/@extra-iterable/get-all
-[:moon:]: https://www.npmjs.com/package/@extra-iterable/get-all.min
-[:ledger:]: https://unpkg.com/@extra-iterable/get-all/
 [get]: https://github.com/nodef/extra-iterable/wiki/get
 [getAll]: https://github.com/nodef/extra-iterable/wiki/getAll
 [set]: https://github.com/nodef/extra-iterable/wiki/set
 [:vhs:]: https://asciinema.org/a/331943
+[:running:]: https://npm.runkit.com/@extra-iterable/filter-at
+[:package:]: https://www.npmjs.com/package/@extra-iterable/filter-at
+[:moon:]: https://www.npmjs.com/package/@extra-iterable/filter-at.min
+[:ledger:]: https://unpkg.com/@extra-iterable/filter-at/
