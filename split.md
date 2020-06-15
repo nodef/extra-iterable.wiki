@@ -1,11 +1,11 @@
-Breaks iterable considering indices as separator. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Breaks iterable considering test as separator. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [split], [splitAt].<br>
 > Similar: [cut], [split], [group].
 
 ```javascript
-iterable.split(x, is);
+iterable.split(x, fn);
 // x:  an iterable
-// is: indices (sorted)
+// fn: test function (v, i, x)
 ```
 
 ```javascript

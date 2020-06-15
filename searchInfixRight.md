@@ -1,12 +1,12 @@
-Checks if iterable contains an infix. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Searches an infix, from right. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [searchInfix], [searchInfixRight], [searchInfixAll].<br>
 > Similar: [isInfix], [searchInfix].<br>
 > Similar: [search], [scan], [find].
 
 ```javascript
-iterable.isInfix(x, y, fc, [fm]);
+iterable.searchInfixRight(x, y, fc, [fm]);
 // x:  an iterable
-// y:  infix?
+// y:  search infix
 // fc: compare function (a, b)
 // fm: map function (v, i, x)
 ```
@@ -33,9 +33,15 @@ iterable.isInfix(x, [-2, -3], null, v => Math.abs(v));
 - [Data.List.isInfixOf: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:isInfixOf)
 - [List-Extra.isInfixOf: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#isInfixOf)
 
-[:running:]: https://npm.runkit.com/@extra-iterable/is-infix
-[:package:]: https://www.npmjs.com/package/@extra-iterable/is-infix
-[:moon:]: https://www.npmjs.com/package/@extra-iterable/is-infix.min
-[:ledger:]: https://unpkg.com/@extra-iterable/is-infix/
 [isInfix]: https://github.com/nodef/extra-iterable/wiki/isInfix
 [:vhs:]: https://asciinema.org/a/331960
+[searchInfix]: https://github.com/nodef/extra-iterable/wiki/searchInfix
+[searchInfixRight]: https://github.com/nodef/extra-iterable/wiki/searchInfixRight
+[searchInfixAll]: https://github.com/nodef/extra-iterable/wiki/searchInfixAll
+[search]: https://github.com/nodef/extra-iterable/wiki/search
+[scan]: https://github.com/nodef/extra-iterable/wiki/scan
+[find]: https://github.com/nodef/extra-iterable/wiki/find
+[:running:]: https://npm.runkit.com/@extra-iterable/search-infix-right
+[:package:]: https://www.npmjs.com/package/@extra-iterable/search-infix-right
+[:moon:]: https://www.npmjs.com/package/@extra-iterable/search-infix-right.min
+[:ledger:]: https://unpkg.com/@extra-iterable/search-infix-right/

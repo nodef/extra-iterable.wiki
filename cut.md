@@ -1,11 +1,11 @@
-Breaks iterable at given indices. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Breaks iterable when test passes. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [cut], [cutRight], [cutAt], [cutAtRight].<br>
 > Similar: [cut], [split], [group].
 
 ```javascript
-iterable.cut(x, is);
+iterable.cut(x, fn);
 // x:  an iterable
-// is: split indices (sorted)
+// fn: test function (v, i, x)
 ```
 
 ```javascript
@@ -31,7 +31,7 @@ var x = [1, 2, 3, 4, 5];
 [cut]: https://github.com/nodef/extra-iterable/wiki/cut
 [cutRight]: https://github.com/nodef/extra-iterable/wiki/cutRight
 [split]: https://github.com/nodef/extra-iterable/wiki/split
-[:vhs:]: https://asciinema.org/a/331921
 [cutAt]: https://github.com/nodef/extra-iterable/wiki/cutAt
 [cutAtRight]: https://github.com/nodef/extra-iterable/wiki/cutAtRight
 [group]: https://github.com/nodef/extra-iterable/wiki/group
+[:vhs:]: https://asciinema.org/a/339686

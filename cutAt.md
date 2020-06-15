@@ -3,7 +3,7 @@ Breaks iterable at given indices. [:running:] [:vhs:] [:package:] [:moon:] [:led
 > Similar: [cut], [split], [group].
 
 ```javascript
-iterable.cut(x, is);
+iterable.cutAt(x, is);
 // x:  an iterable
 // is: split indices (sorted)
 ```
@@ -24,11 +24,14 @@ var x = [1, 2, 3, 4, 5];
 - [Data.List.splitAt: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:splitAt)
 - [numpy.split: Python](https://docs.scipy.org/doc/numpy/reference/generated/numpy.split.html)
 
-[:running:]: https://npm.runkit.com/@extra-iterable/cut
-[:package:]: https://www.npmjs.com/package/@extra-iterable/cut
-[:moon:]: https://www.npmjs.com/package/@extra-iterable/cut.min
-[:ledger:]: https://unpkg.com/@extra-iterable/cut/
 [cut]: https://github.com/nodef/extra-iterable/wiki/cut
 [cutRight]: https://github.com/nodef/extra-iterable/wiki/cutRight
 [split]: https://github.com/nodef/extra-iterable/wiki/split
-[:vhs:]: https://asciinema.org/a/331921
+[cutAt]: https://github.com/nodef/extra-iterable/wiki/cutAt
+[cutAtRight]: https://github.com/nodef/extra-iterable/wiki/cutAtRight
+[group]: https://github.com/nodef/extra-iterable/wiki/group
+[:running:]: https://npm.runkit.com/@extra-iterable/cut-at
+[:package:]: https://www.npmjs.com/package/@extra-iterable/cut-at
+[:moon:]: https://www.npmjs.com/package/@extra-iterable/cut-at.min
+[:ledger:]: https://unpkg.com/@extra-iterable/cut-at/
+[:vhs:]: https://asciinema.org/a/339687

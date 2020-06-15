@@ -1,12 +1,11 @@
-Breaks iterable considering test as separator. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Breaks iterable considering indices as separator. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [split], [splitAt].<br>
 > Similar: [cut], [split], [group].
 
 ```javascript
-iterable.split(x, fn, [ths]);
-// x:   an iterable
-// fn:  test function (v, i, x)
-// ths: this argument
+iterable.splitAt(x, is);
+// x:  an iterable
+// is: indices (sorted)
 ```
 
 ```javascript
@@ -28,10 +27,12 @@ var x = [2, 4, 5, 6, 8];
 - [String.Split: C#](https://docs.microsoft.com/en-us/dotnet/api/system.string.split?view=netcore-3.1)
 - [explode: PHP](https://www.php.net/manual/en/function.explode.php)
 
-[:running:]: https://npm.runkit.com/@extra-iterable/split
-[:package:]: https://www.npmjs.com/package/@extra-iterable/split
-[:moon:]: https://www.npmjs.com/package/@extra-iterable/split.min
-[:ledger:]: https://unpkg.com/@extra-iterable/split/
 [cut]: https://github.com/nodef/extra-iterable/wiki/cut
 [split]: https://github.com/nodef/extra-iterable/wiki/split
 [:vhs:]: https://asciinema.org/a/332004
+[splitAt]: https://github.com/nodef/extra-iterable/wiki/splitAt
+[group]: https://github.com/nodef/extra-iterable/wiki/group
+[:running:]: https://npm.runkit.com/@extra-iterable/split-at
+[:package:]: https://www.npmjs.com/package/@extra-iterable/split-at
+[:moon:]: https://www.npmjs.com/package/@extra-iterable/split-at.min
+[:ledger:]: https://unpkg.com/@extra-iterable/split-at/
