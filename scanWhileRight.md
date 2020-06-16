@@ -1,4 +1,4 @@
-Scans while a test passes, from right. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Scans from right, while a test passes. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [scanWhile], [scanWhileRight], [scanUntil], [scanUntilRight].<br>
 > Similar: [search], [scan], [find].
 

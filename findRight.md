@@ -1,4 +1,4 @@
-Finds value passing a test, from right. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Finds last value passing a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [find], [findRight], [findAll].<br>
 > Similar: [search], [scan], [find].
 

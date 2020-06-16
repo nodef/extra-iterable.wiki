@@ -1,4 +1,4 @@
-Extracts values from iterable. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Extracts values from left. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [take], [takeRight], [takeWhile], [takeWhileRight].<br>
 > Similar: [take], [drop].
 

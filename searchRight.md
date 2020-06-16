@@ -1,4 +1,4 @@
-Searches value passing a test, from right. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Searches from right, for a value passing a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [search], [searchRight], [searchAll].<br>
 > Similar: [search], [scan], [find].
 

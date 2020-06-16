@@ -1,4 +1,4 @@
-Drops values of iterable, from right. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Drops values from right. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [drop], [dropRight], [dropWhile], [dropWhileRight].<br>
 > Similar: [take], [drop].
 

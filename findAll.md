@@ -1,4 +1,4 @@
-Finds values passing a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Finds all values passing a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [find], [findRight], [findAll].<br>
 > Similar: [search], [scan], [find].
 

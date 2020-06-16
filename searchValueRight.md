@@ -1,4 +1,4 @@
-Searches a value, from right. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Searches from right, for a value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [searchValue], [searchValueRight], [searchValueAll].
 > Similar: [search], [scan], [find].
 

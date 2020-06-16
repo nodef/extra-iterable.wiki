@@ -1,4 +1,4 @@
-Drops values while a test passes, from right. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Drops values from right, while a test passes. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [drop], [dropRight], [dropWhile], [dropWhileRight].<br>
 > Similar: [take], [drop].
 
