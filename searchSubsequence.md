@@ -1,4 +1,4 @@
-Searches from left, for a subsequence. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Finds first index of a subsequence. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [isPrefix], [isInfix], [isSuffix], [isSubsequence].
 > Similar: [search], [scan], [find].
 

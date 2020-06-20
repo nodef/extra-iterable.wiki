@@ -1,4 +1,4 @@
-Searches from left, for an infix. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Finds first index of an infix. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [searchInfix], [searchInfixRight], [searchInfixAll].<br>
 > Similar: [isInfix], [searchInfix].<br>
 > Similar: [search], [scan], [find].
