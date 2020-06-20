@@ -2,9 +2,11 @@ Flattens nested iterable to given depth. [:running:] [:vhs:] [:package:] [:moon:
 > Alternatives: [flat], [flatMap].
 
 ```javascript
-iterable.flat(x, [dep]);
-// x:   a nested iterable
-// dep: maximum depth (-1)
+iterable.flat(x, [n], [fm], [ft]);
+// x:  a nested iterable
+// n:  maximum depth (-1 => all)
+// fm: map function (v, i, x)
+// ft: test function (v, i, x)
 ```
 
 ```javascript

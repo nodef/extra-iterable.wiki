@@ -3,9 +3,9 @@ Breaks iterable considering test as separator. [:running:] [:vhs:] [:package:] [
 > Similar: [cut], [split], [group].
 
 ```javascript
-iterable.split(x, fn);
+iterable.split(x, ft);
 // x:  an iterable
-// fn: test function (v, i, x)
+// ft: test function (v, i, x)
 ```
 
 ```javascript

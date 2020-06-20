@@ -8,7 +8,7 @@ iterable.copy(x, y, [j], [i], [I]);
 // y: source iterable
 // j: write index (0)
 // i: read start index (0)
-// I: read end index (end)
+// I: read end index (X)
 ```
 
 ```javascript

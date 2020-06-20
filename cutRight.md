@@ -3,9 +3,9 @@ Breaks iterable after test passes. [:running:] [:vhs:] [:package:] [:moon:] [:le
 > Similar: [cut], [split], [group].
 
 ```javascript
-iterable.cutRight(x, fn);
+iterable.cutRight(x, ft);
 // x:  an iterable
-// fn: test function (v, i, x)
+// ft: test function (v, i, x)
 ```
 
 ```javascript

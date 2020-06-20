@@ -1,11 +1,11 @@
-Searches throughout, for values passing a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Finds indices of values passing a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [search], [searchRight], [searchAll].<br>
 > Similar: [search], [scan], [find].
 
 ```javascript
-iterable.searchAll(x, fn);
+iterable.searchAll(x, ft);
 // x:  an iterable
-// fn: test function (v, i, x)
+// ft: test function (v, i, x)
 // --> indices of value
 ```
 

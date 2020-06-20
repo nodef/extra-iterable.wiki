@@ -5,7 +5,7 @@ Gets index range of part of iterable. [:running:] [:vhs:] [:package:] [:moon:] [
 iterable.indexRange(x, [i], [I]);
 // x: an iterable
 // i: start index (-ve: from right) (0)
-// I: end index (-ve: from right) (end)
+// I: end index (-ve: from right) (X)
 // --> [start index, end index]
 ```
 

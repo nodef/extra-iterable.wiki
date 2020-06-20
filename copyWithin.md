@@ -7,7 +7,7 @@ iterable.copyWithin(x, j, [i], [I]);
 // x: an iterable
 // j: write index
 // i: read start index (0)
-// I: read end index (end)
+// I: read end index (X)
 ```
 
 ```javascript

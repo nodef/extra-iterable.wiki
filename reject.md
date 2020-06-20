@@ -2,9 +2,9 @@ Discards the values which pass a test. [:running:] [:vhs:] [:package:] [:moon:] 
 > Similar: [map], [filter], [reject], [reduce], [accumulate].
 
 ```javascript
-iterable.reject(x, fn);
+iterable.reject(x, ft);
 // x:  an iterable
-// fn: test function (v, i, x)
+// ft: test function (v, i, x)
 ```
 
 ```javascript

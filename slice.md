@@ -4,7 +4,7 @@ Gets part of an iterable. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 iterable.slice(x, [i], [I]);
 // x: an iterable
 // i: start index (-ve: from right) (0)
-// I: end index (-ve: from right) (end)
+// I: end index (-ve: from right) (X)
 ```
 
 ```javascript

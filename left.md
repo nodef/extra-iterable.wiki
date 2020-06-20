@@ -1,4 +1,4 @@
-Gets values from the left. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Gets values from left. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [left], [middle], [right].
 
 ```javascript

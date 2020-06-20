@@ -1,11 +1,11 @@
-Searches from right, for a value passing a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Finds index of last value passing a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [search], [searchRight], [searchAll].<br>
 > Similar: [search], [scan], [find].
 
 ```javascript
-iterable.searchRight(x, fn);
+iterable.searchRight(x, ft);
 // x:  an iterable
-// fn: test function (v, i, x)
+// ft: test function (v, i, x)
 // --> index of value, -1 if not found
 ```
 

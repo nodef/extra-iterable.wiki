@@ -2,9 +2,10 @@ Flattens nested iterable, based on map function. [:running:] [:vhs:] [:package:]
 > Alternatives: [flat], [flatMap].
 
 ```javascript
-iterable.flatMap(x, [fn]);
+iterable.flatMap(x, [fm], [ft]);
 // x:  a nested iterable
-// fn: map function (v, i, x)
+// fm: map function (v, i, x)
+// ft: test function (v, i, x)
 ```
 
 ```javascript

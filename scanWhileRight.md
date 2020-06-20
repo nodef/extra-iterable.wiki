@@ -3,9 +3,9 @@ Scans from right, while a test passes. [:running:] [:vhs:] [:package:] [:moon:] 
 > Similar: [search], [scan], [find].
 
 ```javascript
-iterable.scanWhileRight(x, fn);
+iterable.scanWhileRight(x, ft);
 // x:  an iterable
-// fn: test function (v, i, x)
+// ft: test function (v, i, x)
 // --> first index where test passes till end
 ```
 

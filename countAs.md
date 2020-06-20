@@ -3,9 +3,9 @@ Counts occurrences of values. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:
 > Similar: [count], [partition].
 
 ```javascript
-iterable.countAs(x, [fn]);
+iterable.countAs(x, [fm]);
 // x:  an iterable
-// fn: map function (v, i, x)
+// fm: map function (v, i, x)
 // --> Map {value => count}
 ```
 

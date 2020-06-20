@@ -1,4 +1,4 @@
-Searches throughout, for a value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Finds indices of a value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [searchValue], [searchValueRight], [searchValueAll].
 > Similar: [search], [scan], [find].
 

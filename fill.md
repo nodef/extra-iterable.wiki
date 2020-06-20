@@ -6,7 +6,7 @@ iterable.fill(x, v, [i], [I]);
 // x: an iterable
 // v: value
 // i: start index (0)
-// I: end index (end)
+// I: end index (X)
 ```
 
 ```javascript

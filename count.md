@@ -3,9 +3,9 @@ Counts values which satisfy a test. [:running:] [:vhs:] [:package:] [:moon:] [:l
 > Similar: [count], [partition].
 
 ```javascript
-iterable.count(x, fn);
+iterable.count(x, ft);
 // x:  an iterable
-// fn: test function (v, i, x)
+// ft: test function (v, i, x)
 ```
 
 ```javascript

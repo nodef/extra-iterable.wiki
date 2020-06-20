@@ -1,4 +1,4 @@
-Drops values from left. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Discards first n values only. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [drop], [dropRight], [dropWhile], [dropWhileRight].<br>
 > Similar: [take], [drop].
 

@@ -3,9 +3,9 @@ Segregates values by test result. [:running:] [:vhs:] [:package:] [:moon:] [:led
 > Similar: [count], [partition].
 
 ```javascript
-iterable.partition(x, fn);
+iterable.partition(x, ft);
 // x:  an iterable
-// fn: test function (v, i, x)
+// ft: test function (v, i, x)
 // --> [satisfies, doesnt]
 ```
 

@@ -3,9 +3,9 @@ Finds last value passing a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledg
 > Similar: [search], [scan], [find].
 
 ```javascript
-iterable.findRight(x, fn);
+iterable.findRight(x, ft);
 // x:  an iterable
-// fn: test function (v, i, x)
+// ft: test function (v, i, x)
 ```
 
 ```javascript

@@ -3,9 +3,9 @@ Finds first value passing a test. [:running:] [:vhs:] [:package:] [:moon:] [:led
 > Similar: [search], [scan], [find].
 
 ```javascript
-iterable.find(x, fn);
+iterable.find(x, ft);
 // x:  an iterable
-// fn: test function (v, i, x)
+// ft: test function (v, i, x)
 ```
 
 ```javascript

@@ -1,11 +1,11 @@
-Extracts values from right, while a test passes. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Keeps values from right, while a test passes. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [take], [takeRight], [takeWhile], [takeWhileRight].<br>
 > Similar: [take], [drop].
 
 ```javascript
-iterable.takeWhileRight(x, fn);
+iterable.takeWhileRight(x, ft);
 // x:  an iterable
-// fn: test function (v, i, x)
+// ft: test function (v, i, x)
 ```
 
 ```javascript

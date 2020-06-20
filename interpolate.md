@@ -2,9 +2,9 @@ Estimates new values between existing ones. [:running:] [:vhs:] [:package:] [:mo
 > Similar: [interleave], [intermix], [interpolate], [intersperse].
 
 ```javascript
-iterable.interpolate(x, fn);
+iterable.interpolate(x, fc);
 // x:  an iterable
-// fn: combine function (a, b)
+// fc: combine function (a, b)
 ```
 
 ```javascript

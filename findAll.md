@@ -3,9 +3,9 @@ Finds all values passing a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledg
 > Similar: [search], [scan], [find].
 
 ```javascript
-iterable.findAll(x, fn);
+iterable.findAll(x, ft);
 // x:  an iterable
-// fn: test function (v, i, x)
+// ft: test function (v, i, x)
 ```
 
 ```javascript

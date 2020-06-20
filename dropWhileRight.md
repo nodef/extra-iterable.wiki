@@ -1,11 +1,11 @@
-Drops values from right, while a test passes. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Discards values from right, while a test passes. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [drop], [dropRight], [dropWhile], [dropWhileRight].<br>
 > Similar: [take], [drop].
 
 ```javascript
-iterable.dropWhileRight(x, fn);
+iterable.dropWhileRight(x, ft);
 // x:  an iterable
-// fn: test function (v, i, x)
+// ft: test function (v, i, x)
 ```
 
 ```javascript

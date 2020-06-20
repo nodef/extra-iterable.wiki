@@ -2,9 +2,10 @@ Checks if iterable has a value. [:running:] [:vhs:] [:package:] [:moon:] [:ledge
 > Similar: [search], [indexOf], [isValue], [includes].
 
 ```javascript
-iterable.includes(x, v);
+iterable.includes(x, v, [i]);
 // x: an iterable
 // v: search value
+// i: start index (0)
 ```
 
 ```javascript

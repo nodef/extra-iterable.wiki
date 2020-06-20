@@ -2,9 +2,9 @@ Produces accumulating values. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:
 > Similar: [map], [filter], [reject], [reduce], [accumulate].
 
 ```javascript
-iterable.accumulate(x, fn, [acc]);
+iterable.accumulate(x, fr, [acc]);
 // x:   an iterable
-// fn:  reduce function (acc, v, i, x)
+// fr:  reduce function (acc, v, i, x)
 // acc: initial value
 ```
 

@@ -3,9 +3,9 @@ Keeps the values which pass a test. [:running:] [:vhs:] [:package:] [:moon:] [:l
 > Similar: [map], [filter], [reject], [reduce], [accumulate].
 
 ```javascript
-iterable.filter(x, fn);
+iterable.filter(x, ft);
 // x:  an iterable
-// fn: test function (v, i, x)
+// ft: test function (v, i, x)
 ```
 
 ```javascript

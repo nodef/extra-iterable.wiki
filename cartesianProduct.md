@@ -2,9 +2,9 @@ Lists cartesian product of iterables. [:running:] [:vhs:] [:package:] [:moon:] [
 > Similar: [cartesianProduct], [zip].
 
 ```javascript
-iterable.cartesianProduct(xs, [fn]);
+iterable.cartesianProduct(xs, [fm]);
 // xs: iterables
-// fn: map function (vs, i, xs)
+// fm: map function (vs, i)
 ```
 
 ```javascript

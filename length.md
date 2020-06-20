@@ -5,7 +5,7 @@ Counts the number of values. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 iterable.length(x, [i], [I]);
 // x: an iterable
 // i: start index (0)
-// I: end index (end)
+// I: end index (X)
 ```
 
 ```javascript

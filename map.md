@@ -2,9 +2,9 @@ Updates values based on map function. [:running:] [:vhs:] [:package:] [:moon:] [
 > Similar: [map], [filter], [reject], [reduce], [accumulate].
 
 ```javascript
-iterable.map(x, fn);
+iterable.map(x, fm);
 // x:  an iterable
-// fn: map function (v, i, x)
+// fm: map function (v, i, x)
 ```
 
 ```javascript
