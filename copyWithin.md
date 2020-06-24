@@ -3,9 +3,9 @@ Copies part of iterable within. [:running:] [:vhs:] [:package:] [:moon:] [:ledge
 > Similar: [copy], [fill].
 
 ```javascript
-iterable.copyWithin(x, j, [i], [I]);
+iterable.copyWithin(x, [j], [i], [I]);
 // x: an iterable
-// j: write index
+// j: write index (0)
 // i: read start index (0)
 // I: read end index (X)
 ```

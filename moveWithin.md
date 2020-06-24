@@ -1,12 +1,12 @@
-Moves part of array within. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Moves part of iterable within. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [copy], [copyWithin], [moveWithin].
 
 ```javascript
-array.moveWithin(x, [j], [i], [I]);
-// x: an array
+iterable.moveWithin(x, [j], [i], [I]);
+// x: an iterable
 // j: write index (0)
 // i: read start index (0)
-// I: read end index (end)
+// I: read end index (X)
 ```
 
 ```javascript
@@ -26,3 +26,11 @@ var x = [1, 2, 3, 4, 5, 6];
 - [immutable-iterable-prototype: @azu](https://github.com/azu/immutable-iterable-prototype)
 - [array-move: @sindresorhus](https://www.npmjs.com/package/array-move)
 
+[copy]: https://github.com/nodef/extra-iterable/wiki/copy
+[copyWithin]: https://github.com/nodef/extra-iterable/wiki/copyWithin
+[moveWithin]: https://github.com/nodef/extra-iterable/wiki/moveWithin
+[:running:]: https://npm.runkit.com/@extra-iterable/move-within
+[:vhs:]: https://asciinema.org/a/342324
+[:package:]: https://www.npmjs.com/package/@extra-iterable/move-within
+[:moon:]: https://www.npmjs.com/package/@extra-iterable/move-within.min
+[:ledger:]: https://unpkg.com/@extra-iterable/move-within/
