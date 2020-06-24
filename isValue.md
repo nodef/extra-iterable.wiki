@@ -36,3 +36,4 @@ iterable.isValue(x, 3, null, v => Math.abs(v));
 [isSuffix]: https://github.com/nodef/extra-iterable/wiki/isSuffix
 [isSubsequence]: https://github.com/nodef/extra-iterable/wiki/isSubsequence
 [:vhs:]: https://asciinema.org/a/339781
+[searchValue]: https://github.com/nodef/extra-iterable/wiki/searchValue

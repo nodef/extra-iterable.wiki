@@ -46,3 +46,5 @@ var x = [1, 2, 3, -2, 5];
 [scan]: https://github.com/nodef/extra-iterable/wiki/scan
 [find]: https://github.com/nodef/extra-iterable/wiki/find
 [:vhs:]: https://asciinema.org/a/339821
+[values]: https://github.com/nodef/extra-iterable/wiki/values
+[isValue]: https://github.com/nodef/extra-iterable/wiki/isValue

@@ -46,3 +46,5 @@ iterable.searchValueRight(x, 2, null, v => Math.abs(v));
 [scan]: https://github.com/nodef/extra-iterable/wiki/scan
 [find]: https://github.com/nodef/extra-iterable/wiki/find
 [:vhs:]: https://asciinema.org/a/339822
+[values]: https://github.com/nodef/extra-iterable/wiki/values
+[isValue]: https://github.com/nodef/extra-iterable/wiki/isValue
