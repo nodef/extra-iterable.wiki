@@ -1,5 +1,5 @@
 Finds first index of a subsequence. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Similar: [isPrefix], [isInfix], [isSuffix], [isSubsequence].
+> Similar: [isPrefix], [isInfix], [isSuffix], [isSubsequence].<br>
 > Similar: [search], [scan], [find].
 
 ```javascript

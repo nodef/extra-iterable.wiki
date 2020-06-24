@@ -1,5 +1,5 @@
 Finds first index of a value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Alternatives: [searchValue], [searchValueRight], [searchValueAll].
+> Alternatives: [searchValue], [searchValueRight], [searchValueAll].<br>
 > Similar: [search], [scan], [find].
 
 ```javascript
