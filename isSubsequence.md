@@ -1,4 +1,5 @@
 Checks if iterable has a subsequence. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+> Similar: [isSubsequence], [searchSubsequence].<br>
 > Similar: [isValue], [isPrefix], [isInfix], [isSuffix], [isSubsequence].
 
 ```javascript

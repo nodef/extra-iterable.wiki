@@ -1,5 +1,6 @@
 Finds indices of a value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [searchValue], [searchValueRight], [searchValueAll].<br>
+> Similar: [values], [isValue], [searchValue].<br>
 > Similar: [search], [scan], [find].
 
 ```javascript
