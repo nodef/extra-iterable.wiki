@@ -2,7 +2,7 @@ Checks if iterable ends with a suffix. [:running:] [:vhs:] [:package:] [:moon:] 
 > Similar: [hasValue], [hasPrefix], [hasInfix], [hasSuffix], [hasSubsequence].
 
 ```javascript
-iterable.isSuffix(x, y, fc, [fm]);
+iterable.hasSuffix(x, y, fc, [fm]);
 // x:  an iterable
 // y:  suffix?
 // fc: compare function (a, b)
@@ -33,3 +33,13 @@ iterable.hasSuffix(x, [-3, -4], null, v => Math.abs(v));
 - [String.prototype.endsWith: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/endsWith)
 - [ends-with: @jonschlinkert](https://www.npmjs.com/package/ends-with)
 
+[hasValue]: https://github.com/nodef/extra-iterable/wiki/hasValue
+[hasPrefix]: https://github.com/nodef/extra-iterable/wiki/hasPrefix
+[hasInfix]: https://github.com/nodef/extra-iterable/wiki/hasInfix
+[hasSuffix]: https://github.com/nodef/extra-iterable/wiki/hasSuffix
+[hasSubsequence]: https://github.com/nodef/extra-iterable/wiki/hasSubsequence
+[:running:]: https://npm.runkit.com/@extra-iterable/has-suffix
+[:vhs:]: https://asciinema.org/a/343827
+[:package:]: https://www.npmjs.com/package/@extra-iterable/has-suffix
+[:moon:]: https://www.npmjs.com/package/@extra-iterable/has-suffix.min
+[:ledger:]: https://unpkg.com/@extra-iterable/has-suffix/

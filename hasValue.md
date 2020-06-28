@@ -3,7 +3,7 @@ Checks if iterable has a value. [:running:] [:vhs:] [:package:] [:moon:] [:ledge
 > Similar: [hasValue], [hasPrefix], [hasInfix], [hasSuffix], [hasSubsequence].
 
 ```javascript
-iterable.isValue(x, v, [fc], [fm]);
+iterable.hasValue(x, v, [fc], [fm]);
 // x:  an iterable
 // v:  value?
 // fc: compare function (a, b)
@@ -24,3 +24,15 @@ iterable.hasValue(x, 3, null, v => Math.abs(v));
 // true
 ```
 
+[values]: https://github.com/nodef/extra-iterable/wiki/values
+[hasValue]: https://github.com/nodef/extra-iterable/wiki/hasValue
+[searchValue]: https://github.com/nodef/extra-iterable/wiki/searchValue
+[hasPrefix]: https://github.com/nodef/extra-iterable/wiki/hasPrefix
+[hasInfix]: https://github.com/nodef/extra-iterable/wiki/hasInfix
+[hasSuffix]: https://github.com/nodef/extra-iterable/wiki/hasSuffix
+[hasSubsequence]: https://github.com/nodef/extra-iterable/wiki/hasSubsequence
+[:running:]: https://npm.runkit.com/@extra-iterable/has-value
+[:vhs:]: https://asciinema.org/a/343828
+[:package:]: https://www.npmjs.com/package/@extra-iterable/has-value
+[:moon:]: https://www.npmjs.com/package/@extra-iterable/has-value.min
+[:ledger:]: https://unpkg.com/@extra-iterable/has-value/

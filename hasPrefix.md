@@ -2,7 +2,7 @@ Checks if iterable starts with a prefix. [:running:] [:vhs:] [:package:] [:moon:
 > Similar: [hasValue], [hasPrefix], [hasInfix], [hasSuffix], [hasSubsequence].
 
 ```javascript
-iterable.isPrefix(x, y, [fc], [fm]);
+iterable.hasPrefix(x, y, [fc], [fm]);
 // x:  an iterable
 // y:  prefix?
 // fc: compare function (a, b)
@@ -33,3 +33,13 @@ iterable.hasPrefix(x, [-1, -2], null, v => Math.abs(v));
 - [String.prototype.startsWith: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/startsWith)
 - [iterable-starts-with: @oprogramador](https://www.npmjs.com/package/iterable-starts-with)
 
+[hasValue]: https://github.com/nodef/extra-iterable/wiki/hasValue
+[hasPrefix]: https://github.com/nodef/extra-iterable/wiki/hasPrefix
+[hasInfix]: https://github.com/nodef/extra-iterable/wiki/hasInfix
+[hasSuffix]: https://github.com/nodef/extra-iterable/wiki/hasSuffix
+[hasSubsequence]: https://github.com/nodef/extra-iterable/wiki/hasSubsequence
+[:running:]: https://npm.runkit.com/@extra-iterable/has-prefix
+[:vhs:]: https://asciinema.org/a/343825
+[:package:]: https://www.npmjs.com/package/@extra-iterable/has-prefix
+[:moon:]: https://www.npmjs.com/package/@extra-iterable/has-prefix.min
+[:ledger:]: https://unpkg.com/@extra-iterable/has-prefix/
