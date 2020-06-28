@@ -1,5 +1,5 @@
 Lists all values. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Similar: [values], [isValue].<br>
+> Similar: [values], [hasValue].<br>
 > Similar: [keys], [values], [entries].
 
 ```javascript
@@ -26,5 +26,5 @@ var x = [1, 2, 3];
 [:package:]: https://www.npmjs.com/package/@extra-iterable/values
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/values.min
 [:ledger:]: https://unpkg.com/@extra-iterable/values/
-[isValue]: https://github.com/nodef/extra-iterable/wiki/isValue
+[hasValue]: https://github.com/nodef/extra-iterable/wiki/hasValue
 [:vhs:]: https://asciinema.org/a/339842

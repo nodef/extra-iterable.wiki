@@ -1,6 +1,6 @@
 Checks if iterable has a subsequence. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Similar: [isSubsequence], [searchSubsequence].<br>
-> Similar: [isValue], [isPrefix], [isInfix], [isSuffix], [isSubsequence].
+> Similar: [hasSubsequence], [searchSubsequence].<br>
+> Similar: [hasValue], [hasPrefix], [hasInfix], [hasSuffix], [hasSubsequence].
 
 ```javascript
 iterable.isSubsequence(x, y, [fc], [fm]);
@@ -36,10 +36,10 @@ iterable.isSubsequence(x, [-2, -4], null, v => Math.abs(v));
 [:package:]: https://www.npmjs.com/package/@extra-iterable/is-subsequence
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/is-subsequence.min
 [:ledger:]: https://unpkg.com/@extra-iterable/is-subsequence/
-[isPrefix]: https://github.com/nodef/extra-iterable/wiki/isPrefix
-[isInfix]: https://github.com/nodef/extra-iterable/wiki/isInfix
-[isSuffix]: https://github.com/nodef/extra-iterable/wiki/isSuffix
-[isSubsequence]: https://github.com/nodef/extra-iterable/wiki/isSubsequence
-[isValue]: https://github.com/nodef/extra-iterable/wiki/isValue
+[hasPrefix]: https://github.com/nodef/extra-iterable/wiki/hasPrefix
+[hasInfix]: https://github.com/nodef/extra-iterable/wiki/hasInfix
+[hasSuffix]: https://github.com/nodef/extra-iterable/wiki/hasSuffix
+[hasSubsequence]: https://github.com/nodef/extra-iterable/wiki/hasSubsequence
+[hasValue]: https://github.com/nodef/extra-iterable/wiki/hasValue
 [:vhs:]: https://asciinema.org/a/339778
 [searchSubsequence]: https://github.com/nodef/extra-iterable/wiki/searchSubsequence

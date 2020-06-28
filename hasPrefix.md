@@ -1,5 +1,5 @@
 Checks if iterable starts with a prefix. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Similar: [isValue], [isPrefix], [isInfix], [isSuffix], [isSubsequence].
+> Similar: [hasValue], [hasPrefix], [hasInfix], [hasSuffix], [hasSubsequence].
 
 ```javascript
 iterable.isPrefix(x, y, [fc], [fm]);
@@ -37,9 +37,9 @@ iterable.isPrefix(x, [-1, -2], null, v => Math.abs(v));
 [:package:]: https://www.npmjs.com/package/@extra-iterable/is-prefix
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/is-prefix.min
 [:ledger:]: https://unpkg.com/@extra-iterable/is-prefix/
-[isPrefix]: https://github.com/nodef/extra-iterable/wiki/isPrefix
-[isInfix]: https://github.com/nodef/extra-iterable/wiki/isInfix
-[isSuffix]: https://github.com/nodef/extra-iterable/wiki/isSuffix
-[isSubsequence]: https://github.com/nodef/extra-iterable/wiki/isSubsequence
-[isValue]: https://github.com/nodef/extra-iterable/wiki/isValue
+[hasPrefix]: https://github.com/nodef/extra-iterable/wiki/hasPrefix
+[hasInfix]: https://github.com/nodef/extra-iterable/wiki/hasInfix
+[hasSuffix]: https://github.com/nodef/extra-iterable/wiki/hasSuffix
+[hasSubsequence]: https://github.com/nodef/extra-iterable/wiki/hasSubsequence
+[hasValue]: https://github.com/nodef/extra-iterable/wiki/hasValue
 [:vhs:]: https://asciinema.org/a/339777

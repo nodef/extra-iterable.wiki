@@ -1,6 +1,6 @@
 Finds last index of a value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [searchValue], [searchValueRight], [searchValueAll].<br>
-> Similar: [values], [isValue], [searchValue].<br>
+> Similar: [values], [hasValue], [searchValue].<br>
 > Similar: [search], [scan], [find].
 
 ```javascript
@@ -47,4 +47,4 @@ iterable.searchValueRight(x, 2, null, v => Math.abs(v));
 [find]: https://github.com/nodef/extra-iterable/wiki/find
 [:vhs:]: https://asciinema.org/a/339822
 [values]: https://github.com/nodef/extra-iterable/wiki/values
-[isValue]: https://github.com/nodef/extra-iterable/wiki/isValue
+[hasValue]: https://github.com/nodef/extra-iterable/wiki/hasValue

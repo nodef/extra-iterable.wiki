@@ -1,6 +1,6 @@
 Finds last index of a value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [indexOf], [lastIndexOf].<br>
-> Similar: [search], [indexOf], [isValue], [includes].
+> Similar: [search], [indexOf], [hasValue], [includes].
 
 ```javascript
 iterable.lastIndexOf(x, v, [i]);
@@ -33,6 +33,6 @@ iterable.lastIndexOf(x, 2, 2);
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/last-index-of.min
 [:ledger:]: https://unpkg.com/@extra-iterable/last-index-of/
 [search]: https://github.com/nodef/extra-iterable/wiki/search
-[isValue]: https://github.com/nodef/extra-iterable/wiki/isValue
+[hasValue]: https://github.com/nodef/extra-iterable/wiki/hasValue
 [includes]: https://github.com/nodef/extra-iterable/wiki/includes
 [:vhs:]: https://asciinema.org/a/339787

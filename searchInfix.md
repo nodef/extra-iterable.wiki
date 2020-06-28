@@ -1,6 +1,6 @@
 Finds first index of an infix. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [searchInfix], [searchInfixRight], [searchInfixAll].<br>
-> Similar: [isInfix], [searchInfix].<br>
+> Similar: [hasInfix], [searchInfix].<br>
 > Similar: [search], [scan], [find].
 
 ```javascript
@@ -35,7 +35,7 @@ iterable.searchInfix(x, y, null, v => Math.abs(v));
 - [Data.List.isInfixOf: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:isInfixOf)
 - [List-Extra.isInfixOf: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#isInfixOf)
 
-[isInfix]: https://github.com/nodef/extra-iterable/wiki/isInfix
+[hasInfix]: https://github.com/nodef/extra-iterable/wiki/hasInfix
 [:running:]: https://npm.runkit.com/@extra-iterable/search-infix
 [:package:]: https://www.npmjs.com/package/@extra-iterable/search-infix
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/search-infix.min

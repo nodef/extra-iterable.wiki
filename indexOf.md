@@ -1,6 +1,6 @@
 Finds first index of a value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [indexOf], [lastIndexOf].<br>
-> Similar: [search], [indexOf], [isValue], [includes].
+> Similar: [search], [indexOf], [hasValue], [includes].
 
 ```javascript
 iterable.indexOf(x, v, [i]);
@@ -33,6 +33,6 @@ iterable.indexOf(x, 2, 2);
 [indexOf]: https://github.com/nodef/extra-iterable/wiki/indexOf
 [lastIndexOf]: https://github.com/nodef/extra-iterable/wiki/lastIndexOf
 [search]: https://github.com/nodef/extra-iterable/wiki/search
-[isValue]: https://github.com/nodef/extra-iterable/wiki/isValue
+[hasValue]: https://github.com/nodef/extra-iterable/wiki/hasValue
 [includes]: https://github.com/nodef/extra-iterable/wiki/includes
 [:vhs:]: https://asciinema.org/a/339760

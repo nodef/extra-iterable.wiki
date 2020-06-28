@@ -1,5 +1,5 @@
 Finds first index of a subsequence. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Similar: [isPrefix], [isInfix], [isSuffix], [isSubsequence].<br>
+> Similar: [hasPrefix], [hasInfix], [hasSuffix], [hasSubsequence].<br>
 > Similar: [search], [scan], [find].
 
 ```javascript
@@ -33,10 +33,10 @@ iterable.searchSubsequence(x, [-2, -4], null, v => Math.abs(v));
 - [Data.List.isSubsequenceOf: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:isSubsequenceOf)
 - [List-Extra.isSubsequenceOf: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#isSubsequenceOf)
 
-[isPrefix]: https://github.com/nodef/extra-iterable/wiki/isPrefix
-[isInfix]: https://github.com/nodef/extra-iterable/wiki/isInfix
-[isSuffix]: https://github.com/nodef/extra-iterable/wiki/isSuffix
-[isSubsequence]: https://github.com/nodef/extra-iterable/wiki/isSubsequence
+[hasPrefix]: https://github.com/nodef/extra-iterable/wiki/hasPrefix
+[hasInfix]: https://github.com/nodef/extra-iterable/wiki/hasInfix
+[hasSuffix]: https://github.com/nodef/extra-iterable/wiki/hasSuffix
+[hasSubsequence]: https://github.com/nodef/extra-iterable/wiki/hasSubsequence
 [:running:]: https://npm.runkit.com/@extra-iterable/search-subsequence
 [:package:]: https://www.npmjs.com/package/@extra-iterable/search-subsequence
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/search-subsequence.min

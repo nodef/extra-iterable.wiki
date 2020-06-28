@@ -1,6 +1,6 @@
 Checks if iterable contains an infix. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Similar: [isInfix], [searchInfix].<br>
-> Similar: [isValue], [isPrefix], [isInfix], [isSuffix], [isSubsequence].
+> Similar: [hasInfix], [searchInfix].<br>
+> Similar: [hasValue], [hasPrefix], [hasInfix], [hasSuffix], [hasSubsequence].
 
 ```javascript
 iterable.isInfix(x, y, fc, [fm]);
@@ -14,16 +14,16 @@ iterable.isInfix(x, y, fc, [fm]);
 const iterable = require('extra-iterable');
 
 var x = [1, 2, 3, 4];
-iterable.isInfix(x, [2, 3]);
+iterable.hasInfix(x, [2, 3]);
 // true
 
-iterable.isInfix(x, [-2, -3]);
+iterable.hasInfix(x, [-2, -3]);
 // false
 
-iterable.isInfix(x, [-2, -3], (a, b) => Math.abs(a) - Math.abs(b));
+iterable.hasInfix(x, [-2, -3], (a, b) => Math.abs(a) - Math.abs(b));
 // true
 
-iterable.isInfix(x, [-2, -3], null, v => Math.abs(v));
+iterable.hasInfix(x, [-2, -3], null, v => Math.abs(v));
 // true
 ```
 
@@ -38,10 +38,10 @@ iterable.isInfix(x, [-2, -3], null, v => Math.abs(v));
 [:ledger:]: https://unpkg.com/@extra-iterable/is-infix/
 [infix]: https://github.com/nodef/extra-iterable/wiki/infix
 [infixes]: https://github.com/nodef/extra-iterable/wiki/infixes
-[isInfix]: https://github.com/nodef/extra-iterable/wiki/isInfix
+[hasInfix]: https://github.com/nodef/extra-iterable/wiki/hasInfix
 [searchInfix]: https://github.com/nodef/extra-iterable/wiki/searchInfix
-[isValue]: https://github.com/nodef/extra-iterable/wiki/isValue
-[isPrefix]: https://github.com/nodef/extra-iterable/wiki/isPrefix
-[isSuffix]: https://github.com/nodef/extra-iterable/wiki/isSuffix
-[isSubsequence]: https://github.com/nodef/extra-iterable/wiki/isSubsequence
+[hasValue]: https://github.com/nodef/extra-iterable/wiki/hasValue
+[hasPrefix]: https://github.com/nodef/extra-iterable/wiki/hasPrefix
+[hasSuffix]: https://github.com/nodef/extra-iterable/wiki/hasSuffix
+[hasSubsequence]: https://github.com/nodef/extra-iterable/wiki/hasSubsequence
 [:vhs:]: https://asciinema.org/a/339772

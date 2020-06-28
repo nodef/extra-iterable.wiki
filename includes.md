@@ -1,5 +1,5 @@
 Checks if iterable has a value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Similar: [search], [indexOf], [isValue], [includes].
+> Similar: [search], [indexOf], [hasValue], [includes].
 
 ```javascript
 iterable.includes(x, v, [i]);
@@ -29,6 +29,6 @@ iterable.includes(x, -3);
 [:ledger:]: https://unpkg.com/@extra-iterable/includes/
 [search]: https://github.com/nodef/extra-iterable/wiki/search
 [indexOf]: https://github.com/nodef/extra-iterable/wiki/indexOf
-[isValue]: https://github.com/nodef/extra-iterable/wiki/isValue
+[hasValue]: https://github.com/nodef/extra-iterable/wiki/hasValue
 [includes]: https://github.com/nodef/extra-iterable/wiki/includes
 [:vhs:]: https://asciinema.org/a/339758
