@@ -1,6 +1,6 @@
 Checks if iterable has a subsequence. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Similar: [hasSubsequence], [searchSubsequence].<br>
-> Similar: [hasValue], [hasPrefix], [hasInfix], [hasSuffix], [hasSubsequence].
+> Alternatives: [hasValue], [hasPrefix], [hasInfix], [hasSuffix], [hasSubsequence], [hasPath].<br>
+> Similar: [hasSubsequence], [searchSubsequence].
 
 ```javascript
 iterable.hasSubsequence(x, y, [fc], [fm]);

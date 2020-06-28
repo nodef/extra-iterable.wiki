@@ -1,6 +1,6 @@
 Checks if iterable contains an infix. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Similar: [hasInfix], [searchInfix].<br>
-> Similar: [hasValue], [hasPrefix], [hasInfix], [hasSuffix], [hasSubsequence].
+> Alternatives: [hasValue], [hasPrefix], [hasInfix], [hasSuffix], [hasSubsequence], [hasPath].<br>
+> Similar: [hasInfix], [searchInfix].
 
 ```javascript
 iterable.hasInfix(x, y, fc, [fm]);

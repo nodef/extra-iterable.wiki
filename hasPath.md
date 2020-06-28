@@ -1,5 +1,5 @@
 Gets value at index. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Alternatives: [get], [getAll], [getPath].<br>
+> Alternatives: [hasValue], [hasPrefix], [hasInfix], [hasSuffix], [hasSubsequence], [hasPath].<br>
 > Similar: [hasPath], [getPath].
 
 ```javascript

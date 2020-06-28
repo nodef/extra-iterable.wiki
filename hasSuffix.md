@@ -1,5 +1,5 @@
 Checks if iterable ends with a suffix. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Similar: [hasValue], [hasPrefix], [hasInfix], [hasSuffix], [hasSubsequence].
+> Alternatives: [hasValue], [hasPrefix], [hasInfix], [hasSuffix], [hasSubsequence], [hasPath].
 
 ```javascript
 iterable.hasSuffix(x, y, fc, [fm]);

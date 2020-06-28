@@ -1,5 +1,5 @@
 Checks if iterable starts with a prefix. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Similar: [hasValue], [hasPrefix], [hasInfix], [hasSuffix], [hasSubsequence].
+> Alternatives: [hasValue], [hasPrefix], [hasInfix], [hasSuffix], [hasSubsequence], [hasPath].
 
 ```javascript
 iterable.hasPrefix(x, y, [fc], [fm]);
