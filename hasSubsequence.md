@@ -14,16 +14,16 @@ iterable.isSubsequence(x, y, [fc], [fm]);
 const iterable = require('extra-iterable');
 
 var x = [1, 2, 3, 4];
-iterable.isSubsequence(x, [2, 4]);
+iterable.hasSubsequence(x, [2, 4]);
 // true
 
-iterable.isSubsequence(x, [-2, -4]);
+iterable.hasSubsequence(x, [-2, -4]);
 // false
 
-iterable.isSubsequence(x, [-2, -4], (a, b) => Math.abs(a) - Math.abs(b));
+iterable.hasSubsequence(x, [-2, -4], (a, b) => Math.abs(a) - Math.abs(b));
 // true
 
-iterable.isSubsequence(x, [-2, -4], null, v => Math.abs(v));
+iterable.hasSubsequence(x, [-2, -4], null, v => Math.abs(v));
 // true
 ```
 

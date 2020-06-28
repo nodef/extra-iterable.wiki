@@ -13,16 +13,16 @@ iterable.isPrefix(x, y, [fc], [fm]);
 const iterable = require('extra-iterable');
 
 var x = [1, 2, 3, 4];
-iterable.isPrefix(x, [1, 2]);
+iterable.hasPrefix(x, [1, 2]);
 // true
 
-iterable.isPrefix(x, [-1, -2]);
+iterable.hasPrefix(x, [-1, -2]);
 // false
 
-iterable.isPrefix(x, [-1, -2], (a, b) => Math.abs(a) - Math.abs(b));
+iterable.hasPrefix(x, [-1, -2], (a, b) => Math.abs(a) - Math.abs(b));
 // true
 
-iterable.isPrefix(x, [-1, -2], null, v => Math.abs(v));
+iterable.hasPrefix(x, [-1, -2], null, v => Math.abs(v));
 // true
 ```
 

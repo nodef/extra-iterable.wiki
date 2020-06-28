@@ -14,13 +14,13 @@ iterable.isValue(x, v, [fc], [fm]);
 const iterable = require('extra-iterable');
 
 var x = [1, 2, -3];
-iterable.isValue(x, 3);
+iterable.hasValue(x, 3);
 // false
 
-iterable.isValue(x, 3, (a, b) => Math.abs(a) - Math.abs(b));
+iterable.hasValue(x, 3, (a, b) => Math.abs(a) - Math.abs(b));
 // true
 
-iterable.isValue(x, 3, null, v => Math.abs(v));
+iterable.hasValue(x, 3, null, v => Math.abs(v));
 // true
 ```
 
