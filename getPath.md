@@ -27,12 +27,3 @@ iterable.getPath(x, [0, 1, 2]);
 
 - [iterableList.get: Java](https://docs.oracle.com/javase/7/docs/api/java/util/iterableList.html#get(int))
 
-[:running:]: https://npm.runkit.com/@extra-iterable/get
-[:package:]: https://www.npmjs.com/package/@extra-iterable/get
-[:moon:]: https://www.npmjs.com/package/@extra-iterable/get.min
-[:ledger:]: https://unpkg.com/@extra-iterable/get/
-[get]: https://github.com/nodef/extra-iterable/wiki/get
-[getAll]: https://github.com/nodef/extra-iterable/wiki/getAll
-[set]: https://github.com/nodef/extra-iterable/wiki/set
-[remove]: https://github.com/nodef/extra-iterable/wiki/remove
-[:vhs:]: https://asciinema.org/a/339754
