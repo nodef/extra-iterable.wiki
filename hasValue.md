@@ -36,3 +36,4 @@ iterable.hasValue(x, 3, null, v => Math.abs(v));
 [:package:]: https://www.npmjs.com/package/@extra-iterable/has-value
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/has-value.min
 [:ledger:]: https://unpkg.com/@extra-iterable/has-value/
+[hasPath]: https://github.com/nodef/extra-iterable/wiki/hasPath

@@ -43,3 +43,4 @@ iterable.hasSubsequence(x, [-2, -4], null, v => Math.abs(v));
 [:package:]: https://www.npmjs.com/package/@extra-iterable/has-subsequence
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/has-subsequence.min
 [:ledger:]: https://unpkg.com/@extra-iterable/has-subsequence/
+[hasPath]: https://github.com/nodef/extra-iterable/wiki/hasPath

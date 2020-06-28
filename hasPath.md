@@ -1,11 +1,11 @@
-Gets value at index. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Checks if nested iterable has a path. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [hasValue], [hasPrefix], [hasInfix], [hasSuffix], [hasSubsequence], [hasPath].<br>
 > Similar: [hasPath], [getPath].
 
 ```javascript
-iterable.get(x, i);
-// x: an iterable
-// i: index
+iterable.hasPath(x, p);
+// x: a nested iterable
+// p: path
 ```
 
 ```javascript
@@ -26,3 +26,15 @@ iterable.hasPath(x, [0, 1, 2]);
 
 - [iterableList.get: Java](https://docs.oracle.com/javase/7/docs/api/java/util/iterableList.html#get(int))
 
+[hasValue]: https://github.com/nodef/extra-iterable/wiki/hasValue
+[hasPrefix]: https://github.com/nodef/extra-iterable/wiki/hasPrefix
+[hasInfix]: https://github.com/nodef/extra-iterable/wiki/hasInfix
+[hasSuffix]: https://github.com/nodef/extra-iterable/wiki/hasSuffix
+[hasSubsequence]: https://github.com/nodef/extra-iterable/wiki/hasSubsequence
+[hasPath]: https://github.com/nodef/extra-iterable/wiki/hasPath
+[getPath]: https://github.com/nodef/extra-iterable/wiki/getPath
+[:running:]: https://npm.runkit.com/@extra-iterable/has-path
+[:vhs:]: https://asciinema.org/a/343834
+[:package:]: https://www.npmjs.com/package/@extra-iterable/has-path
+[:moon:]: https://www.npmjs.com/package/@extra-iterable/has-path.min
+[:ledger:]: https://unpkg.com/@extra-iterable/has-path/

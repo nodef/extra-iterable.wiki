@@ -43,3 +43,4 @@ iterable.hasPrefix(x, [-1, -2], null, v => Math.abs(v));
 [:package:]: https://www.npmjs.com/package/@extra-iterable/has-prefix
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/has-prefix.min
 [:ledger:]: https://unpkg.com/@extra-iterable/has-prefix/
+[hasPath]: https://github.com/nodef/extra-iterable/wiki/hasPath
