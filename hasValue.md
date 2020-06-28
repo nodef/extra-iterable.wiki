@@ -24,16 +24,3 @@ iterable.hasValue(x, 3, null, v => Math.abs(v));
 // true
 ```
 
-[:running:]: https://npm.runkit.com/@extra-iterable/is-value
-[:package:]: https://www.npmjs.com/package/@extra-iterable/is-value
-[:moon:]: https://www.npmjs.com/package/@extra-iterable/is-value.min
-[:ledger:]: https://unpkg.com/@extra-iterable/is-value/
-[value]: https://github.com/nodef/extra-iterable/wiki/value
-[values]: https://github.com/nodef/extra-iterable/wiki/values
-[hasValue]: https://github.com/nodef/extra-iterable/wiki/hasValue
-[hasPrefix]: https://github.com/nodef/extra-iterable/wiki/hasPrefix
-[hasInfix]: https://github.com/nodef/extra-iterable/wiki/hasInfix
-[hasSuffix]: https://github.com/nodef/extra-iterable/wiki/hasSuffix
-[hasSubsequence]: https://github.com/nodef/extra-iterable/wiki/hasSubsequence
-[:vhs:]: https://asciinema.org/a/339781
-[searchValue]: https://github.com/nodef/extra-iterable/wiki/searchValue

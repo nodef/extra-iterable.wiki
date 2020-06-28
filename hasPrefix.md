@@ -33,13 +33,3 @@ iterable.hasPrefix(x, [-1, -2], null, v => Math.abs(v));
 - [String.prototype.startsWith: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/startsWith)
 - [iterable-starts-with: @oprogramador](https://www.npmjs.com/package/iterable-starts-with)
 
-[:running:]: https://npm.runkit.com/@extra-iterable/is-prefix
-[:package:]: https://www.npmjs.com/package/@extra-iterable/is-prefix
-[:moon:]: https://www.npmjs.com/package/@extra-iterable/is-prefix.min
-[:ledger:]: https://unpkg.com/@extra-iterable/is-prefix/
-[hasPrefix]: https://github.com/nodef/extra-iterable/wiki/hasPrefix
-[hasInfix]: https://github.com/nodef/extra-iterable/wiki/hasInfix
-[hasSuffix]: https://github.com/nodef/extra-iterable/wiki/hasSuffix
-[hasSubsequence]: https://github.com/nodef/extra-iterable/wiki/hasSubsequence
-[hasValue]: https://github.com/nodef/extra-iterable/wiki/hasValue
-[:vhs:]: https://asciinema.org/a/339777

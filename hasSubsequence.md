@@ -32,14 +32,3 @@ iterable.hasSubsequence(x, [-2, -4], null, v => Math.abs(v));
 - [Data.List.isSubsequenceOf: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:isSubsequenceOf)
 - [List-Extra.isSubsequenceOf: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#isSubsequenceOf)
 
-[:running:]: https://npm.runkit.com/@extra-iterable/is-subsequence
-[:package:]: https://www.npmjs.com/package/@extra-iterable/is-subsequence
-[:moon:]: https://www.npmjs.com/package/@extra-iterable/is-subsequence.min
-[:ledger:]: https://unpkg.com/@extra-iterable/is-subsequence/
-[hasPrefix]: https://github.com/nodef/extra-iterable/wiki/hasPrefix
-[hasInfix]: https://github.com/nodef/extra-iterable/wiki/hasInfix
-[hasSuffix]: https://github.com/nodef/extra-iterable/wiki/hasSuffix
-[hasSubsequence]: https://github.com/nodef/extra-iterable/wiki/hasSubsequence
-[hasValue]: https://github.com/nodef/extra-iterable/wiki/hasValue
-[:vhs:]: https://asciinema.org/a/339778
-[searchSubsequence]: https://github.com/nodef/extra-iterable/wiki/searchSubsequence

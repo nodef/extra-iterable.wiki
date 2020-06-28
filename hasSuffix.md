@@ -33,13 +33,3 @@ iterable.hasSuffix(x, [-3, -4], null, v => Math.abs(v));
 - [String.prototype.endsWith: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/endsWith)
 - [ends-with: @jonschlinkert](https://www.npmjs.com/package/ends-with)
 
-[:running:]: https://npm.runkit.com/@extra-iterable/is-suffix
-[:package:]: https://www.npmjs.com/package/@extra-iterable/is-suffix
-[:moon:]: https://www.npmjs.com/package/@extra-iterable/is-suffix.min
-[:ledger:]: https://unpkg.com/@extra-iterable/is-suffix/
-[hasPrefix]: https://github.com/nodef/extra-iterable/wiki/hasPrefix
-[hasInfix]: https://github.com/nodef/extra-iterable/wiki/hasInfix
-[hasSuffix]: https://github.com/nodef/extra-iterable/wiki/hasSuffix
-[hasSubsequence]: https://github.com/nodef/extra-iterable/wiki/hasSubsequence
-[hasValue]: https://github.com/nodef/extra-iterable/wiki/hasValue
-[:vhs:]: https://asciinema.org/a/339779
