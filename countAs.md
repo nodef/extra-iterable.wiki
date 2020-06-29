@@ -27,7 +27,6 @@ iterable.countAs(x, v => v % 2);
 - [_.countBy: lodash](https://lodash.com/docs/4.17.15#countBy)
 - [count-iterable-values: @zeke](https://www.npmjs.com/package/count-iterable-values)
 
-[:ledger:]: https://unpkg.com/@extra-iterable/count-on/
 [:running:]: https://npm.runkit.com/@extra-iterable/count-as
 [:package:]: https://www.npmjs.com/package/@extra-iterable/count-as
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/count-as.min

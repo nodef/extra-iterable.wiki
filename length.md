@@ -30,10 +30,10 @@ iterable.length(x, 1, 3);
 [index]: https://github.com/nodef/extra-iterable/wiki/index
 [indexRange]: https://github.com/nodef/extra-iterable/wiki/indexRange
 [length]: https://github.com/nodef/extra-iterable/wiki/length
-[size]: https://github.com/nodef/iterable/wiki/size
 [:running:]: https://npm.runkit.com/@extra-iterable/length
 [:package:]: https://www.npmjs.com/package/@extra-iterable/length
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/length.min
 [:ledger:]: https://unpkg.com/@extra-iterable/length/
 [isEmpty]: https://github.com/nodef/extra-iterable/wiki/isEmpty
 [:vhs:]: https://asciinema.org/a/339789
+[size]: https://github.com/nodef/extra-iterable/wiki/size

@@ -29,10 +29,10 @@ iterable.size(x, 1, 3);
 
 [index]: https://github.com/nodef/extra-iterable/wiki/index
 [indexRange]: https://github.com/nodef/extra-iterable/wiki/indexRange
-[size]: https://github.com/nodef/iterable/wiki/size
 [:running:]: https://npm.runkit.com/@extra-iterable/size
 [:package:]: https://www.npmjs.com/package/@extra-iterable/size
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/size.min
 [:ledger:]: https://unpkg.com/@extra-iterable/size/
 [isEmpty]: https://github.com/nodef/extra-iterable/wiki/isEmpty
 [:vhs:]: https://asciinema.org/a/339825
+[size]: https://github.com/nodef/extra-iterable/wiki/size
