@@ -24,7 +24,7 @@ iterable.lastIndexOf(x, 2, 2);
 ### references
 
 - [List-Extra.elemIndex: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#elemIndex)
-- [Array.prototype.indexOf: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/indexOf)
+- [Array.prototype.lastIndexOf: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/lastIndexOf)
 
 [indexOf]: https://github.com/nodef/extra-iterable/wiki/indexOf
 [lastIndexOf]: https://github.com/nodef/extra-iterable/wiki/lastIndexOf
