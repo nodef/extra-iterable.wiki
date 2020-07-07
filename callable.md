@@ -31,3 +31,4 @@ for(var i=0; i<8; i++)
 [:package:]: https://www.npmjs.com/package/@extra-iterable/callable
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/callable.min
 [:ledger:]: https://unpkg.com/@extra-iterable/callable/
+[:vhs:]: https://asciinema.org/a/345810

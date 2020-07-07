@@ -27,3 +27,4 @@ var x = iterable.fromCall(Math.random);
 [:package:]: https://www.npmjs.com/package/@extra-iterable/from-call
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/from-call.min
 [:ledger:]: https://unpkg.com/@extra-iterable/from-call/
+[:vhs:]: https://asciinema.org/a/345811
