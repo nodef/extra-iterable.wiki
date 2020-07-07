@@ -1,5 +1,5 @@
 Generates iterable from function application. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Alternatives: [from], [fromRange], [fromApply].
+> Alternatives: [from], [fromRange], [fromCall], [fromApply].
 
 ```javascript
 iterable.fromApply([fm], v, [n]);

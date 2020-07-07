@@ -1,5 +1,5 @@
 Generates iterable from given number range. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Alternatives: [from], [fromRange], [fromApply].
+> Alternatives: [from], [fromRange], [fromCall], [fromApply].
 
 ```javascript
 iterable.fromRange([v], [V], [s]);
