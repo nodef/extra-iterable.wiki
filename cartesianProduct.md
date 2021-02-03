@@ -1,34 +1,34 @@
-Lists cartesian product of iterables. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+List cartesian product of iterables.
 
 > Similar: [cartesianProduct], [zip].
 
 <br>
 
 ```javascript
-iterable.cartesianProduct(xs, [fm]);
+function cartesianProduct(xs, fm)
 // xs: iterables
 // fm: map function (vs, i)
 ```
 
 ```javascript
-const iterable = require("extra-iterable");
+const xiterable = require('extra-iterable');
 
 var x = [1, 2, 3];
 var y = [10, 20, 30];
-[...iterable.cartesianProduct([x, y])];
-// [
-//   [ 1, 10 ], [ 1, 20 ],
-//   [ 1, 30 ], [ 2, 10 ],
-//   [ 2, 20 ], [ 2, 30 ],
-//   [ 3, 10 ], [ 3, 20 ],
-//   [ 3, 30 ]
-// ]
+[...xiterable.cartesianProduct([x, y])];
+// → [
+//   [1, 10], [1, 20],
+//   [1, 30], [2, 10],
+//   [2, 20], [2, 30],
+//   [3, 10], [3, 20],
+//   [3, 30]
+//]
 
-[...iterable.cartesianProduct([x, y], ([a, b]) => a + b)];
-// [
+[...xiterable.cartesianProduct([x, y], ([a, b]) => a + b)];
+// → [
 //   11, 21, 31, 12, 22,
 //   32, 13, 23, 33
-// ]
+//]
 ```
 
 <br>
@@ -45,10 +45,6 @@ var y = [10, 20, 30];
 - [cartesian-product: @izaakschroeder](https://www.npmjs.com/package/cartesian-product)
 - [cartesian: @alexindigo](https://www.npmjs.com/package/cartesian)
 
-[:running:]: https://npm.runkit.com/@extra-iterable/cartesian-product
-[:package:]: https://www.npmjs.com/package/@extra-iterable/cartesian-product
-[:moon:]: https://www.npmjs.com/package/@extra-iterable/cartesian-product.min
-[:ledger:]: https://unpkg.com/@extra-iterable/cartesian-product/
-[cartesianProduct]: https://github.com/nodef/extra-iterable/wiki/cartesianProduct
+
 [zip]: https://github.com/nodef/extra-iterable/wiki/zip
-[:vhs:]: https://asciinema.org/a/339722
+[cartesianProduct]: https://github.com/nodef/extra-iterable/wiki/cartesianProduct

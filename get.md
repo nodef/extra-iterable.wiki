@@ -1,4 +1,4 @@
-Gets value at index. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Get value at index.
 
 > Alternatives: [get], [getAll].<br>
 > Similar: [get], [set], [remove].
@@ -6,20 +6,20 @@ Gets value at index. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 <br>
 
 ```javascript
-iterable.get(x, i);
+function get(x, i)
 // x: an iterable
 // i: index
 ```
 
 ```javascript
-const iterable = require("extra-iterable");
+const xiterable = require('extra-iterable');
 
 var x = [2, 4, 6, 8];
-iterable.get(x, 1);
-// 4
+xiterable.get(x, 1);
+// → 4
 
-iterable.get(x, 3);
-// 8
+xiterable.get(x, 3);
+// → 8
 ```
 
 <br>
@@ -28,14 +28,10 @@ iterable.get(x, 3);
 
 ## References
 
-- [iterableList.get: Java](https://docs.oracle.com/javase/7/docs/api/java/util/iterableList.html#get(int))
+- [ist.get: Java](https://docs.oracle.com/javase/7/docs/api/java/util/ist.html#xiterable.get(int))
 
-[:running:]: https://npm.runkit.com/@extra-iterable/get
-[:package:]: https://www.npmjs.com/package/@extra-iterable/get
-[:moon:]: https://www.npmjs.com/package/@extra-iterable/get.min
-[:ledger:]: https://unpkg.com/@extra-iterable/get/
-[get]: https://github.com/nodef/extra-iterable/wiki/get
+
 [getAll]: https://github.com/nodef/extra-iterable/wiki/getAll
 [set]: https://github.com/nodef/extra-iterable/wiki/set
 [remove]: https://github.com/nodef/extra-iterable/wiki/remove
-[:vhs:]: https://asciinema.org/a/339754
+[get]: https://github.com/nodef/extra-iterable/wiki/get

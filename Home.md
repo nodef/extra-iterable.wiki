@@ -1,1 +1,1 @@
-Welcome to the extra-iterable wiki!
+Welcome to the extra-wiki!

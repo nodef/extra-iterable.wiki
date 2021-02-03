@@ -1,4 +1,4 @@
-Discards first n values only. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Discard first n values only.
 
 > Alternatives: [drop], [dropRight], [dropWhile], [dropWhileRight].<br>
 > Similar: [take], [drop].
@@ -6,20 +6,20 @@ Discards first n values only. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:
 <br>
 
 ```javascript
-iterable.drop(x, [n]);
+function drop(x, n)
 // x: an iterable
-// n: number of values (1)
+// n: number of values [1]
 ```
 
 ```javascript
-const iterable = require("extra-iterable");
+const xiterable = require('extra-iterable');
 
 var x = [1, 2, 3, 4, 5];
-[...iterable.drop(x, 2)];
-// [ 3, 4, 5 ]
+[...xiterable.drop(x, 2)];
+// → [3, 4, 5]
 
-[...iterable.drop(x, 3)];
-// [ 4, 5 ]
+[...xiterable.drop(x, 3)];
+// → [4, 5]
 ```
 
 <br>
@@ -31,13 +31,9 @@ var x = [1, 2, 3, 4, 5];
 - [Data.List.drop: Haskell](https://hackage.haskell.org/package/base-4.14.0.0/docs/Data-List.html#v:drop)
 - [Array.prototype.slice: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/slice)
 
-[:running:]: https://npm.runkit.com/@extra-iterable/drop
-[:package:]: https://www.npmjs.com/package/@extra-iterable/drop
-[:moon:]: https://www.npmjs.com/package/@extra-iterable/drop.min
-[:ledger:]: https://unpkg.com/@extra-iterable/drop/
-[drop]: https://github.com/nodef/extra-iterable/wiki/drop
+
 [dropWhile]: https://github.com/nodef/extra-iterable/wiki/dropWhile
 [take]: https://github.com/nodef/extra-iterable/wiki/take
 [dropRight]: https://github.com/nodef/extra-iterable/wiki/dropRight
 [dropWhileRight]: https://github.com/nodef/extra-iterable/wiki/dropWhileRight
-[:vhs:]: https://asciinema.org/a/339736
+[drop]: https://github.com/nodef/extra-iterable/wiki/drop

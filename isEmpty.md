@@ -1,24 +1,24 @@
-Checks is iterable is empty. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Check if an iterable is empty.
 
 > Similar: [index], [indexRange], [size], [isEmpty].
 
 <br>
 
 ```javascript
-iterable.isEmpty(x);
+function isEmpty(x)
 // x: an iterable
 ```
 
 ```javascript
-const iterable = require("extra-iterable");
+const xiterable = require('extra-iterable');
 
 var x = [1, 2, 3];
-iterable.isEmpty(x);
-// false
+xiterable.isEmpty(x);
+// → false
 
 var x = [];
-iterable.isEmpty(x);
-// true
+xiterable.isEmpty(x);
+// → true
 ```
 
 <br>
@@ -31,12 +31,8 @@ iterable.isEmpty(x);
 - [List.isEmpty: elm](https://package.elm-lang.org/packages/elm/core/latest/List#isEmpty)
 - [Array.length: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/length)
 
-[isEmpty]: https://github.com/nodef/extra-iterable/wiki/isEmpty
+
 [size]: https://github.com/nodef/extra-iterable/wiki/size
-[:running:]: https://npm.runkit.com/@extra-iterable/is-empty
-[:package:]: https://www.npmjs.com/package/@extra-iterable/is-empty
-[:moon:]: https://www.npmjs.com/package/@extra-iterable/is-empty.min
-[:ledger:]: https://unpkg.com/@extra-iterable/is-empty/
 [index]: https://github.com/nodef/extra-iterable/wiki/index
 [indexRange]: https://github.com/nodef/extra-iterable/wiki/indexRange
-[:vhs:]: https://asciinema.org/a/339770
+[isEmpty]: https://github.com/nodef/extra-iterable/wiki/isEmpty

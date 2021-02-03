@@ -1,4 +1,4 @@
-Scans from right, until a test passes. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Scan from right, until a test passes.
 
 > Alternatives: [scanWhile], [scanWhileRight], [scanUntil], [scanUntilRight].<br>
 > Similar: [search], [scan], [find].
@@ -6,24 +6,23 @@ Scans from right, until a test passes. [:running:] [:vhs:] [:package:] [:moon:] 
 <br>
 
 ```javascript
-iterable.scanUntilRight(x, ft);
+function scanUntilRight(x, ft)
 // x:  an iterable
 // ft: test function (v, i, x)
-// --> first index where test fails till end
 ```
 
 ```javascript
-const iterable = require("extra-iterable");
+const xiterable = require('extra-iterable');
 
 var x = [1, 1, 2, 2, 3, 3, 4, 4];
-iterable.scanUntilRight(x, v => v % 3 === 0);
-// 6                       ^
+xiterable.scanUntilRight(x, v => v % 3 === 0);
+// → 6                     ^
 
-iterable.scanUntilRight(x, v => v % 2 === 0);
-// 8                            ^
+xiterable.scanUntilRight(x, v => v % 2 === 0);
+// → 8                          ^
 
-iterable.scanUntilRight(x, v => v % 6 === 0);
-// 0    ^
+xiterable.scanUntilRight(x, v => v % 6 === 0);
+// → 0  ^
 ```
 
 <br>
@@ -33,20 +32,13 @@ iterable.scanUntilRight(x, v => v % 6 === 0);
 ## References
 
 - [List-Extra.elemIndex: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#elemIndex)
-- [iterable-binsearch: @krisselden](https://www.npmjs.com/package/iterable-binsearch)
+- [binsearch: @krisselden](https://www.npmjs.com/package/binsearch)
 - [binarysearch: @soldair](https://www.npmjs.com/package/binarysearch)
 
-[search]: https://github.com/nodef/extra-iterable/wiki/search
-[searchRight]: https://github.com/nodef/extra-iterable/wiki/searchRight
-[searchAll]: https://github.com/nodef/extra-iterable/wiki/searchAll
-[:running:]: https://npm.runkit.com/@extra-iterable/scan-until-right
-[:package:]: https://www.npmjs.com/package/@extra-iterable/scan-until-right
-[:moon:]: https://www.npmjs.com/package/@extra-iterable/scan-until-right.min
-[:ledger:]: https://unpkg.com/@extra-iterable/scan-until-right/
+
 [scanWhile]: https://github.com/nodef/extra-iterable/wiki/scanWhile
 [scanWhileRight]: https://github.com/nodef/extra-iterable/wiki/scanWhileRight
 [scanUntil]: https://github.com/nodef/extra-iterable/wiki/scanUntil
 [scanUntilRight]: https://github.com/nodef/extra-iterable/wiki/scanUntilRight
-[scan]: https://github.com/nodef/extra-iterable/wiki/scan
 [find]: https://github.com/nodef/extra-iterable/wiki/find
-[:vhs:]: https://asciinema.org/a/339810
+[search]: https://github.com/nodef/extra-iterable/wiki/search

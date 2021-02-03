@@ -1,34 +1,30 @@
-Checks if value is many iterable. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Check if an iterable can be iterated many times.
 
 > Alternatives: [is], [isList], [isIterator], [isOnce], [isMany].<br>
-> Similar: [isOnce], [isMany], [many].
+> Similar: [isOnce], [isMany], [toMany].
 
 <br>
 
 ```javascript
-iterable.isMany(v);
-// v: a value
+function isMany(x)
+// x: an iterable
 ```
 
 ```javascript
-const iterable = require("extra-iterable");
+const xiterable = require('extra-iterable');
 
 var x = [1, 2, 3, 4];
-iterable.isMany(x);
-// true
+xiterable.isMany(x);
+// → true
 
-iterable.isMany(x.values());
-// false
+xiterable.isMany(x.xiterable.values());
+// → false
 ```
+
 
 [isOnce]: https://github.com/nodef/extra-iterable/wiki/isOnce
 [isMany]: https://github.com/nodef/extra-iterable/wiki/isMany
-[many]: https://github.com/nodef/extra-iterable/wiki/many
+[toMany]: https://github.com/nodef/extra-iterable/wiki/toMany
 [is]: https://github.com/nodef/extra-iterable/wiki/is
 [isList]: https://github.com/nodef/extra-iterable/wiki/isList
 [isIterator]: https://github.com/nodef/extra-iterable/wiki/isIterator
-[:running:]: https://npm.runkit.com/@extra-iterable/is-many
-[:package:]: https://www.npmjs.com/package/@extra-iterable/is-many
-[:moon:]: https://www.npmjs.com/package/@extra-iterable/is-many.min
-[:ledger:]: https://unpkg.com/@extra-iterable/is-many/
-[:vhs:]: https://asciinema.org/a/339775

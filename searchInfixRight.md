@@ -1,4 +1,4 @@
-Finds last index of an infix. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Find last index of an infix.
 
 > Alternatives: [searchInfix], [searchInfixRight], [searchInfixAll].<br>
 > Similar: [hasInfix], [searchInfix].<br>
@@ -7,7 +7,7 @@ Finds last index of an infix. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:
 <br>
 
 ```javascript
-iterable.searchInfixRight(x, y, fc, [fm]);
+function searchInfixRight(x, y, fc, fm)
 // x:  an iterable
 // y:  search infix
 // fc: compare function (a, b)
@@ -15,22 +15,22 @@ iterable.searchInfixRight(x, y, fc, [fm]);
 ```
 
 ```javascript
-const iterable = require("extra-iterable");
+const xiterable = require('extra-iterable');
 
 var x = [1, 2, 3, 4];
 var y = [2, 3];
-iterable.searchInfixRight(x, y);
-// 1
+xiterable.searchInfixRight(x, y);
+// → 1
 
 var y = [-2, -3];
-iterable.searchInfixRight(x, y);
-// -1
+xiterable.searchInfixRight(x, y);
+// → -1
 
-iterable.searchInfixRight(x, y, (a, b) => Math.abs(a) - Math.abs(b));
-// 1
+xiterable.searchInfixRight(x, y, (a, b) => Math.abs(a) - Math.abs(b));
+// → 1
 
-iterable.searchInfixRight(x, y, null, v => Math.abs(v));
-// 1
+xiterable.searchInfixRight(x, y, null, v => Math.abs(v));
+// → 1
 ```
 
 <br>
@@ -42,15 +42,10 @@ iterable.searchInfixRight(x, y, null, v => Math.abs(v));
 - [Data.List.isInfixOf: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:isInfixOf)
 - [List-Extra.isInfixOf: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#isInfixOf)
 
-[hasInfix]: https://github.com/nodef/extra-iterable/wiki/hasInfix
+
 [searchInfix]: https://github.com/nodef/extra-iterable/wiki/searchInfix
 [searchInfixRight]: https://github.com/nodef/extra-iterable/wiki/searchInfixRight
 [searchInfixAll]: https://github.com/nodef/extra-iterable/wiki/searchInfixAll
 [search]: https://github.com/nodef/extra-iterable/wiki/search
-[scan]: https://github.com/nodef/extra-iterable/wiki/scan
 [find]: https://github.com/nodef/extra-iterable/wiki/find
-[:running:]: https://npm.runkit.com/@extra-iterable/search-infix-right
-[:package:]: https://www.npmjs.com/package/@extra-iterable/search-infix-right
-[:moon:]: https://www.npmjs.com/package/@extra-iterable/search-infix-right.min
-[:ledger:]: https://unpkg.com/@extra-iterable/search-infix-right/
-[:vhs:]: https://asciinema.org/a/339817
+[hasInfix]: https://github.com/nodef/extra-iterable/wiki/hasInfix

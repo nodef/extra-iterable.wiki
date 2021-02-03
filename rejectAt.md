@@ -1,4 +1,4 @@
-Discards the values at given indices. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Discard the values at given indices.
 
 > Alternatives: [reject], [rejectAt].<br>
 > Similar: [map], [filter], [reject], [reduce], [accumulate].
@@ -6,20 +6,20 @@ Discards the values at given indices. [:running:] [:vhs:] [:package:] [:moon:] [
 <br>
 
 ```javascript
-iterable.rejectAt(x, is);
+function rejectAt(x, is)
 // x:  an iterable
-// is: indices
+// is: indices (sorted)
 ```
 
 ```javascript
-const iterable = require("extra-iterable");
+const xiterable = require('extra-iterable');
 
 var x = [2, 4, 6, 8];
-[...iterable.rejectAt(x, [1, 2])];
-// [ 2, 8 ]
+[...xiterable.rejectAt(x, [1, 2])];
+// → [2, 8]
 
-[...iterable.rejectAt(x, [1, 3])];
-// [ 2, 6 ]
+[...xiterable.rejectAt(x, [1, 3])];
+// → [2, 6]
 ```
 
 <br>
@@ -28,18 +28,12 @@ var x = [2, 4, 6, 8];
 
 ## References
 
-- [iterableList.get: Java](https://docs.oracle.com/javase/7/docs/api/java/util/iterableList.html#get(int))
+- [ist.get: Java](https://docs.oracle.com/javase/7/docs/api/java/util/ist.html#xiterable.get(int))
 
-[get]: https://github.com/nodef/extra-iterable/wiki/get
-[getAll]: https://github.com/nodef/extra-iterable/wiki/getAll
-[set]: https://github.com/nodef/extra-iterable/wiki/set
-[:running:]: https://npm.runkit.com/@extra-iterable/reject-at
-[:package:]: https://www.npmjs.com/package/@extra-iterable/reject-at
-[:moon:]: https://www.npmjs.com/package/@extra-iterable/reject-at.min
-[:ledger:]: https://unpkg.com/@extra-iterable/reject-at/
-[map]: https://github.com/nodef/extra-iterable/wiki/map
+
 [filter]: https://github.com/nodef/extra-iterable/wiki/filter
 [reject]: https://github.com/nodef/extra-iterable/wiki/reject
 [reduce]: https://github.com/nodef/extra-iterable/wiki/reduce
 [accumulate]: https://github.com/nodef/extra-iterable/wiki/accumulate
-[:vhs:]: https://asciinema.org/a/339803
+[rejectAt]: https://github.com/nodef/extra-iterable/wiki/rejectAt
+[map]: https://github.com/nodef/extra-iterable/wiki/map

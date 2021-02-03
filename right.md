@@ -1,24 +1,24 @@
-Gets values from right. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Get values from right.
 
 > Similar: [left], [middle], [right].
 
 <br>
 
 ```javascript
-iterable.right(x, [n]);
+function right(x, n)
 // x: an iterable
-// n: number of values (1)
+// n: number of values
 ```
 
 ```javascript
-const iterable = require("extra-iterable");
+const xiterable = require('extra-iterable');
 
 var x = [1, 2, 3];
-[...iterable.right(x, 1)];
-// [ 3 ]
+[...xiterable.right(x, 1)];
+// → [3]
 
-[...iterable.right(x, 2)];
-// [ 2, 3 ]
+[...xiterable.right(x, 2)];
+// → [2, 3]
 ```
 
 <br>
@@ -32,11 +32,7 @@ var x = [1, 2, 3];
 - [Right: Visual Basic for Applications](https://docs.microsoft.com/en-us/office/vba/language/reference/user-interface-help/right-function)
 - [Data.List.tail: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:tail)
 
-[left]: https://github.com/nodef/extra-iterable/wiki/left
+
 [middle]: https://github.com/nodef/extra-iterable/wiki/middle
 [right]: https://github.com/nodef/extra-iterable/wiki/right
-[:running:]: https://npm.runkit.com/@extra-iterable/right
-[:package:]: https://www.npmjs.com/package/@extra-iterable/right
-[:moon:]: https://www.npmjs.com/package/@extra-iterable/right.min
-[:ledger:]: https://unpkg.com/@extra-iterable/right/
-[:vhs:]: https://asciinema.org/a/339807
+[left]: https://github.com/nodef/extra-iterable/wiki/left

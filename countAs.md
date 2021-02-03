@@ -1,4 +1,4 @@
-Counts occurrences of values. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Count occurrences of values.
 
 > Alternatives: [count], [countAs].<br>
 > Similar: [count], [partition].
@@ -6,22 +6,21 @@ Counts occurrences of values. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:
 <br>
 
 ```javascript
-iterable.countAs(x, [fm]);
-// x:  an iterable
+function countAs(x, fm)
+// x:  an array
 // fm: map function (v, i, x)
-// --> Map {value => count}
 ```
 
 ```javascript
-const iterable = require("extra-iterable");
+const xiterable = require('extra-iterable');
 
 var x = [1, 1, 2, 2, 4];
-iterable.countAs(x);
-// Map(3) { 1 => 2, 2 => 2, 4 => 1 }
+xiterable.countAs(x);
+// → xiterable.Map(3) { 1 => 2, 2 => 2, 4 => 1 }
 
 var x = [1, 2, 3, 4];
-iterable.countAs(x, v => v % 2);
-// Map(2) { 1 => 2, 0 => 2 }
+xiterable.countAs(x, v => v % 2);
+// → xiterable.Map(2) { 1 => 2, 0 => 2 }
 ```
 
 <br>
@@ -32,13 +31,9 @@ iterable.countAs(x, v => v % 2);
 
 - [List-Extra.count: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#count)
 - [_.countBy: lodash](https://lodash.com/docs/4.17.15#countBy)
-- [count-iterable-values: @zeke](https://www.npmjs.com/package/count-iterable-values)
+- [count-values: @zeke](https://www.npmjs.com/package/count-values)
 
-[:running:]: https://npm.runkit.com/@extra-iterable/count-as
-[:package:]: https://www.npmjs.com/package/@extra-iterable/count-as
-[:moon:]: https://www.npmjs.com/package/@extra-iterable/count-as.min
-[:ledger:]: https://unpkg.com/@extra-iterable/count-as/
-[count]: https://github.com/nodef/extra-iterable/wiki/count
+
 [countAs]: https://github.com/nodef/extra-iterable/wiki/countAs
 [partition]: https://github.com/nodef/extra-iterable/wiki/partition
-[:vhs:]: https://asciinema.org/a/339729
+[count]: https://github.com/nodef/extra-iterable/wiki/count

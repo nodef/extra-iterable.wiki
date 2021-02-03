@@ -1,36 +1,36 @@
-Combines values from iterables. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Combine values from iterables.
 
 > Similar: [cartesianProduct], [zip].
 
 <br>
 
 ```javascript
-iterable.zip(xs, [fm], [ft], [vd]);
+function zip(xs, fm, fe, vd?)
 // xs: iterables
 // fm: map function (vs, i, xs)
-// ft: till function (dones) (some)
+// fe: end function (dones) [some]
 // vd: default value
 ```
 
 ```javascript
-const iterable = require("extra-iterable");
+const xiterable = require('extra-iterable');
 
 var x = [1, 2, 3];
 var y = [4, 5];
-[...iterable.zip([x, y])];
-// [ [ 1, 4 ], [ 2, 5 ] ] (shortest)
+[...xiterable.zip([x, y])];
+// → [[1, 4], [2, 5]] (shortest)
 
-[...iterable.zip([x, y], ([a, b]) => a + b)];
-// [ 5, 7 ]
+[...xiterable.zip([x, y], ([a, b]) => a + b)];
+// → [5, 7]
 
-[...iterable.zip([x, y], null, iterable.some)];
-// [ [ 1, 4 ], [ 2, 5 ] ] (shortest)
+[...xiterable.zip([x, y], null, some)];
+// → [[1, 4], [2, 5]] (shortest)
 
-[...iterable.zip([x, y], null, iterable.every, 0)];
-// [ [ 1, 4 ], [ 2, 5 ], [ 3, 0 ] ] (longest)
+[...xiterable.zip([x, y], null, every, 0)];
+// → [[1, 4], [2, 5], [3, 0]] (longest)
 
-[...iterable.zip([x, y], null, iterable.head, 0)];
-// [ [ 1, 4 ], [ 2, 5 ], [ 3, 0 ] ] (first)
+[...xiterable.zip([x, y], null, head, 0)];
+// → [[1, 4], [2, 5], [3, 0]] (first)
 ```
 
 <br>
@@ -46,10 +46,6 @@ var y = [4, 5];
 - [itertools.zip_longest: Python](https://docs.python.org/3/library/itertools.html#itertools.zip_longest)
 - [zip: Ruby](https://apidock.com/ruby/Array/zip)
 
-[:running:]: https://npm.runkit.com/@extra-iterable/zip
-[:package:]: https://www.npmjs.com/package/@extra-iterable/zip
-[:moon:]: https://www.npmjs.com/package/@extra-iterable/zip.min
-[:ledger:]: https://unpkg.com/@extra-iterable/zip/
-[cartesianProduct]: https://github.com/nodef/extra-iterable/wiki/cartesianProduct
+
 [zip]: https://github.com/nodef/extra-iterable/wiki/zip
-[:vhs:]: https://asciinema.org/a/339843
+[cartesianProduct]: https://github.com/nodef/extra-iterable/wiki/cartesianProduct

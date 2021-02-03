@@ -1,24 +1,24 @@
-Checks if any value satisfies a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Check if any value satisfies a test.
 
 > Similar: [some], [every].
 
 <br>
 
 ```javascript
-iterable.some(x, [ft]);
+function some(x, ft)
 // x:  an iterable
 // ft: test function (v, i, x)
 ```
 
 ```javascript
-const iterable = require("extra-iterable");
+const xiterable = require('extra-iterable');
 
 var x = [1, 2, -3, -4];
-iterable.some(x, v => v > 10);
-// false
+xiterable.some(x, v => v > 10);
+// → false
 
-iterable.some(x, v => v < 0);
-// true
+xiterable.some(x, v => v < 0);
+// → true
 ```
 
 <br>
@@ -30,10 +30,6 @@ iterable.some(x, v => v < 0);
 - [Array.prototype.some: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/some)
 - [any: Python](https://docs.python.org/3/library/functions.html#any)
 
-[some]: https://github.com/nodef/extra-iterable/wiki/some
+
 [every]: https://github.com/nodef/extra-iterable/wiki/every
-[:running:]: https://npm.runkit.com/@extra-iterable/some
-[:package:]: https://www.npmjs.com/package/@extra-iterable/some
-[:moon:]: https://www.npmjs.com/package/@extra-iterable/some.min
-[:ledger:]: https://unpkg.com/@extra-iterable/some/
-[:vhs:]: https://asciinema.org/a/339828
+[some]: https://github.com/nodef/extra-iterable/wiki/some

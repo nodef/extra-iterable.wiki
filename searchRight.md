@@ -1,4 +1,4 @@
-Finds index of last value passing a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Find index of last value passing a test.
 
 > Alternatives: [search], [searchRight], [searchAll].<br>
 > Similar: [search], [scan], [find].
@@ -6,21 +6,20 @@ Finds index of last value passing a test. [:running:] [:vhs:] [:package:] [:moon
 <br>
 
 ```javascript
-iterable.searchRight(x, ft);
+function searchRight(x, ft)
 // x:  an iterable
 // ft: test function (v, i, x)
-// --> index of value, -1 if not found
 ```
 
 ```javascript
-const iterable = require("extra-iterable");
+const xiterable = require('extra-iterable');
 
 var x = [1, 2, 3, 4, 5];
-iterable.searchRight(x, v => v % 2 == 0);
-// 3              ^
+xiterable.searchRight(x, v => v % 2 == 0);
+// → 3            ^
 
-iterable.searchRight(x, v => v % 2 == 1);
-// 4                 ^
+xiterable.searchRight(x, v => v % 2 == 1);
+// → 4               ^
 ```
 
 <br>
@@ -32,15 +31,8 @@ iterable.searchRight(x, v => v % 2 == 1);
 - [Data.List.findIndex: Haskell](http://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:findIndex)
 - [List-Extra.findIndex: elm](hhttps://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#findIndex)
 
-[findIndex]: https://github.com/nodef/extra-iterable/wiki/findIndex
-[findIndices]: https://github.com/nodef/extra-iterable/wiki/findIndices
-[find]: https://github.com/nodef/extra-iterable/wiki/find
-[:running:]: https://npm.runkit.com/@extra-iterable/search-right
-[:package:]: https://www.npmjs.com/package/@extra-iterable/search-right
-[:moon:]: https://www.npmjs.com/package/@extra-iterable/search-right.min
-[:ledger:]: https://unpkg.com/@extra-iterable/search-right/
+
 [search]: https://github.com/nodef/extra-iterable/wiki/search
 [searchRight]: https://github.com/nodef/extra-iterable/wiki/searchRight
 [searchAll]: https://github.com/nodef/extra-iterable/wiki/searchAll
-[scan]: https://github.com/nodef/extra-iterable/wiki/scan
-[:vhs:]: https://asciinema.org/a/339818
+[find]: https://github.com/nodef/extra-iterable/wiki/find

@@ -1,28 +1,28 @@
-Counts the number of values. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Find the length of an iterable.
 
 > Similar: [index], [indexRange], [size], [isEmpty].
 
 <br>
 
 ```javascript
-iterable.length(x, [i], [I]);
+function length(x, i, I)
 // x: an iterable
-// i: start index (0)
-// I: end index (X)
+// i: start index [0]
+// I: end index [END]
 ```
 
 ```javascript
-const iterable = require("extra-iterable");
+const xiterable = require('extra-iterable');
 
 var x = [2, 4, 6, 8];
-iterable.length(x);
-// 4
+xiterable.length(x);
+// → 4
 
-iterable.length(x, 1);
-// 3
+xiterable.length(x, 1);
+// → 3
 
-iterable.length(x, 1, 3);
-// 2
+xiterable.length(x, 1, 3);
+// → 2
 ```
 
 <br>
@@ -34,13 +34,8 @@ iterable.length(x, 1, 3);
 - [Array.prototype.slice: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/slice)
 - [Array.length: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/length)
 
-[index]: https://github.com/nodef/extra-iterable/wiki/index
+
 [indexRange]: https://github.com/nodef/extra-iterable/wiki/indexRange
-[length]: https://github.com/nodef/extra-iterable/wiki/length
-[:running:]: https://npm.runkit.com/@extra-iterable/length
-[:package:]: https://www.npmjs.com/package/@extra-iterable/length
-[:moon:]: https://www.npmjs.com/package/@extra-iterable/length.min
-[:ledger:]: https://unpkg.com/@extra-iterable/length/
 [isEmpty]: https://github.com/nodef/extra-iterable/wiki/isEmpty
-[:vhs:]: https://asciinema.org/a/339789
 [size]: https://github.com/nodef/extra-iterable/wiki/size
+[index]: https://github.com/nodef/extra-iterable/wiki/index
