@@ -1,4 +1,5 @@
 Checks if iterable ends with a suffix. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Alternatives: [hasValue], [hasPrefix], [hasInfix], [hasSuffix], [hasSubsequence], [hasPath].
 
 ```javascript

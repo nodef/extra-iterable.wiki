@@ -1,4 +1,5 @@
 Generates iterable from given number range. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Alternatives: [from], [fromRange], [fromCall], [fromApply].
 
 ```javascript

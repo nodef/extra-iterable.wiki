@@ -1,4 +1,5 @@
 Gets values at indices. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Alternatives: [get], [getAll].<br>
 > Similar: [get], [set], [remove].
 

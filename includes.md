@@ -1,4 +1,5 @@
 Checks if iterable has a value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Similar: [search], [indexOf], [hasValue], [includes].
 
 ```javascript

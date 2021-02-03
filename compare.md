@@ -1,4 +1,5 @@
 Compares two iterables. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Similar: [compare], [isEqual].
 
 ```javascript

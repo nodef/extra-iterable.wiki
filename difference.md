@@ -1,4 +1,5 @@
 Gives values not present in another iterable. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Similar: [union], [intersection], [difference], [symmetricDifference].
 
 ```javascript

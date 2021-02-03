@@ -1,4 +1,5 @@
 Checks if nested iterable has a path. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Alternatives: [hasValue], [hasPrefix], [hasInfix], [hasSuffix], [hasSubsequence], [hasPath].<br>
 > Similar: [hasPath], [getPath].
 

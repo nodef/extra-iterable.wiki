@@ -1,4 +1,5 @@
 Finds first index of a value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Alternatives: [indexOf], [lastIndexOf].<br>
 > Similar: [search], [indexOf], [hasValue], [includes].
 

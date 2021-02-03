@@ -1,4 +1,5 @@
 Gets index range of part of iterable. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Similar: [index], [indexRange], [size], [isEmpty].
 
 ```javascript

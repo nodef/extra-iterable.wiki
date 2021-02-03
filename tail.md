@@ -1,4 +1,5 @@
 Gets values except first. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Similar: [head], [tail], [init], [last].
 
 ```javascript

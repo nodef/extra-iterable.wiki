@@ -1,4 +1,5 @@
 Checks if iterable has a subsequence. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Alternatives: [hasValue], [hasPrefix], [hasInfix], [hasSuffix], [hasSubsequence], [hasPath].<br>
 > Similar: [hasSubsequence], [searchSubsequence].
 

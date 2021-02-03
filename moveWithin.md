@@ -1,4 +1,5 @@
 Moves part of iterable within. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Similar: [copy], [copyWithin], [moveWithin].
 
 ```javascript

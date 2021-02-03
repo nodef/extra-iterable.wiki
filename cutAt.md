@@ -1,4 +1,5 @@
 Breaks iterable at given indices. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Alternatives: [cut], [cutRight], [cutAt], [cutAtRight].<br>
 > Similar: [cut], [split], [group].
 

@@ -1,4 +1,5 @@
 Counts the number of values. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Similar: [index], [indexRange], [size], [isEmpty].
 
 ```javascript

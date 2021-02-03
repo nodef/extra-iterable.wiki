@@ -1,4 +1,5 @@
 Checks if there are no duplicate values. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Alternatives: [unique], [isUnique].<br>
 > Similar: [isUnique], [isDisjoint], [intersection].
 

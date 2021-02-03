@@ -1,4 +1,5 @@
 Checks if iterable contains an infix. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Alternatives: [hasValue], [hasPrefix], [hasInfix], [hasSuffix], [hasSubsequence], [hasPath].<br>
 > Similar: [hasInfix], [searchInfix].
 

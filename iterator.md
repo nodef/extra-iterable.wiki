@@ -1,4 +1,5 @@
 Gives iterator for iterable. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Similar: [isIterator], [iterator], [from].
 
 ```javascript

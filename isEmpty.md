@@ -1,4 +1,5 @@
 Checks is iterable is empty. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Similar: [index], [indexRange], [size], [isEmpty].
 
 ```javascript

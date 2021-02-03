@@ -1,7 +1,7 @@
 Discards the values at given indices. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
+> Alternatives: [reject], [rejectAt].<br>
 > Similar: [map], [filter], [reject], [reduce], [accumulate].
-> Alternatives: [get], [getAll].<br>
-> Similar: [get], [set].
 
 ```javascript
 iterable.rejectAt(x, is);

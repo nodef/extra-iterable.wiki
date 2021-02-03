@@ -1,4 +1,5 @@
 Gets values from middle. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Similar: [left], [middle], [right].
 
 ```javascript

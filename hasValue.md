@@ -1,4 +1,5 @@
 Checks if iterable has a value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Alternatives: [hasValue], [hasPrefix], [hasInfix], [hasSuffix], [hasSubsequence], [hasPath].<br>
 > Similar: [values], [hasValue], [searchValue].
 

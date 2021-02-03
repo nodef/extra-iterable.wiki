@@ -1,4 +1,5 @@
 Converts a once iterable to many. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Similar: [isOnce], [isMany], [many].
 
 ```javascript

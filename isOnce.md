@@ -1,4 +1,5 @@
 Checks if value is once iterable. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Alternatives: [is], [isList], [isIterator], [isOnce], [isMany].<br>
 > Similar: [isOnce], [isMany], [many].
 

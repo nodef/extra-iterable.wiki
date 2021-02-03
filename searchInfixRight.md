@@ -1,4 +1,5 @@
 Finds last index of an infix. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Alternatives: [searchInfix], [searchInfixRight], [searchInfixAll].<br>
 > Similar: [hasInfix], [searchInfix].<br>
 > Similar: [search], [scan], [find].

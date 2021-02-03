@@ -1,4 +1,5 @@
 Finds last index of a value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Alternatives: [searchValue], [searchValueRight], [searchValueAll].<br>
 > Similar: [values], [hasValue], [searchValue].<br>
 > Similar: [search], [scan], [find].

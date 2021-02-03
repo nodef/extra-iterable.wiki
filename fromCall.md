@@ -1,4 +1,5 @@
 Generates iterable from function call. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Alternatives: [from], [fromRange], [fromCall], [fromApply].<br>
 > Similar: [callable], [fromCall].
 

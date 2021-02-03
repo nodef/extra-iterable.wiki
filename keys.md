@@ -1,4 +1,5 @@
 Lists all indices. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Similar: [keys], [values], [entries].
 
 ```javascript

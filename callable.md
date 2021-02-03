@@ -1,4 +1,5 @@
 Gives a function that iterates over values. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Similar: [callable], [fromCall].
 
 ```javascript

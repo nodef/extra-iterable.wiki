@@ -1,4 +1,5 @@
 Finds first index of a subsequence. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Similar: [hasPrefix], [hasInfix], [hasSuffix], [hasSubsequence].<br>
 > Similar: [search], [scan], [find].
 

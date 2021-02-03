@@ -1,4 +1,6 @@
 Discards the values which pass a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
+> Alternatives: [reject], [rejectAt].<br>
 > Similar: [map], [filter], [reject], [reduce], [accumulate].
 
 ```javascript

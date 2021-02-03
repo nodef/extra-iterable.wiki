@@ -1,4 +1,5 @@
 Converts iterator to iterable. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Alternatives: [from], [fromRange], [fromCall], [fromApply].<br>
 > Similar: [isIterator], [iterator], [from].
 

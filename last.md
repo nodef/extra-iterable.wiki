@@ -1,4 +1,5 @@
 Gets last value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Similar: [head], [tail], [init], [last].
 
 ```javascript

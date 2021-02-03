@@ -1,4 +1,5 @@
 Gets zero-based index. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Similar: [index], [indexRange], [size], [isEmpty].
 
 ```javascript

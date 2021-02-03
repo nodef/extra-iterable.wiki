@@ -1,4 +1,5 @@
 Removes duplicate values. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Alterantives: [unique], [isUnique].<br>
 
 ```javascript

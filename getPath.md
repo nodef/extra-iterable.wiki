@@ -1,4 +1,5 @@
 Gets value at path in a nested iterable. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Alternatives: [get], [getAll], [getPath].<br>
 > Similar: [hasPath], [getPath].<br>
 > Similar: [get], [set], [remove].

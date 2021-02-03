@@ -1,4 +1,5 @@
 Checks if value is list (not string). [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Alternatives: [is], [isList], [isIterator], [isOnce], [isMany].
 
 ```javascript

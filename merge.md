@@ -1,4 +1,5 @@
 Merges values from sorted iterables. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Similar: [sort], [merge].
 
 ```javascript

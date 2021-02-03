@@ -1,4 +1,5 @@
 Checks if value is iterator. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Alternatives: [is], [isList], [isIterator], [isOnce], [isMany].<br>
 > Similar: [isIterator], [iterator], [from].
 

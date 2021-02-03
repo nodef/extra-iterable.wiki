@@ -1,4 +1,5 @@
 Produces accumulating values. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Similar: [map], [filter], [reject], [reduce], [accumulate].
 
 ```javascript
