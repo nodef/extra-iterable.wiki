@@ -2,6 +2,8 @@ Gives iterator for iterable. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 > Similar: [isIterator], [iterator], [from].
 
+<br>
+
 ```javascript
 iterable.iterator(x);
 // x: an iterable
@@ -17,7 +19,11 @@ iterable.iterator(new Set([1, 2]));
 // [Set Iterator] { 1, 2 }
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Symbol.iterator: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Symbol/iterator)
 

@@ -2,6 +2,8 @@ Checks if value is iterable. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 > Alternatives: [is], [isList], [isIterator], [isOnce], [isMany].
 
+<br>
+
 ```javascript
 iterable.is(v);
 // v: a value
@@ -20,7 +22,11 @@ iterable.is(1);
 // false
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Symbol.iterator: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Symbol/iterator)
 

@@ -3,6 +3,8 @@ Checks if nested iterable has a path. [:running:] [:vhs:] [:package:] [:moon:] [
 > Alternatives: [hasValue], [hasPrefix], [hasInfix], [hasSuffix], [hasSubsequence], [hasPath].<br>
 > Similar: [hasPath], [getPath].
 
+<br>
+
 ```javascript
 iterable.hasPath(x, p);
 // x: a nested iterable
@@ -23,7 +25,11 @@ iterable.hasPath(x, [0, 1, 2]);
 // false
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [iterableList.get: Java](https://docs.oracle.com/javase/7/docs/api/java/util/iterableList.html#get(int))
 

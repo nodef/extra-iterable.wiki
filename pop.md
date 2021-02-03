@@ -2,6 +2,8 @@ Removes last value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 > Similar: [push], [pop], [shift], [unshift].
 
+<br>
+
 ```javascript
 iterable.pop(x);
 // x: an iterable
@@ -19,7 +21,11 @@ iterable.pop(x);
 // [ 1, 2, 3 ]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Array.prototype.pop: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/pop)
 - [immutable-iterable-prototype: @azu](https://github.com/azu/immutable-iterable-prototype)

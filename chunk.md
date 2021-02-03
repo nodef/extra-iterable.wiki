@@ -1,5 +1,7 @@
 Breaks iterable into chunks of given size. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
+<br>
+
 ```javascript
 iterable.chunk(x, [n], [s]);
 // x: an iterable
@@ -21,7 +23,11 @@ var x = [1, 2, 3, 4, 5, 6, 7, 8];
 // [ [ 1, 2, 3, 4 ], [ 4, 5, 6, 7 ], [ 7, 8 ] ]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [List-Extra.groupsOf: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#groupsOf)
 - [_.chunk: lodash](https://lodash.com/docs/4.17.15#chunk)

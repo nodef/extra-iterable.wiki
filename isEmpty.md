@@ -2,6 +2,8 @@ Checks is iterable is empty. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 > Similar: [index], [indexRange], [size], [isEmpty].
 
+<br>
+
 ```javascript
 iterable.isEmpty(x);
 // x: an iterable
@@ -19,7 +21,11 @@ iterable.isEmpty(x);
 // true
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Data.List.null: Haskell](https://hackage.haskell.org/package/base-4.14.0.0/docs/Data-List.html#v:null)
 - [List.isEmpty: elm](https://package.elm-lang.org/packages/elm/core/latest/List#isEmpty)

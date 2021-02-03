@@ -2,6 +2,8 @@ Sets value at index. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 > Similar: [get], [set], [remove].
 
+<br>
+
 ```javascript
 iterable.set(x, i, v);
 // x: an iterable
@@ -20,7 +22,11 @@ var x = [2, 4, 6, 8];
 // [ 2, 4, 6, 80 ]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [List-Extra.updateAt: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#updateAt)
 - [List.set: Java](https://docs.oracle.com/javase/7/docs/api/java/util/List.html#set(int,%20E))

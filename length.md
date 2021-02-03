@@ -2,6 +2,8 @@ Counts the number of values. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 > Similar: [index], [indexRange], [size], [isEmpty].
 
+<br>
+
 ```javascript
 iterable.length(x, [i], [I]);
 // x: an iterable
@@ -23,7 +25,11 @@ iterable.length(x, 1, 3);
 // 2
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Array.prototype.slice: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/slice)
 - [Array.length: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/length)

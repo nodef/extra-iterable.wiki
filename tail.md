@@ -2,6 +2,8 @@ Gets values except first. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 > Similar: [head], [tail], [init], [last].
 
+<br>
+
 ```javascript
 iterable.tail(x);
 // x: an iterable
@@ -19,7 +21,11 @@ var x = [1];
 // []
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Data.List.tail: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:tail)
 - [_.tail: lodash](https://lodash.com/docs/4.17.15#tail)

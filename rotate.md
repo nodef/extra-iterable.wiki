@@ -2,6 +2,8 @@ Rotates values in iterable. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 > Similar: [repeat], [cycle], [rotate], [reverse].
 
+<br>
+
 ```javascript
 iterable.rotate(x, [n]);
 // x: an iterable
@@ -22,7 +24,11 @@ var x = [1, 2, 3, 4];
 // [ 4, 1, 2, 3 ]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Collections.rotate: Java](https://docs.oracle.com/javase/7/docs/api/java/util/Collections.html#rotate(java.util.List,%20int))
 - [arr-rotate: @kevva](https://www.npmjs.com/package/arr-rotate)

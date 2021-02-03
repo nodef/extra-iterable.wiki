@@ -2,6 +2,8 @@ Merges values from sorted iterables. [:running:] [:vhs:] [:package:] [:moon:] [:
 
 > Similar: [sort], [merge].
 
+<br>
+
 ```javascript
 iterable.merge(xs, [fc], [fm]);
 // xs: iterables
@@ -34,7 +36,11 @@ var y = [-2, -4, -8];
 // ]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Data.Lists.mergeBy: Haskell](https://hackage.haskell.org/package/lists-0.4.2/docs/Data-Lists.html#v:mergeBy)
 - [Data.List.Utils.mergeBy: Haskell](https://hackage.haskell.org/package/MissingH-1.4.2.1/docs/Data-List-Utils.html#v:mergeBy)

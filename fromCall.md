@@ -3,6 +3,8 @@ Generates iterable from function call. [:running:] [:vhs:] [:package:] [:moon:] 
 > Alternatives: [from], [fromRange], [fromCall], [fromApply].<br>
 > Similar: [callable], [fromCall].
 
+<br>
+
 ```javascript
 iterable.fromCall(fc, ...as);
 // fc: called function
@@ -22,7 +24,11 @@ var x = iterable.fromCall(Math.random);
 // ]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Math.random: MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/random)
 

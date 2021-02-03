@@ -2,6 +2,8 @@ Gets values except last. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 > Similar: [head], [tail], [init], [last].
 
+<br>
+
 ```javascript
 iterable.init(x);
 // x: an iterable
@@ -17,7 +19,11 @@ const iterable = require("extra-iterable");
 // []
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Data.List.init: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:init)
 

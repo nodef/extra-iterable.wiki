@@ -3,6 +3,8 @@ Segregates values by similarity. [:running:] [:vhs:] [:package:] [:moon:] [:ledg
 > Alternatives: [partition], [partitionAs].<br>
 > Similar: [count], [partition].
 
+<br>
+
 ```javascript
 iterable.partitionAs(x, [fm]);
 // x:  an iterable
@@ -22,7 +24,11 @@ iterable.partitionAs(x, v => v % 3);
 // Map(3) { 1 => [ 1, 4 ], 2 => [ 2, 5 ], 0 => [ 3 ] }
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Data.List.partition: Haskell](http://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:partition)
 

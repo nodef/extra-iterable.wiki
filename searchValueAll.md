@@ -4,6 +4,8 @@ Finds indices of a value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [values], [hasValue], [searchValue].<br>
 > Similar: [search], [scan], [find].
 
+<br>
+
 ```javascript
 iterable.searchValueAll(x, v, [fc], [fm]);
 // x:  an iterable
@@ -28,7 +30,11 @@ var x = [1, 2, 3, -2, 5];
 // [ 1, 3 ] ^      ^
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [List-Extra.elemIndices: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#elemIndices)
 - [iterable-binsearch: @krisselden](https://www.npmjs.com/package/iterable-binsearch)

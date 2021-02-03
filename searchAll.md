@@ -3,6 +3,8 @@ Finds indices of values passing a test. [:running:] [:vhs:] [:package:] [:moon:]
 > Alternatives: [search], [searchRight], [searchAll].<br>
 > Similar: [search], [scan], [find].
 
+<br>
+
 ```javascript
 iterable.searchAll(x, ft);
 // x:  an iterable
@@ -21,7 +23,11 @@ var x = [1, 2, 3, 4, 5];
 // [ 0, 2, 4 ] ^     ^
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Data.List.findIndices: Haskell](http://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:findIndices)
 - [List-Extra.findIndices: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#findIndices)

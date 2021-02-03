@@ -3,6 +3,8 @@ Checks if iterable has a value. [:running:] [:vhs:] [:package:] [:moon:] [:ledge
 > Alternatives: [hasValue], [hasPrefix], [hasInfix], [hasSuffix], [hasSubsequence], [hasPath].<br>
 > Similar: [values], [hasValue], [searchValue].
 
+<br>
+
 ```javascript
 iterable.hasValue(x, v, [fc], [fm]);
 // x:  an iterable

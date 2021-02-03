@@ -2,6 +2,8 @@ Repeats an iterable given times. [:running:] [:vhs:] [:package:] [:moon:] [:ledg
 
 > Similar: [repeat], [cycle], [rotate], [reverse].
 
+<br>
+
 ```javascript
 iterable.repeat(x, [n]);
 // x: an iterable
@@ -19,7 +21,11 @@ var x = [1, 2];
 // [ 1, 2, 1, 2, 1, 2 ]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [String.prototype.repeat: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/repeat)
 - [Collections.nCopies: Java](https://docs.oracle.com/javase/7/docs/api/java/util/Collections.html#nCopies(int,%20T))

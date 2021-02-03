@@ -4,6 +4,8 @@ Finds index of first value passing a test. [:running:] [:vhs:] [:package:] [:moo
 > Similar: [search], [searchValue], [searchInfix], [searchSubsequence].<br>
 > Similar: [search], [scan], [find].
 
+<br>
+
 ```javascript
 iterable.search(x, ft);
 // x:  an iterable
@@ -22,7 +24,11 @@ iterable.search(x, v => v % 2 == 1);
 // 0     ^
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Data.List.findIndex: Haskell](http://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:findIndex)
 - [List-Extra.findIndex: elm](hhttps://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#findIndex)

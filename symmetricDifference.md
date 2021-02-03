@@ -2,6 +2,8 @@ Gives values not present in both iterables. [:running:] [:vhs:] [:package:] [:mo
 
 > Similar: [union], [intersection], [difference], [symmetricDifference].
 
+<br>
+
 ```javascript
 iterable.symmetricDifference(x, y, [fc], [fm]);
 // x:  an iterable
@@ -33,7 +35,11 @@ var y = [-3, -4, -5];
 // [ 1, 2, -5 ]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Data.List.\\: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:-92--92-)
 - [Data.Set.difference: Haskell](http://hackage.haskell.org/package/containers-0.6.2.1/docs/Data-Set.html#v:difference)

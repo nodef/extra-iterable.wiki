@@ -2,6 +2,8 @@ Checks if iterable has a value. [:running:] [:vhs:] [:package:] [:moon:] [:ledge
 
 > Similar: [search], [indexOf], [hasValue], [includes].
 
+<br>
+
 ```javascript
 iterable.includes(x, v, [i]);
 // x: an iterable
@@ -20,7 +22,11 @@ iterable.includes(x, -3);
 // true
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Array.prototype.includes: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/includes)
 

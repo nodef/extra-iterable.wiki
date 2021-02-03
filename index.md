@@ -2,6 +2,8 @@ Gets zero-based index. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 > Similar: [index], [indexRange], [size], [isEmpty].
 
+<br>
+
 ```javascript
 iterable.index(x, [i]);
 // x: an iterable
@@ -22,7 +24,11 @@ iterable.index(x, -10);
 // 0
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Array.prototype.slice: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/slice)
 

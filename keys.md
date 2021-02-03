@@ -2,6 +2,8 @@ Lists all indices. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 > Similar: [keys], [values], [entries].
 
+<br>
+
 ```javascript
 iterable.keys(x);
 // x: an iterable
@@ -15,7 +17,11 @@ var x = [1, 2, 3];
 // [ 0, 1, 2 ]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Array.prototype.keys: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/keys)
 

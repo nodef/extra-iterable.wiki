@@ -2,6 +2,8 @@ Finds smallest entry. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 > Similar: [min], [max], [range].
 
+<br>
+
 ```javascript
 iterable.min(x, [fc], [fm]);
 // x:  an iterable
@@ -24,7 +26,11 @@ iterable.min(x, null, v => Math.abs(v));
 // [ 0, 1 ]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Math.min: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/min)
 

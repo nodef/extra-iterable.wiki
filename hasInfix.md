@@ -3,6 +3,8 @@ Checks if iterable contains an infix. [:running:] [:vhs:] [:package:] [:moon:] [
 > Alternatives: [hasValue], [hasPrefix], [hasInfix], [hasSuffix], [hasSubsequence], [hasPath].<br>
 > Similar: [hasInfix], [searchInfix].
 
+<br>
+
 ```javascript
 iterable.hasInfix(x, y, fc, [fm]);
 // x:  an iterable
@@ -28,7 +30,11 @@ iterable.hasInfix(x, [-2, -3], null, v => Math.abs(v));
 // true
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Data.List.isInfixOf: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:isInfixOf)
 - [List-Extra.isInfixOf: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#isInfixOf)

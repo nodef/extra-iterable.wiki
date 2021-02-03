@@ -2,6 +2,8 @@ Checks if value is list (not string). [:running:] [:vhs:] [:package:] [:moon:] [
 
 > Alternatives: [is], [isList], [isIterator], [isOnce], [isMany].
 
+<br>
+
 ```javascript
 iterable.isList(v);
 // v: a value

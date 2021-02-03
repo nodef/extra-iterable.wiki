@@ -2,6 +2,8 @@ Checks if iterable ends with a suffix. [:running:] [:vhs:] [:package:] [:moon:] 
 
 > Alternatives: [hasValue], [hasPrefix], [hasInfix], [hasSuffix], [hasSubsequence], [hasPath].
 
+<br>
+
 ```javascript
 iterable.hasSuffix(x, y, fc, [fm]);
 // x:  an iterable
@@ -27,7 +29,11 @@ iterable.hasSuffix(x, [-3, -4], null, v => Math.abs(v));
 // true
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Data.List.isSuffixOf: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:isSuffixOf)
 - [List-Extra.isSuffixOf: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#isSuffixOf)

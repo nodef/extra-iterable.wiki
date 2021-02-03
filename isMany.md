@@ -3,6 +3,8 @@ Checks if value is many iterable. [:running:] [:vhs:] [:package:] [:moon:] [:led
 > Alternatives: [is], [isList], [isIterator], [isOnce], [isMany].<br>
 > Similar: [isOnce], [isMany], [many].
 
+<br>
+
 ```javascript
 iterable.isMany(v);
 // v: a value

@@ -2,6 +2,8 @@ Places values of an iterable between another. [:running:] [:vhs:] [:package:] [:
 
 > Similar: [interleave], [intermix], [interpolate], [intersperse].
 
+<br>
+
 ```javascript
 iterable.intermix(x, y, [m], [n], [s], [t]);
 // x: an iterable
@@ -30,7 +32,11 @@ var y = [10, 20, 30];
 // [ 1, 10, 20, 2, 30, 10, 3, 20, 30, 4 ]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Data.List.intersperse: Haskell](http://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:intersperse)
 - [Data.List.intercalate: Haskell](http://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:intercalate)

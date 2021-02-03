@@ -4,6 +4,8 @@ Gets value at path in a nested iterable. [:running:] [:vhs:] [:package:] [:moon:
 > Similar: [hasPath], [getPath].<br>
 > Similar: [get], [set], [remove].
 
+<br>
+
 ```javascript
 iterable.getPath(x, p);
 // x: a nested iterable
@@ -24,7 +26,11 @@ iterable.getPath(x, [0, 1, 2]);
 // undefined
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [iterableList.get: Java](https://docs.oracle.com/javase/7/docs/api/java/util/iterableList.html#get(int))
 

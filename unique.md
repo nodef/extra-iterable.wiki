@@ -2,6 +2,8 @@ Removes duplicate values. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 > Alterantives: [unique], [isUnique].<br>
 
+<br>
+
 ```javascript
 iterable.unique(x, [fc], [fm]);
 // x:  an iterable
@@ -28,7 +30,11 @@ var x = [1, 2, 3, 4, -2, -3];
 // [ 1, 2, 3, 4 ]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Data.List.nub: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:nub)
 - [List-Extra.unique: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#unique)

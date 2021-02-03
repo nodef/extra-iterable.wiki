@@ -2,6 +2,8 @@ Gives values present in any iterable. [:running:] [:vhs:] [:package:] [:moon:] [
 
 > Similar: [union], [intersection], [difference], [symmetricDifference].
 
+<br>
+
 ```javascript
 iterable.union(x, y, [fc], [fm]);
 // x:  an iterable
@@ -33,7 +35,11 @@ var y = [-3, -4, -5];
 // [ 1, 2, 3, 4, -5 ]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Data.Set.union: Haskell](http://hackage.haskell.org/package/containers-0.6.2.1/docs/Data-Set.html#v:union)
 - [_.union: lodash](https://lodash.com/docs/4.17.15#union)

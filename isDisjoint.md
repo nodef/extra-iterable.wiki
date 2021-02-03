@@ -2,6 +2,8 @@ Checks if iterables have no value in common. [:running:] [:vhs:] [:package:] [:m
 
 > Similar: [isUnique], [isDisjoint], [intersection].
 
+<br>
+
 ```javascript
 iterable.isDisjoint(x, y, [fc], [fm]);
 // x:  an iterable
@@ -28,7 +30,11 @@ iterable.isDisjoint(x, [-2, -5], null, v => Math.abs(v));
 // false
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Data.Set.disjoint: Haskell](http://hackage.haskell.org/package/containers-0.6.2.1/docs/Data-Set.html#v:disjoint)
 - [Set.isdisjoint: Python](https://www.programiz.com/python-programming/methods/set/isdisjoint)

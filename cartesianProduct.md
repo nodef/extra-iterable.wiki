@@ -2,6 +2,8 @@ Lists cartesian product of iterables. [:running:] [:vhs:] [:package:] [:moon:] [
 
 > Similar: [cartesianProduct], [zip].
 
+<br>
+
 ```javascript
 iterable.cartesianProduct(xs, [fm]);
 // xs: iterables
@@ -29,7 +31,11 @@ var y = [10, 20, 30];
 // ]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Data.Set.cartesianProduct: Haskell](http://hackage.haskell.org/package/containers-0.6.2.1/docs/Data-Set.html#v:cartesianProduct)
 - [List-Extra.cartesianProduct: elm](https://package.elm-lang.org/packages/elm-community/list-extra/latest/List-Extra#cartesianProduct)

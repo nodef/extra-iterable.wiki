@@ -3,6 +3,8 @@ Copies part of iterable within. [:running:] [:vhs:] [:package:] [:moon:] [:ledge
 > Alternatives: [copy], [copyWithin].<br>
 > Similar: [copy], [fill].
 
+<br>
+
 ```javascript
 iterable.copyWithin(x, [j], [i], [I]);
 // x: an iterable
@@ -25,7 +27,11 @@ var x = [1, 2, 3, 4, 5];
 // [ 1, 2, 3, 2, 5 ]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Array.prototype.copyWithin: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/copyWithin)
 - [immutable-iterable-prototype: @azu](https://github.com/azu/immutable-iterable-prototype)

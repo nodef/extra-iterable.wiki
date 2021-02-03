@@ -3,6 +3,8 @@ Breaks iterable when test passes. [:running:] [:vhs:] [:package:] [:moon:] [:led
 > Alternatives: [cut], [cutRight], [cutAt], [cutAtRight].<br>
 > Similar: [cut], [split], [group].
 
+<br>
+
 ```javascript
 iterable.cut(x, ft);
 // x:  an iterable
@@ -20,7 +22,11 @@ var x = [1, 2, 3, 4, 5];
 // [ [], [ 1, 2 ], [ 3, 4 ], [ 5 ] ]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Data.List.splitAt: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:splitAt)
 - [numpy.split: Python](https://docs.scipy.org/doc/numpy/reference/generated/numpy.split.html)

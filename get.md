@@ -3,6 +3,8 @@ Gets value at index. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [get], [getAll].<br>
 > Similar: [get], [set], [remove].
 
+<br>
+
 ```javascript
 iterable.get(x, i);
 // x: an iterable
@@ -20,7 +22,11 @@ iterable.get(x, 3);
 // 8
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [iterableList.get: Java](https://docs.oracle.com/javase/7/docs/api/java/util/iterableList.html#get(int))
 

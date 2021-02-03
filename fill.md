@@ -2,6 +2,8 @@ Fills with given value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 > Similar: [copy], [fill].
 
+<br>
+
 ```javascript
 iterable.fill(x, v, [i], [I]);
 // x: an iterable
@@ -24,7 +26,11 @@ var x = [1, 2, 3, 4];
 // [ 1, 2, 2, 4 ]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Array.prototype.fill: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/fill)
 - [immutable-iterable-prototype: @azu](https://github.com/azu/immutable-iterable-prototype)

@@ -2,6 +2,8 @@ Updates values based on map function. [:running:] [:vhs:] [:package:] [:moon:] [
 
 > Similar: [map], [filter], [reject], [reduce], [accumulate].
 
+<br>
+
 ```javascript
 iterable.map(x, fm);
 // x:  an iterable
@@ -16,7 +18,11 @@ var x = [1, 2, 3, 4];
 // [ 2, 4, 6, 8 ]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Data.List.map: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:map)
 - [Array.prototype.map: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/map)

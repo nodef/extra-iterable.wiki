@@ -2,6 +2,8 @@ Checks if two iterables are equal. [:running:] [:vhs:] [:package:] [:moon:] [:le
 
 > Similar: [compare], [isEqual].
 
+<br>
+
 ```javascript
 iterable.isEqual(x, y, [fc], [fm]);
 // x:  an iterable
@@ -27,7 +29,11 @@ iterable.isEqual(x, [11, 12], null, v => v % 10);
 // true
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [is-iterables-equal: @teaegg](https://www.npmjs.com/package/is-iterables-equal)
 - [shallow-equal: @moroshko](https://www.npmjs.com/package/shallow-equal)

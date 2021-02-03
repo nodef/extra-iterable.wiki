@@ -2,6 +2,8 @@ Generates iterable from function application. [:running:] [:vhs:] [:package:] [:
 
 > Alternatives: [from], [fromRange], [fromCall], [fromApply].
 
+<br>
+
 ```javascript
 iterable.fromApply([fm], v, [n]);
 // fm: map function (v, i)
@@ -19,7 +21,11 @@ const iterable = require("extra-iterable");
 // [ 2, 4, 8, 16 ]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Data.List.iterate: Haskell](https://hackage.haskell.org/package/base-4.14.0.0/docs/Data-List.html#v:iterate)
 

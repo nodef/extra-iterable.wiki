@@ -2,6 +2,8 @@ Lists all index-value pairs. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 > Similar: [keys], [values], [entries].
 
+<br>
+
 ```javascript
 iterable.entries(x);
 // x: an iterable
@@ -15,7 +17,11 @@ var x = ["A", "B", "C"];
 // [ [ 0, "A" ], [ 1, "B" ], [ 2, "C" ] ]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Array.prototype.entries: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/entries)
 

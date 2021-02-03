@@ -2,6 +2,8 @@ Gets index range of part of iterable. [:running:] [:vhs:] [:package:] [:moon:] [
 
 > Similar: [index], [indexRange], [size], [isEmpty].
 
+<br>
+
 ```javascript
 iterable.indexRange(x, [i], [I]);
 // x: an iterable
@@ -24,7 +26,11 @@ iterable.indexRange(x, 1, -10);
 // [1, 1]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Array.prototype.slice: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/slice)
 

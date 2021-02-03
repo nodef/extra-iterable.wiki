@@ -2,6 +2,8 @@ Generates iterable from given number range. [:running:] [:vhs:] [:package:] [:mo
 
 > Alternatives: [from], [fromRange], [fromCall], [fromApply].
 
+<br>
+
 ```javascript
 iterable.fromRange([v], [V], [s]);
 // v: start number (0)

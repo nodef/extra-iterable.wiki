@@ -3,6 +3,8 @@ Finds index of last value passing a test. [:running:] [:vhs:] [:package:] [:moon
 > Alternatives: [search], [searchRight], [searchAll].<br>
 > Similar: [search], [scan], [find].
 
+<br>
+
 ```javascript
 iterable.searchRight(x, ft);
 // x:  an iterable
@@ -21,7 +23,11 @@ iterable.searchRight(x, v => v % 2 == 1);
 // 4                 ^
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Data.List.findIndex: Haskell](http://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:findIndex)
 - [List-Extra.findIndex: elm](hhttps://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#findIndex)

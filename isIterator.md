@@ -3,6 +3,8 @@ Checks if value is iterator. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [is], [isList], [isIterator], [isOnce], [isMany].<br>
 > Similar: [isIterator], [iterator], [from].
 
+<br>
+
 ```javascript
 iterable.isIterator(v);
 // v: a value
@@ -22,7 +24,11 @@ iterable.isIterator(x.values());
 // true
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Symbol.iterator: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Symbol/iterator)
 

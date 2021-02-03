@@ -2,6 +2,8 @@ Reverses the values. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 > Similar: [repeat], [cycle], [rotate], [reverse].
 
+<br>
+
 ```javascript
 iterable.reverse(x);
 // x: an iterable
@@ -15,7 +17,11 @@ var x = [1, 2, 3, 4];
 // [ 4, 3, 2, 1 ]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Array.prototype.reverse: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/reverse)
 - [Collections.reverse: Java](https://docs.oracle.com/javase/7/docs/api/java/util/Collections.html#reverse(java.util.List))

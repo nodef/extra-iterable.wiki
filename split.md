@@ -3,6 +3,8 @@ Breaks iterable considering test as separator. [:running:] [:vhs:] [:package:] [
 > Alternatives: [split], [splitAt].<br>
 > Similar: [cut], [split], [group].
 
+<br>
+
 ```javascript
 iterable.split(x, ft);
 // x:  an iterable
@@ -21,7 +23,11 @@ var x = [2, 4, 5, 6, 8];
 // [ [ 5 ] ]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [String.prototype.split: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/split)
 - [String.split: Java](https://docs.oracle.com/javase/7/docs/api/java/lang/String.html#split(java.lang.String))

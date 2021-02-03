@@ -2,6 +2,8 @@ Appends values from iterables. [:running:] [:vhs:] [:package:] [:moon:] [:ledger
 
 > Similar: [concat], [join].
 
+<br>
+
 ```javascript
 iterable.concat(...xs);
 // xs: iterables
@@ -19,7 +21,11 @@ var y = [3, 4];
 // [ 1, 2, 3, 4, 3, 4 ]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Array.prototype.concat: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/concat)
 

@@ -2,6 +2,8 @@ Gets first value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 > Similar: [head], [tail], [init], [last].
 
+<br>
+
 ```javascript
 iterable.head(x, [vd]);
 // x:  an iterable
@@ -18,7 +20,11 @@ iterable.head([], -1);
 // -1
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Data.List.head: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:head)
 

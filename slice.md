@@ -1,5 +1,7 @@
 Gets part of an iterable. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
+<br>
+
 ```javascript
 iterable.slice(x, [i], [I]);
 // x: an iterable
@@ -21,7 +23,11 @@ var x = [1, 2, 3, 4, 5];
 // [ 3, 4 ]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Array.prototype.slice: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/slice)
 

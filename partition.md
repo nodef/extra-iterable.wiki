@@ -3,6 +3,8 @@ Segregates values by test result. [:running:] [:vhs:] [:package:] [:moon:] [:led
 > Alternatives: [partition], [partitionAs].<br>
 > Similar: [count], [partition].
 
+<br>
+
 ```javascript
 iterable.partition(x, ft);
 // x:  an iterable
@@ -22,7 +24,11 @@ iterable.partition(x, v => v % 2 == 1);
 // [ [ 1, 3, 5 ], [ 2, 4 ] ]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Data.List.partition: Haskell](http://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:partition)
 

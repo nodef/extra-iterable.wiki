@@ -2,6 +2,8 @@ Gets last value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 > Similar: [head], [tail], [init], [last].
 
+<br>
+
 ```javascript
 iterable.last(x, [vd]);
 // x:  an iterable
@@ -18,7 +20,11 @@ iterable.last([], -1);
 // -1
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Data.List.last: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:last)
 

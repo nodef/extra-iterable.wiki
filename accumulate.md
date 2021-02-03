@@ -2,6 +2,8 @@ Produces accumulating values. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:
 
 > Similar: [map], [filter], [reject], [reduce], [accumulate].
 
+<br>
+
 ```javascript
 iterable.accumulate(x, fr, [acc]);
 // x:   an iterable
@@ -20,7 +22,11 @@ var x = [1, 2, 3, 4];
 // [ 101, 103, 106, 110 ]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Data.List.scanl: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:scanl)
 - [itertools.accumulate: Python](https://docs.python.org/3/library/itertools.html#itertools.accumulate)

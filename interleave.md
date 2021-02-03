@@ -2,6 +2,8 @@ Merges values from iterables. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:
 
 > Similar: [interleave], [intermix], [interpolate], [intersperse].
 
+<br>
+
 ```javascript
 iterable.interleave(xs);
 // xs: iterables
@@ -20,7 +22,11 @@ var y = [10, 20];
 // [ 1, 10, 2, 20, 3, 4 ]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Data.List.intersperse: Haskell](http://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:intersperse)
 - [Data.List.intercalate: Haskell](http://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:intercalate)

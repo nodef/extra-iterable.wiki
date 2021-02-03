@@ -2,6 +2,8 @@ Finds largest entry. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 > Similar: [min], [max], [range].
 
+<br>
+
 ```javascript
 iterable.max(x, [fc], [fm]);
 // x:  an iterable
@@ -24,7 +26,11 @@ iterable.max(x, null, v => Math.abs(v));
 // [ 3, -4 ]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Math.max: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/max)
 

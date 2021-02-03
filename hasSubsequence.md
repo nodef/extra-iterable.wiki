@@ -3,6 +3,8 @@ Checks if iterable has a subsequence. [:running:] [:vhs:] [:package:] [:moon:] [
 > Alternatives: [hasValue], [hasPrefix], [hasInfix], [hasSuffix], [hasSubsequence], [hasPath].<br>
 > Similar: [hasSubsequence], [searchSubsequence].
 
+<br>
+
 ```javascript
 iterable.hasSubsequence(x, y, [fc], [fm]);
 // x:  an iterable
@@ -28,7 +30,11 @@ iterable.hasSubsequence(x, [-2, -4], null, v => Math.abs(v));
 // true
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Data.List.isSubsequenceOf: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:isSubsequenceOf)
 - [List-Extra.isSubsequenceOf: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#isSubsequenceOf)

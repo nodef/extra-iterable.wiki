@@ -1,5 +1,7 @@
 Exchanges two values. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
+<br>
+
 ```javascript
 iterable.swap(x, i, j);
 // x: an iterable
@@ -18,7 +20,11 @@ var x = [1, 2, 3, 4];
 // [ 4, 2, 3, 1 ]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [List-Extra.swapAt: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#swapAt)
 - [Collections.swap: Java](https://docs.oracle.com/javase/7/docs/api/java/util/Collections.html#swap(java.util.List,%20int,%20int))

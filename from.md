@@ -3,6 +3,8 @@ Converts iterator to iterable. [:running:] [:vhs:] [:package:] [:moon:] [:ledger
 > Alternatives: [from], [fromRange], [fromCall], [fromApply].<br>
 > Similar: [isIterator], [iterator], [from].
 
+<br>
+
 ```javascript
 iterable.from(x);
 // x: an iterator/iterable
@@ -17,7 +19,11 @@ var xi = x[Symbol.iterator]();
 // [ 1, 2 ]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Symbol.iterator: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Symbol/iterator)
 

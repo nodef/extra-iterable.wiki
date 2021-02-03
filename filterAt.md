@@ -3,6 +3,8 @@ Keeps the values at given indices. [:running:] [:vhs:] [:package:] [:moon:] [:le
 > Alternatives: [filter], [filterAt].<br>
 > Similar: [map], [filter], [reject], [reduce], [accumulate].
 
+<br>
+
 ```javascript
 iterable.filterAt(x, is);
 // x:  an iterable
@@ -20,7 +22,11 @@ var x = [2, 4, 6, 8];
 // [ 4, 8 ]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [iterableList.get: Java](https://docs.oracle.com/javase/7/docs/api/java/util/iterableList.html#get(int))
 

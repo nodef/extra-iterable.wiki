@@ -2,6 +2,8 @@ Gives values that cycle through an iterable. [:running:] [:vhs:] [:package:] [:m
 
 > Similar: [repeat], [cycle], [rotate], [reverse].
 
+<br>
+
 ```javascript
 iterable.cycle(x, [i], [n]);
 // x: an iterable
@@ -23,7 +25,11 @@ var x = [1, 2, 3];
 // [ 2, 3, 1, 2, 3, 1 ]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [List-Extra.cycle: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#cycle)
 - [Data.List.cycle: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:cycle)

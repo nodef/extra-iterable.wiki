@@ -4,6 +4,8 @@ Finds indices of an infix. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [hasInfix], [searchInfix].<br>
 > Similar: [search], [scan], [find].
 
+<br>
+
 ```javascript
 iterable.searchInfixAll(x, y, fc, [fm]);
 // x:  an iterable
@@ -31,7 +33,11 @@ var y = [-2, -3];
 // [ 1, 4 ]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Data.List.isInfixOf: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:isInfixOf)
 - [List-Extra.isInfixOf: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#isInfixOf)

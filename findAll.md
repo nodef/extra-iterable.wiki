@@ -3,6 +3,8 @@ Finds all values passing a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledg
 > Alternatives: [find], [findRight], [findAll].<br>
 > Similar: [search], [scan], [find].
 
+<br>
+
 ```javascript
 iterable.findAll(x, ft);
 // x:  an iterable
@@ -20,7 +22,11 @@ var x = [1, 2, 3, 4, 5];
 // [ 2, 4 ]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Data.List.filter: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:filter)
 - [Array.prototype.filter: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/filter)
