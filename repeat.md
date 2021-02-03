@@ -8,7 +8,7 @@ iterable.repeat(x, [n]);
 ```
 
 ```javascript
-const iterable = require('extra-iterable');
+const iterable = require("extra-iterable");
 
 var x = [1, 2];
 [...iterable.repeat(x, 2)];

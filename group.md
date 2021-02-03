@@ -9,7 +9,7 @@ iterable.group(x, [fc], [fm]);
 ```
 
 ```javascript
-const iterable = require('extra-iterable');
+const iterable = require("extra-iterable");
 
 var x = [1, 2, 2, -2, -2, 4];
 [...iterable.group(x)];

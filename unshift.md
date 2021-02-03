@@ -8,7 +8,7 @@ iterable.unshift(x, ...vs);
 ```
 
 ```javascript
-const iterable = require('extra-iterable');
+const iterable = require("extra-iterable");
 
 var x = [3, 4];
 [...iterable.unshift(x, 2)];

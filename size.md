@@ -9,7 +9,7 @@ iterable.size(x, [i], [I]);
 ```
 
 ```javascript
-const iterable = require('extra-iterable');
+const iterable = require("extra-iterable");
 
 var x = [2, 4, 6, 8];
 iterable.size(x);

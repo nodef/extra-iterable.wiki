@@ -11,7 +11,7 @@ iterable.copyWithin(x, [j], [i], [I]);
 ```
 
 ```javascript
-const iterable = require('extra-iterable');
+const iterable = require("extra-iterable");
 
 var x = [1, 2, 3, 4, 5];
 [...iterable.copyWithin(x, 3)];

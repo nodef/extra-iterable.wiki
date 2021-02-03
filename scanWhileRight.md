@@ -10,7 +10,7 @@ iterable.scanWhileRight(x, ft);
 ```
 
 ```javascript
-const iterable = require('extra-iterable');
+const iterable = require("extra-iterable");
 
 var x = [1, 1, 2, 2, 3, 3, 4, 4];
 iterable.scanWhileRight(x, v => v % 3 !== 0);

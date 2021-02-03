@@ -9,7 +9,7 @@ iterable.split(x, ft);
 ```
 
 ```javascript
-const iterable = require('extra-iterable');
+const iterable = require("extra-iterable");
 
 var x = [1, 2, 2, 3, 5, 4, 4, 7];
 [...iterable.split(x, v => v % 2 === 0)];

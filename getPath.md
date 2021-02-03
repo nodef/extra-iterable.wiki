@@ -10,7 +10,7 @@ iterable.getPath(x, p);
 ```
 
 ```javascript
-const iterable = require('extra-iterable');
+const iterable = require("extra-iterable");
 
 var x = [[2, 4], 6, 8];
 iterable.getPath(x, [1]);

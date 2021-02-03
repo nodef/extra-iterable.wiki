@@ -7,12 +7,12 @@ iterable.is(v);
 ```
 
 ```javascript
-const iterable = require('extra-iterable');
+const iterable = require("extra-iterable");
 
 iterable.is([1, 2]);
 // true
 
-iterable.is('ab');
+iterable.is("ab");
 // true
 
 iterable.is(1);

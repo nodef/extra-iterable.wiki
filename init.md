@@ -7,7 +7,7 @@ iterable.init(x);
 ```
 
 ```javascript
-const iterable = require('extra-iterable');
+const iterable = require("extra-iterable");
 
 [...iterable.init([1, 2, 3])];
 // [1, 2]

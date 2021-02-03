@@ -9,7 +9,7 @@ iterable.splitAt(x, is);
 ```
 
 ```javascript
-const iterable = require('extra-iterable');
+const iterable = require("extra-iterable");
 
 var x = [1, 2, 2, 3, 5, 4, 4, 7];
 [...iterable.splitAt(x, [1, 2, 5, 6])];

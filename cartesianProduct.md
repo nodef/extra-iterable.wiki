@@ -8,7 +8,7 @@ iterable.cartesianProduct(xs, [fm]);
 ```
 
 ```javascript
-const iterable = require('extra-iterable');
+const iterable = require("extra-iterable");
 
 var x = [1, 2, 3];
 var y = [10, 20, 30];

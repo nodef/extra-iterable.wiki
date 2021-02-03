@@ -9,7 +9,7 @@ iterable.count(x, ft);
 ```
 
 ```javascript
-const iterable = require('extra-iterable');
+const iterable = require("extra-iterable");
 
 var x = [1, 1, 2, 2, 4];
 iterable.count(x, v => v % 2 === 1);

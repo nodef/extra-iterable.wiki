@@ -9,7 +9,7 @@ iterable.get(x, i);
 ```
 
 ```javascript
-const iterable = require('extra-iterable');
+const iterable = require("extra-iterable");
 
 var x = [2, 4, 6, 8];
 iterable.get(x, 1);

@@ -8,7 +8,7 @@ iterable.push(x, ...vs);
 ```
 
 ```javascript
-const iterable = require('extra-iterable');
+const iterable = require("extra-iterable");
 
 var x = [1, 2];
 [...iterable.push(x, 3)];

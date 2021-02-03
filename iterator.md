@@ -7,7 +7,7 @@ iterable.iterator(x);
 ```
 
 ```javascript
-const iterable = require('extra-iterable');
+const iterable = require("extra-iterable");
 
 iterable.iterator([1, 2]);
 // Object [Array Iterator] {}

@@ -8,7 +8,7 @@ iterable.isIterator(v);
 ```
 
 ```javascript
-const iterable = require('extra-iterable');
+const iterable = require("extra-iterable");
 
 var x = [1, 2];
 iterable.isIterator(x);

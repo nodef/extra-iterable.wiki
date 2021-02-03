@@ -11,7 +11,7 @@ iterable.union(x, y, [fc], [fm]);
 > :stopwatch: Compare function => O(n²).
 
 ```javascript
-const iterable = require('extra-iterable');
+const iterable = require("extra-iterable");
 
 var x = [1, 2, 3, 4];
 var y = [3, 4, 5];

@@ -9,7 +9,7 @@ iterable.findRight(x, ft);
 ```
 
 ```javascript
-const iterable = require('extra-iterable');
+const iterable = require("extra-iterable");
 
 var x = [1, 2, 3, 4, 5];
 iterable.findRight(x, v => v % 2 == 0);

@@ -7,11 +7,11 @@ iterable.entries(x);
 ```
 
 ```javascript
-const iterable = require('extra-iterable');
+const iterable = require("extra-iterable");
 
-var x = ['A', 'B', 'C'];
+var x = ["A", "B", "C"];
 [...iterable.entries(x)];
-// [ [ 0, 'A' ], [ 1, 'B' ], [ 2, 'C' ] ]
+// [ [ 0, "A" ], [ 1, "B" ], [ 2, "C" ] ]
 ```
 
 ### references

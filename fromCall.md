@@ -9,7 +9,7 @@ iterable.fromCall(fc, ...as);
 ```
 
 ```javascript
-const iterable = require('extra-iterable');
+const iterable = require("extra-iterable");
 
 var x = iterable.fromCall(Math.random);
 [...iterable.take(x, 4)];

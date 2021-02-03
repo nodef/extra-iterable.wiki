@@ -9,7 +9,7 @@ iterable.dropWhileRight(x, ft);
 ```
 
 ```javascript
-const iterable = require('extra-iterable');
+const iterable = require("extra-iterable");
 
 var x = [1, 2, 3, 4, 5];
 [...iterable.dropWhileRight(x, v => v >= 3)];

@@ -9,7 +9,7 @@ iterable.includes(x, v, [i]);
 ```
 
 ```javascript
-const iterable = require('extra-iterable');
+const iterable = require("extra-iterable");
 
 var x = [1, 2, -3];
 iterable.includes(x, 3);

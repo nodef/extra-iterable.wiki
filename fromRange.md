@@ -9,7 +9,7 @@ iterable.fromRange([v], [V], [s]);
 ```
 
 ```javascript
-const iterable = require('extra-iterable');
+const iterable = require("extra-iterable");
 
 [...iterable.fromRange(0, 4)];
 // [ 0, 1, 2, 3 ]

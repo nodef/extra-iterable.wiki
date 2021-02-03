@@ -5,7 +5,7 @@ iterable.END;
 ```
 
 ```javascript
-const iterable = require('extra-iterable');
+const iterable = require("extra-iterable");
 
 iterable.END;
 // 9007199254740991 (Number.MAX_SAFE_INTEGER)

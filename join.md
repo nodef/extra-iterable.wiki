@@ -8,14 +8,14 @@ iterable.join(x, [sep]);
 ```
 
 ```javascript
-const iterable = require('extra-iterable');
+const iterable = require("extra-iterable");
 
 var x = [1, 2];
 iterable.join(x);
-// '1,2'
+// "1,2"
 
-iterable.join(x, ' : ');
-// '1 : 2'
+iterable.join(x, " : ");
+// "1 : 2"
 ```
 
 ### references

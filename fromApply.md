@@ -9,7 +9,7 @@ iterable.fromApply([fm], v, [n]);
 ```
 
 ```javascript
-const iterable = require('extra-iterable');
+const iterable = require("extra-iterable");
 
 [...iterable.fromApply(v => v+2, 2, 4)];
 // [ 2, 4, 6, 8 ]

@@ -8,7 +8,7 @@ iterable.last(x, [vd]);
 ```
 
 ```javascript
-const iterable = require('extra-iterable');
+const iterable = require("extra-iterable");
 
 iterable.last([1, 2, 3]);
 // 3

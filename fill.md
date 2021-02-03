@@ -10,7 +10,7 @@ iterable.fill(x, v, [i], [I]);
 ```
 
 ```javascript
-const iterable = require('extra-iterable');
+const iterable = require("extra-iterable");
 
 var x = [1, 2, 3, 4];
 [...iterable.fill(x, 2)];

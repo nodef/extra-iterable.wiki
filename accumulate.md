@@ -9,7 +9,7 @@ iterable.accumulate(x, fr, [acc]);
 ```
 
 ```javascript
-const iterable = require('extra-iterable');
+const iterable = require("extra-iterable");
 
 var x = [1, 2, 3, 4];
 [...iterable.accumulate(x, (acc, v) => acc+v)];

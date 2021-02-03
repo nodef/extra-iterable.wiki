@@ -7,7 +7,7 @@ iterable.forEach(x, fc);
 ```
 
 ```javascript
-const iterable = require('extra-iterable');
+const iterable = require("extra-iterable");
 
 var x = [1, 2, -3, -4];
 iterable.forEach(x, v => console.log(v));

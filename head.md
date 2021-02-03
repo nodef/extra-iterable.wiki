@@ -8,7 +8,7 @@ iterable.head(x, [vd]);
 ```
 
 ```javascript
-const iterable = require('extra-iterable');
+const iterable = require("extra-iterable");
 
 iterable.head([1, 2, 3]);
 // 1

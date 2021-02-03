@@ -7,7 +7,7 @@ iterable.concat(...xs);
 ```
 
 ```javascript
-const iterable = require('extra-iterable');
+const iterable = require("extra-iterable");
 
 var x = [1, 2];
 var y = [3, 4];

@@ -10,7 +10,7 @@ iterable.lastIndexOf(x, v, [i]);
 ```
 
 ```javascript
-const iterable = require('extra-iterable');
+const iterable = require("extra-iterable");
 
 var x = [1, 2, 3, 2, 5];
 iterable.lastIndexOf(x, 2);
